@@ -1,0 +1,10 @@
+target/
+node_modules/
+frontend/dist/
+*.tsbuildinfo
+.dynamodb/
+.idea
+*.iml
+.vscode
+.DS_Store
+.env

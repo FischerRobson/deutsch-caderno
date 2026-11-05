@@ -1,0 +1,17 @@
+Zahl Peças Palavra Observação
+13 drei + zehn dreizehn De 13 a 19: unidade + zehn
+16 sech + zehn sechzehn sechs perde o s
+17 sieb + zehn siebzehn sieben perde o en
+21 ein + und + zwanzig einundzwanzig eins vira ein
+58 acht + und + fünfzig achtundfünfzig Escreve-se tudo junto
+Zahl Dezena Formação Zahl Dezena Formação
+20 zwanzig zwei + zig 70 siebzig sieben perde o en
+30 dreißig única com ßig 80 achtzig acht + zig
+40 vierzig vier + zig 90 neunzig neun + zig
+50 fünfzig fünf + zig 100 hundert ou einhundert
+60 sechzig sechs perde o s
+Centenas e milhares
+A ordem é a mesma do português até chegar às dezenas: primeiro o milhar, depois a
+centena, e no fim o pedaço de 1 a 99, que continua com a unidade antes da dezena.
+Até 999.999 tudo se escreve numa palavra só.
+Lektion 1 / Die Zahlen 5
