@@ -1,4 +1,5 @@
 import { NavLink, useLocation } from 'react-router'
+import { logout, type AuthState } from '../auth'
 import { LESSON_PARTS, lessons } from '../content'
 import { VoiceSettings } from './VoiceSettings'
 
@@ -7,7 +8,7 @@ const TOOLS = [
   { to: '/progress', label: 'Fortschritt', hint: 'Progresso' },
 ]
 
-export function Sidebar({ onNavigate }: { onNavigate: () => void }) {
+export function Sidebar({ onNavigate, auth }: { onNavigate: () => void; auth: AuthState }) {
   const location = useLocation()
   const active = /^\/lessons\/(\d+)/.exec(location.pathname)?.[1]
 
@@ -61,6 +62,15 @@ export function Sidebar({ onNavigate }: { onNavigate: () => void }) {
       </ul>
 
       <VoiceSettings />
+
+      {auth.enabled && (
+        <div className="account">
+          <span className="account-email">{auth.email}</span>
+          <button type="button" className="account-logout" onClick={() => logout()}>
+            Sair
+          </button>
+        </div>
+      )}
     </nav>
   )
 }

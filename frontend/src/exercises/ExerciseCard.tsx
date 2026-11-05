@@ -46,6 +46,7 @@ function TextItem({ exercise, item, state, onChange }: { exercise: Exercise; ite
       autoCorrect="off"
       spellCheck={false}
       lang="de"
+      enterKeyHint="done"
       aria-label={`Resposta ${slot + 1}`}
       onChange={event => setSlot(slot, event.target.value)}
       onKeyDown={onKey}
@@ -54,7 +55,7 @@ function TextItem({ exercise, item, state, onChange }: { exercise: Exercise; ite
 
   const parts = item.prompt.split(GAP)
   return (
-    <li className={`item${verdictClass(state)}`}>
+    <li className={`item${exercise.kind === 'fill' ? ' item-fill' : ''}${verdictClass(state)}`}>
       <div className="item-line">
         {exercise.kind === 'fill' ? (
           <span className="item-prompt de">

@@ -75,6 +75,8 @@ export function ExercisesView({ lesson }: { lesson: Lesson }) {
         </Link>
       </div>
 
+      {error && <p className="error-text">{error}</p>}
+
       {saved && (
         <>
           <AttemptComparison current={saved.current} previous={saved.previous} />
@@ -93,11 +95,11 @@ export function ExercisesView({ lesson }: { lesson: Lesson }) {
       {!saved && (
         <div className="finish-bar">
           <span>
-            {answered} de {items.length} respondidos
+            {answered}/{items.length} respondidos
           </span>
           {error && <span className="error-text">{error}</span>}
           <button type="button" className="button primary" disabled={saving || answered === 0} onClick={finish}>
-            {saving ? 'Salvando…' : 'Finalizar e salvar'}
+            {saving ? 'Salvando…' : 'Finalizar'}
           </button>
         </div>
       )}

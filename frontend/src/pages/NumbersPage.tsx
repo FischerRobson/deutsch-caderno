@@ -153,6 +153,7 @@ export function NumbersPage() {
             autoComplete="off"
             autoCorrect="off"
             spellCheck={false}
+            enterKeyHint="go"
             lang={mode === 'to-words' ? 'de' : 'pt-BR'}
             placeholder={mode === 'to-words' ? 'por extenso, em alemão' : 'em algarismos'}
             onChange={event => setGiven(event.target.value)}
@@ -178,14 +179,15 @@ export function NumbersPage() {
         )}
       </section>
 
+      {error && <p className="error-text">{error}</p>}
+
       <div className="finish-bar">
         <span>
           Sessão: {correct}/{records.length} certos · {percent(sessionPercent)} · sequência {streak}
         </span>
-        {error && <span className="error-text">{error}</span>}
         {saved && !records.length && <span className="muted">Sessão salva: {percent(saved.percent)} em {saved.items} números.</span>}
         <button type="button" className="button" disabled={!records.length} onClick={save}>
-          Encerrar e salvar sessão
+          Salvar sessão
         </button>
       </div>
     </div>

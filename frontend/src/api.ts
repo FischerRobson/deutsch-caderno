@@ -1,3 +1,4 @@
+import { authorizedFetch } from './auth'
 import type { Verdict } from './lib/grading'
 
 export type AnswerRecord = {
@@ -61,7 +62,7 @@ export class ApiError extends Error {
 async function request<T>(path: string, init?: RequestInit): Promise<T> {
   let response: Response
   try {
-    response = await fetch(path, {
+    response = await authorizedFetch(path, {
       ...init,
       headers: { 'Content-Type': 'application/json', ...(init?.headers ?? {}) },
     })

@@ -1,7 +1,11 @@
 import { useEffect, useState } from 'react'
 import { Navigate, Route, Routes, useLocation } from 'react-router'
+import { startAuth, type AuthState } from './auth'
+import { BottomNav } from './components/BottomNav'
+import { LoginScreen } from './components/LoginScreen'
 import { Sidebar } from './components/Sidebar'
 import { MissingVoiceNotice } from './components/VoiceSettings'
+import { lessonByNumber } from './content'
 import { HomePage } from './pages/HomePage'
 import { LessonPage } from './pages/LessonPage'
 import { NumbersPage } from './pages/NumbersPage'
@@ -26,23 +30,42 @@ function useHashScroll() {
   }, [location.pathname, location.hash])
 }
 
+function topbarTitle(pathname: string): string {
+  const lesson = /^\/lessons\/(\d+)/.exec(pathname)
+  if (lesson) {
+    const found = lessonByNumber(Number(lesson[1]))
+    if (found) return `${found.number} · ${found.title}`
+  }
+  if (pathname.startsWith('/numbers')) return 'Zahlen-Trainer'
+  if (pathname.startsWith('/progress')) return 'Fortschritt'
+  return 'Deutsch'
+}
+
 export function App() {
+  const [auth, setAuth] = useState<AuthState | null>(null)
   const [menuOpen, setMenuOpen] = useState(false)
+  const location = useLocation()
   useHashScroll()
+
+  useEffect(() => {
+    startAuth().then(setAuth)
+  }, [])
+
+  useEffect(() => {
+    setMenuOpen(false)
+  }, [location.pathname])
+
+  if (!auth) return <div className="boot" aria-busy="true" />
+  if (auth.enabled && !auth.signedIn) return <LoginScreen error={auth.error} />
 
   return (
     <div className={`layout${menuOpen ? ' menu-open' : ''}`}>
       <div className="flag-strip" aria-hidden="true" />
       <header className="topbar">
-        <button type="button" className="menu-button" aria-label="Abrir menu" aria-expanded={menuOpen} onClick={() => setMenuOpen(o => !o)}>
-          <span />
-          <span />
-          <span />
-        </button>
-        <span className="topbar-title">Deutsch</span>
+        <span className="topbar-title">{topbarTitle(location.pathname)}</span>
       </header>
       <aside className="sidebar">
-        <Sidebar onNavigate={() => setMenuOpen(false)} />
+        <Sidebar onNavigate={() => setMenuOpen(false)} auth={auth} />
       </aside>
       <div className="scrim" onClick={() => setMenuOpen(false)} />
       <main className="main">
@@ -55,6 +78,7 @@ export function App() {
           <Route path="*" element={<Navigate to="/" replace />} />
         </Routes>
       </main>
+      <BottomNav menuOpen={menuOpen} onMenu={() => setMenuOpen(open => !open)} />
       <MissingVoiceNotice />
     </div>
   )
