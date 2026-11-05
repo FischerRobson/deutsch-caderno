@@ -35,6 +35,7 @@ start_dynamodb() {
 PIDS=()
 cleanup() {
   for pid in "${PIDS[@]}"; do
+    pkill -P "$pid" 2>/dev/null || true
     kill "$pid" 2>/dev/null || true
   done
 }
@@ -74,8 +75,16 @@ esac
 [[ -d frontend/node_modules ]] || (cd frontend && npm ci --no-audit --no-fund)
 start_dynamodb
 
-./mvnw -q -pl backend -am install -DskipTests
-(cd backend && exec ../mvnw -q quarkus:dev -Djvm.args="$JVM_OPTS" "${QUARKUS_OPTS[@]}" </dev/null) &
+run_api() {
+  while true; do
+    ./mvnw -q -pl backend -am install -DskipTests || true
+    (cd backend && ../mvnw -q quarkus:dev -Djvm.args="$JVM_OPTS" "${QUARKUS_OPTS[@]}" </dev/null) || true
+    echo "API stopped, starting it again ..."
+    sleep 2
+  done
+}
+
+run_api &
 PIDS+=($!)
 
 echo "Waiting for the API on http://localhost:8770 ..."
