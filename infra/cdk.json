@@ -1,0 +1,8 @@
+{
+  "app": "../mvnw -q -f pom.xml compile exec:java",
+  "context": {
+    "githubOwner": "FischerRobson",
+    "githubRepo": "deutsch-caderno",
+    "githubEnvironment": "production"
+  }
+}
