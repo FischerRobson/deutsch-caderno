@@ -1,0 +1,110 @@
+name: CI
+
+on:
+  pull_request:
+    branches: [master]
+  push:
+    branches: [master]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  version:
+    name: Version (greater than master)
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - name: Compare pom.xml version with the target branch
+        env:
+          BASE: ${{ github.base_ref }}
+        run: |
+          git fetch --depth=1 origin "$BASE"
+          git show "origin/$BASE:pom.xml" > "$RUNNER_TEMP/base-pom.xml"
+          pr=$(./version.sh)
+          base=$(./version.sh "$RUNNER_TEMP/base-pom.xml")
+          echo "PR version: $pr · $BASE version: $base"
+          [[ "$pr" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]] || { echo "::error file=pom.xml::version must be X.Y.Z; it is '$pr'"; exit 1; }
+          highest=$(printf '%s\n%s\n' "$base" "$pr" | sort -V | tail -n1)
+          if [[ "$pr" == "$base" || "$highest" != "$pr" ]]; then
+            echo "::error file=pom.xml::bump the version in pom.xml: it must be greater than $base ($BASE)"
+            exit 1
+          fi
+
+  frontend:
+    name: Site (content check, tests, build)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: "24"
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+      - run: npm ci --no-audit --no-fund
+        working-directory: frontend
+      - run: npm test
+        working-directory: frontend
+      - run: npm run build
+        working-directory: frontend
+      - uses: actions/upload-artifact@v4
+        with:
+          name: site
+          path: frontend/dist
+          retention-days: 1
+
+  backend:
+    name: API (tests + Lambda package)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-java@v5
+        with:
+          distribution: temurin
+          java-version: "21"
+          cache: maven
+      - uses: actions/cache@v4
+        with:
+          path: .dynamodb
+          key: dynamodb-local-v2
+      - run: tools/dynamodb-local.sh install
+      - name: Tests
+        run: ./mvnw -B verify
+      - name: Lambda package
+        run: ./mvnw -B -pl backend -am package -Plambda -DskipTests
+      - uses: actions/upload-artifact@v4
+        with:
+          name: function
+          path: backend/target/function.zip
+          retention-days: 1
+
+  infra:
+    name: Infrastructure (cdk synth)
+    needs: [frontend, backend]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-java@v5
+        with:
+          distribution: temurin
+          java-version: "21"
+          cache: maven
+      - uses: actions/setup-node@v5
+        with:
+          node-version: "24"
+      - uses: actions/download-artifact@v5
+        with:
+          name: site
+          path: frontend/dist
+      - uses: actions/download-artifact@v5
+        with:
+          name: function
+          path: backend/target
+      - run: ./mvnw -B -q -pl infra -am install -DskipTests
+      - run: npx -y aws-cdk@2.1147.0 synth --quiet -c ownerEmail=owner@example.com
+        working-directory: infra
