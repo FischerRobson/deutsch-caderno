@@ -14,6 +14,7 @@ USAGE
 }
 
 JVM_OPTS="-Djava.net.preferIPv4Stack=true"
+QUARKUS_OPTS=(-Dquarkus.analytics.disabled=true -Dquarkus.console.enabled=false)
 
 start_dynamodb() {
   tools/dynamodb-local.sh install
@@ -45,7 +46,7 @@ case "${1:-}" in
   api)
     start_dynamodb
     ./mvnw -q -pl backend -am install -DskipTests
-    ./mvnw -f backend quarkus:dev -Djvm.args="$JVM_OPTS"
+    (cd backend && ../mvnw quarkus:dev -Djvm.args="$JVM_OPTS" -Dquarkus.analytics.disabled=true)
     exit 0
     ;;
   test)
@@ -74,7 +75,7 @@ esac
 start_dynamodb
 
 ./mvnw -q -pl backend -am install -DskipTests
-./mvnw -q -f backend quarkus:dev -Djvm.args="$JVM_OPTS" -Dquarkus.console.enabled=false &
+(cd backend && exec ../mvnw -q quarkus:dev -Djvm.args="$JVM_OPTS" "${QUARKUS_OPTS[@]}" </dev/null) &
 PIDS+=($!)
 
 echo "Waiting for the API on http://localhost:8770 ..."
