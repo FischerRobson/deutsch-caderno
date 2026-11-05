@@ -1,5 +1,6 @@
 import { NavLink, useLocation } from 'react-router'
 import { LESSON_PARTS, lessons } from '../content'
+import { VoiceSettings } from './VoiceSettings'
 
 const TOOLS = [
   { to: '/numbers', label: 'Zahlen-Trainer', hint: 'Números sem fim' },
@@ -58,6 +59,8 @@ export function Sidebar({ onNavigate }: { onNavigate: () => void }) {
           </li>
         ))}
       </ul>
+
+      <VoiceSettings />
     </nav>
   )
 }

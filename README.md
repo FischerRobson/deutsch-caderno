@@ -97,6 +97,13 @@ When the PDF changes:
 
 ## Patch notes
 
+### 0.1.1
+
+- Audio always uses a German voice, preferring natural and online voices; a voice picker with a test button sits in
+  the sidebar and the choice is remembered.
+- Without a German voice the audio stays off and a notice explains how to install one, instead of reading German
+  with a Portuguese voice.
+
 ### 0.1.0
 
 - Lesson 1 (Die Zahlen) from the notebook: Lesetext with notes and translation, Wortschatz, Grammatik, Übungen and

@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react'
 import { Navigate, Route, Routes, useLocation } from 'react-router'
 import { Sidebar } from './components/Sidebar'
+import { MissingVoiceNotice } from './components/VoiceSettings'
 import { HomePage } from './pages/HomePage'
 import { LessonPage } from './pages/LessonPage'
 import { NumbersPage } from './pages/NumbersPage'
@@ -54,6 +55,7 @@ export function App() {
           <Route path="*" element={<Navigate to="/" replace />} />
         </Routes>
       </main>
+      <MissingVoiceNotice />
     </div>
   )
 }
