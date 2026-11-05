@@ -15,6 +15,7 @@ describe('levenshtein', () => {
     ['', '', 0],
     ['vier', 'vier', 0],
     ['vier', 'vir', 1],
+    ['neun', 'nuen', 1],
     ['kitten', 'sitting', 3],
     ['', 'abc', 3],
   ])('%s → %s is %i', (a, b, d) => {
@@ -43,6 +44,7 @@ describe('grade', () => {
   it('says almost for a small typo', () => {
     expect(grade('vir', ['vier'])).toMatchObject({ verdict: 'almost', reasons: ['typo'] })
     expect(grade('Schuhle', ['Schule'])).toMatchObject({ verdict: 'almost', reasons: ['typo'] })
+    expect(grade('nuen', ['neun'])).toMatchObject({ verdict: 'almost', reasons: ['typo'] })
   })
 
   it('does not forgive typos on very short words', () => {

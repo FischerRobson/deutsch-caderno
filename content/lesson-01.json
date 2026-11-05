@@ -838,6 +838,9 @@
                 "achtundfünfzig",
                 "Escreve-se tudo junto"
               ]
+            ],
+            "germanColumns": [
+              2
             ]
           },
           {
@@ -893,6 +896,9 @@
                 "hundert",
                 "ou einhundert"
               ]
+            ],
+            "germanColumns": [
+              1
             ]
           }
         ]
@@ -983,6 +989,9 @@
                 "zwei Millionen",
                 "plural: Millionen"
               ]
+            ],
+            "germanColumns": [
+              2
             ]
           },
           {

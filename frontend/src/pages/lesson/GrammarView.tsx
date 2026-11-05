@@ -32,7 +32,7 @@ function Block({ block }: { block: GrammarBlock }) {
           {block.rows.map((row, index) => (
             <tr key={index}>
               {row.map((cell, cellIndex) => (
-                <td key={cellIndex} className={cellIndex === 0 ? 'cell-key' : undefined}>
+                <td key={cellIndex} className={cellIndex === 0 ? 'cell-key' : block.germanColumns?.includes(cellIndex) ? 'de' : undefined}>
                   <Rich text={cell} />
                 </td>
               ))}

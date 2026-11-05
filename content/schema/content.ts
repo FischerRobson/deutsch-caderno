@@ -68,7 +68,7 @@ export type Vocabulary = {
 export type GrammarBlock =
   | { type: 'text'; rich: Rich }
   | { type: 'callout'; tone: 'important' | 'tip'; paragraphs: Rich[] }
-  | { type: 'table'; columns: string[]; rows: Rich[][] }
+  | { type: 'table'; columns: string[]; rows: Rich[][]; germanColumns?: number[] }
 
 export type GrammarSection = {
   id: string

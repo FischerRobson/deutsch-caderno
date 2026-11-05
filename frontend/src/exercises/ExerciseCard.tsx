@@ -148,7 +148,12 @@ function MatchExercise({ exercise, state, onChange }: Props) {
         <ul className="match-right">
           {columns.map(option => (
             <li key={option}>
-              <button type="button" className="match-cell prompt-number" disabled={!selected || used.has(option)} onClick={() => connect(option)}>
+              <button
+                type="button"
+                className={`match-cell prompt-number${used.has(option) ? ' used' : ''}`}
+                disabled={used.has(option)}
+                onClick={() => connect(option)}
+              >
                 {option}
               </button>
             </li>

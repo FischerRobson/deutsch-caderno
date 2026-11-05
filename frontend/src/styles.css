@@ -750,10 +750,6 @@ a {
   background: var(--paper-2);
 }
 
-.grammar-table td:nth-child(3) {
-  font-family: var(--font-text);
-}
-
 .cell-key {
   font-family: var(--font-display);
   font-weight: 800;
@@ -1064,7 +1060,7 @@ a {
   cursor: default;
 }
 
-.match-right .match-cell:disabled {
+.match-right .match-cell.used {
   opacity: 0.35;
 }
 
@@ -1401,7 +1397,7 @@ a {
   color: var(--ink);
 }
 
-.selected-row td {
+.selected-row td:first-child {
   box-shadow: inset 4px 0 0 var(--gold);
 }
 
@@ -1431,6 +1427,19 @@ a {
 
 .translation-table td {
   width: 50%;
+}
+
+@media (hover: none) {
+  .note-pop {
+    position: fixed;
+    left: 16px;
+    right: 16px;
+    bottom: calc(16px + env(safe-area-inset-bottom));
+    top: auto;
+    transform: none;
+    max-width: none;
+    font-size: 15px;
+  }
 }
 
 @media (max-width: 860px) {

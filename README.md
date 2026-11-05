@@ -1,3 +1,107 @@
 # deutsch-caderno
 
 Personal German study site built from the study notebook `content/source/Deutsch_Caderno.pdf`.
+Every lesson has a reading text with notes, vocabulary, grammar and exercises that are corrected on the spot.
+Attempts are saved so you can redo a lesson and compare it with earlier tries.
+
+## Architecture
+
+```
+Browser ── React + Vite (frontend/) ── /api/* ──► Quarkus (backend/, Java 21) ──► DynamoDB
+                     │
+                     └── content/*.json bundled at build time
+```
+
+| Folder | Role |
+|---|---|
+| `content/` | Lesson JSON extracted from the PDF, `tags.json`, `ids.lock.json`, the PDF and its page texts |
+| `content/schema/content.ts` | Content schema, shared by the frontend and the content check |
+| `frontend/` | React + TypeScript. Grading, number generator and sampling run here |
+| `backend/` | Quarkus REST API. It only stores and aggregates: attempts, tag stats, mistakes |
+| `tools/content-extract/` | PDFBox page text extractor (`./extract.sh`) |
+| `tools/content-check/` | Validates the JSON against the schema and the PDF text |
+| `tools/dynamodb-local.sh` | Downloads and runs DynamoDB Local (a Java jar, no Docker) |
+
+### Frontend
+
+- Lessons are discovered from `content/lesson-*.json`, so a new lesson file shows up in the sidebar after a build.
+- Lesetext: highlighted words open their note on hover or tap; the translation stays behind a button.
+- Exercises: write, fill gaps, match pairs, true/false, choice, ordering and open answers. Tolerant grading:
+  - case, spaces and edge punctuation are ignored;
+  - `ae`, `oe`, `ue`, `ss` are accepted for `ä`, `ö`, `ü`, `ß`;
+  - a missing umlaut or a small typo (Damerau-Levenshtein ≤ 1 for words up to 5 letters, ≤ 2 for longer ones) is
+    "quase";
+  - a different valid number is never treated as a typo;
+  - known mistakes get a reason and a link to the grammar section of their tag (wrong article, word order, unit
+    before ten, `sechs`/`sieben` shortening, `dreißig`, `ein`/`eins`).
+- Score: correct 1, almost 0.5, wrong 0. Open answers do not count.
+- Zahlen-Trainer: endless numbers from 0 to 1.000.000 (digits to words, words to digits, listening), with the
+  lesson 1 rules, plus a years mode (`neunzehnhundert…`).
+- Audio uses the browser German voice (Web Speech API).
+
+### API
+
+Every endpoint except `/api/version` belongs to the signed-in user. Locally `deutsch.auth.open=true` uses the user
+`local`.
+
+| Endpoint | Description |
+|---|---|
+| `GET /api/version` | Live version, the same as `pom.xml` |
+| `POST /api/attempts` | Saves an attempt (scope `lesson:l01`, `numbers`, …) and updates tag stats and mistakes |
+| `GET /api/attempts?scope=&limit=` | Attempt summaries, newest first |
+| `GET /api/attempts/{id}` | One attempt with every answer |
+| `GET /api/progress/timeline?scope=` | Attempt scores in time order |
+| `GET /api/stats/tags` | Seen, wrong and almost per grammar tag, with error rate |
+| `GET /api/mistakes?tag=`, `DELETE /api/mistakes/{itemId}` | Open mistakes (an item leaves the list when answered correctly) |
+
+### DynamoDB (single table)
+
+| Item | pk | sk | Notes |
+|---|---|---|---|
+| Attempt | `USER#{sub}` | `ATTEMPT#{id}` | `id` is time-sortable; summary attributes plus `answers` as JSON |
+| GSI `gsi1` | `USER#{sub}#SCOPE#{scope}` | `{id}` | attempts of one lesson in order |
+| Tag stat | `USER#{sub}` | `TAGSTAT#{tag}` | `seen`, `wrong`, `almost` counters (`ADD`) |
+| Mistake | `USER#{sub}` | `MISTAKE#{itemId}` | last answer, count, tags |
+
+Number trainer answers feed tag stats but not the mistake list.
+
+## Run locally
+
+Requirements: Java 21 and Node 24 (the content check runs TypeScript directly).
+
+```bash
+./run.sh          # DynamoDB Local :8771 + API :8770 + site http://localhost:5174
+./run.sh api      # DynamoDB Local + API in Quarkus dev mode
+./run.sh test     # content check, frontend tests, backend tests
+./run.sh reset    # delete local DynamoDB data
+```
+
+The first run downloads DynamoDB Local into `.dynamodb/`. Backend tests start their own in-memory DynamoDB Local.
+
+## Content
+
+Content lives in `content/lesson-NN.json` following `content/schema/content.ts`. Rich text uses `**bold**`,
+`[[red]]` and `==yellow highlight==`. Tags (`tags.json`) point to the grammar section or vocabulary group that
+explains a rule; exercises, items and sentences carry them.
+
+When the PDF changes:
+
+1. Replace `content/source/Deutsch_Caderno.pdf` and run `./extract.sh`. The git diff of `content/source/pages/`
+   shows which pages changed.
+2. Update the affected JSON (the `update-content` Claude Code skill in `.claude/skills` describes the rules).
+3. Run `node tools/content-check/check.ts`. It fails on words that are not in the PDF pages, broken note anchors,
+   refs and tags, and on ids that were added or removed. Accept intended id changes with `--update-lock`; ids are
+   never reused, so progress stays attached to the same item.
+
+`npm run build` runs the content check first.
+
+## Patch notes
+
+### 0.1.0
+
+- Lesson 1 (Die Zahlen) from the notebook: Lesetext with notes and translation, Wortschatz, Grammatik, Übungen and
+  Lösungen.
+- Interactive exercises with tolerant grading, reasons and links to grammar.
+- Zahlen-Trainer from 0 to 1.000.000 and years.
+- Attempts saved to DynamoDB, comparison per exercise and evolution chart.
+- Tag stats and mistake list recorded by the API (pages come later).

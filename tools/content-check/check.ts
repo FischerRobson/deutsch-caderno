@@ -155,6 +155,8 @@ function checkLesson(file: string, tags: TagIndex, ids: Map<string, string>) {
       if (block.type === 'callout') block.paragraphs.forEach(p => checkCoverage(where, p, known))
       if (block.type === 'table') {
         checkCoverage(where, block.columns.join(' '), known)
+        for (const index of block.germanColumns ?? [])
+          if (index < 0 || index >= block.columns.length) fail(where, `germanColumns index ${index} out of range`)
         block.rows.forEach(row => {
           if (row.length !== block.columns.length) fail(where, `row has ${row.length} cells, expected ${block.columns.length}`)
           checkCoverage(where, row.join(' '), known)
