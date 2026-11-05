@@ -1,0 +1,13 @@
+{
+  "numeros-0-12": { "label": "Números de 0 a 12", "lesson": "l01", "part": "vocabulary", "anchor": "de-0-a-12" },
+  "pronuncia": { "label": "Pronúncia", "lesson": "l01", "part": "vocabulary", "anchor": "sons" },
+  "artigos": { "label": "Artigos der, die, das", "lesson": "l01", "part": "vocabulary", "anchor": "substantivos" },
+  "plural": { "label": "Plural dos substantivos", "lesson": "l01", "part": "vocabulary", "anchor": "substantivos" },
+  "nein-nicht": { "label": "nein × nicht", "lesson": "l01", "part": "vocabulary", "anchor": "palavras-pequenas" },
+  "numeros-13-19": { "label": "Números de 13 a 19", "lesson": "l01", "part": "grammar", "anchor": "de-13-a-99" },
+  "dezenas": { "label": "Dezenas (20 a 90)", "lesson": "l01", "part": "grammar", "anchor": "de-13-a-99" },
+  "unidade-antes-dezena": { "label": "Unidade antes da dezena", "lesson": "l01", "part": "grammar", "anchor": "de-13-a-99" },
+  "centenas-milhares": { "label": "Centenas e milhares", "lesson": "l01", "part": "grammar", "anchor": "centenas-e-milhares" },
+  "anos": { "label": "Anos", "lesson": "l01", "part": "grammar", "anchor": "centenas-e-milhares" },
+  "contas": { "label": "Contas", "lesson": "l01", "part": "grammar", "anchor": "centenas-e-milhares" }
+}
