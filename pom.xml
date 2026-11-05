@@ -15,5 +15,6 @@
 
     <modules>
         <module>tools/content-extract</module>
+        <module>backend</module>
     </modules>
 </project>
