@@ -3,8 +3,12 @@
   "number": 1,
   "title": "Die Zahlen",
   "subtitle": "Os números de 0 a 1.000.000",
+  "navLabel": "Os números",
   "goal": "Ao final desta lição você vai contar, entender e escrever números em alemão, e vai saber montar sozinho qualquer número, das unidades aos milhões.",
-  "pages": [1, 8],
+  "pages": [
+    1,
+    8
+  ],
   "lesetext": {
     "intro": "Leia sem traduzir. As imagens e o contexto explicam as palavras novas, como no método natural; as notas ao lado ajudam nas destacadas em amarelo. A tradução está no fim da lição, só para conferir depois.",
     "blocks": [
@@ -15,21 +19,41 @@
             "id": "l01.s01",
             "de": "Hier ist eine Hand.",
             "pt": "Aqui está uma mão.",
-            "notes": [{ "anchor": "Hier", "term": "hier", "text": "aqui (o contrário de da, lá)" }],
+            "notes": [
+              {
+                "anchor": "Hier",
+                "term": "hier",
+                "text": "aqui (o contrário de da, lá)"
+              }
+            ],
             "tags": []
           },
           {
             "id": "l01.s02",
             "de": "Die Hand hat Finger.",
             "pt": "A mão tem dedos.",
-            "notes": [{ "anchor": "hat", "term": "hat", "text": "tem (do verbo haben)" }],
-            "tags": ["artigos"]
+            "notes": [
+              {
+                "anchor": "hat",
+                "term": "hat",
+                "text": "tem (do verbo haben)"
+              }
+            ],
+            "tags": [
+              "artigos"
+            ]
           },
           {
             "id": "l01.s03",
             "de": "Wie viele Finger hat die Hand?",
             "pt": "Quantos dedos a mão tem?",
-            "notes": [{ "anchor": "Wie viele", "term": "wie viele?", "text": "quantos?" }],
+            "notes": [
+              {
+                "anchor": "Wie viele",
+                "term": "wie viele?",
+                "text": "quantos?"
+              }
+            ],
             "tags": []
           },
           {
@@ -37,7 +61,9 @@
             "de": "Die Hand hat fünf Finger: eins, zwei, drei, vier, fünf.",
             "pt": "A mão tem cinco dedos: um, dois, três, quatro, cinco.",
             "notes": [],
-            "tags": ["numeros-0-12"]
+            "tags": [
+              "numeros-0-12"
+            ]
           }
         ]
       },
@@ -48,22 +74,46 @@
             "id": "l01.s05",
             "de": "Hier ist noch eine Hand.",
             "pt": "Aqui está mais uma mão.",
-            "notes": [{ "anchor": "noch", "term": "noch", "text": "mais (noch eine: mais uma)" }],
+            "notes": [
+              {
+                "anchor": "noch",
+                "term": "noch",
+                "text": "mais (noch eine: mais uma)"
+              }
+            ],
             "tags": []
           },
           {
             "id": "l01.s06",
             "de": "Zwei Hände haben zehn Finger.",
             "pt": "Duas mãos têm dez dedos.",
-            "notes": [{ "anchor": "Hände", "term": "Hände", "text": "plural de Hand" }],
-            "tags": ["numeros-0-12", "plural"]
+            "notes": [
+              {
+                "anchor": "Hände",
+                "term": "Hände",
+                "text": "plural de Hand"
+              }
+            ],
+            "tags": [
+              "numeros-0-12",
+              "plural"
+            ]
           },
           {
             "id": "l01.s07",
             "de": "Fünf und fünf ist zehn.",
             "pt": "Cinco e cinco são dez.",
-            "notes": [{ "anchor": "und", "term": "und", "text": "e (5 und 5 = 5 + 5)" }],
-            "tags": ["numeros-0-12", "contas"]
+            "notes": [
+              {
+                "anchor": "und",
+                "term": "und",
+                "text": "e (5 und 5 = 5 + 5)"
+              }
+            ],
+            "tags": [
+              "numeros-0-12",
+              "contas"
+            ]
           }
         ]
       },
@@ -75,38 +125,56 @@
             "de": "Paul hat zwei Hände.",
             "pt": "Paul tem duas mãos.",
             "notes": [],
-            "tags": ["numeros-0-12"]
+            "tags": [
+              "numeros-0-12"
+            ]
           },
           {
             "id": "l01.s09",
             "de": "Er hat zehn Finger.",
             "pt": "Ele tem dez dedos.",
             "notes": [],
-            "tags": ["numeros-0-12"]
+            "tags": [
+              "numeros-0-12"
+            ]
           },
           {
             "id": "l01.s10",
             "de": "Hat Paul elf Finger?",
             "pt": "Paul tem onze dedos?",
             "notes": [],
-            "tags": ["numeros-0-12"]
+            "tags": [
+              "numeros-0-12"
+            ]
           },
           {
             "id": "l01.s11",
             "de": "Nein, Paul hat nicht elf Finger.",
             "pt": "Não, Paul não tem onze dedos.",
             "notes": [
-              { "anchor": "Nein", "term": "nein", "text": "não, como resposta (o contrário de ja, sim)" },
-              { "anchor": "nicht", "term": "nicht", "text": "não, dentro da frase" }
+              {
+                "anchor": "Nein",
+                "term": "nein",
+                "text": "não, como resposta (o contrário de ja, sim)"
+              },
+              {
+                "anchor": "nicht",
+                "term": "nicht",
+                "text": "não, dentro da frase"
+              }
             ],
-            "tags": ["nein-nicht"]
+            "tags": [
+              "nein-nicht"
+            ]
           },
           {
             "id": "l01.s12",
             "de": "Er hat zehn Finger.",
             "pt": "Ele tem dez dedos.",
             "notes": [],
-            "tags": ["numeros-0-12"]
+            "tags": [
+              "numeros-0-12"
+            ]
           }
         ]
       },
@@ -117,15 +185,32 @@
             "id": "l01.s13",
             "de": "Hier ist ein Buch.",
             "pt": "Aqui está um livro.",
-            "notes": [{ "anchor": "Buch", "term": "das Buch", "text": "livro" }],
-            "tags": ["artigos"]
+            "notes": [
+              {
+                "anchor": "Buch",
+                "term": "das Buch",
+                "text": "livro"
+              }
+            ],
+            "tags": [
+              "artigos"
+            ]
           },
           {
             "id": "l01.s14",
             "de": "Das Buch hat Seiten.",
             "pt": "O livro tem páginas.",
-            "notes": [{ "anchor": "Seiten", "term": "die Seite", "text": "página (plural: Seiten)" }],
-            "tags": ["artigos", "plural"]
+            "notes": [
+              {
+                "anchor": "Seiten",
+                "term": "die Seite",
+                "text": "página (plural: Seiten)"
+              }
+            ],
+            "tags": [
+              "artigos",
+              "plural"
+            ]
           },
           {
             "id": "l01.s15",
@@ -139,7 +224,10 @@
             "de": "Das Buch hat hundert Seiten: Seite eins, Seite zwei, Seite drei ... Seite neunundneunzig, Seite hundert.",
             "pt": "O livro tem cem páginas: página um, página dois, página três ... página noventa e nove, página cem.",
             "notes": [],
-            "tags": ["unidade-antes-dezena", "centenas-milhares"]
+            "tags": [
+              "unidade-antes-dezena",
+              "centenas-milhares"
+            ]
           }
         ]
       },
@@ -151,31 +239,54 @@
             "de": "Hier sind zehn Bücher.",
             "pt": "Aqui estão dez livros.",
             "notes": [
-              { "anchor": "sind", "term": "sind", "text": "são, estão (plural de ist)" },
-              { "anchor": "Bücher", "term": "Bücher", "text": "plural de Buch" }
+              {
+                "anchor": "sind",
+                "term": "sind",
+                "text": "são, estão (plural de ist)"
+              },
+              {
+                "anchor": "Bücher",
+                "term": "Bücher",
+                "text": "plural de Buch"
+              }
             ],
-            "tags": ["plural"]
+            "tags": [
+              "plural"
+            ]
           },
           {
             "id": "l01.s18",
             "de": "Ein Buch hat hundert Seiten.",
             "pt": "Um livro tem cem páginas.",
             "notes": [],
-            "tags": ["centenas-milhares"]
+            "tags": [
+              "centenas-milhares"
+            ]
           },
           {
             "id": "l01.s19",
             "de": "Zehn Bücher haben tausend Seiten.",
             "pt": "Dez livros têm mil páginas.",
             "notes": [],
-            "tags": ["centenas-milhares"]
+            "tags": [
+              "centenas-milhares"
+            ]
           },
           {
             "id": "l01.s20",
             "de": "Zehn mal hundert ist tausend.",
             "pt": "Dez vezes cem são mil.",
-            "notes": [{ "anchor": "mal", "term": "mal", "text": "vezes (10 × 100)" }],
-            "tags": ["contas", "centenas-milhares"]
+            "notes": [
+              {
+                "anchor": "mal",
+                "term": "mal",
+                "text": "vezes (10 × 100)"
+              }
+            ],
+            "tags": [
+              "contas",
+              "centenas-milhares"
+            ]
           }
         ]
       },
@@ -187,24 +298,45 @@
             "de": "Die Schule hat viele Bücher.",
             "pt": "A escola tem muitos livros.",
             "notes": [
-              { "anchor": "Schule", "term": "die Schule", "text": "escola" },
-              { "anchor": "viele", "term": "viele", "text": "muitos, muitas" }
+              {
+                "anchor": "Schule",
+                "term": "die Schule",
+                "text": "escola"
+              },
+              {
+                "anchor": "viele",
+                "term": "viele",
+                "text": "muitos, muitas"
+              }
             ],
-            "tags": ["artigos"]
+            "tags": [
+              "artigos"
+            ]
           },
           {
             "id": "l01.s22",
             "de": "Sie hat nicht zehn Bücher, sie hat tausend Bücher!",
             "pt": "Ela não tem dez livros, ela tem mil livros!",
-            "notes": [{ "anchor": "Sie", "term": "sie", "text": "ela (aqui, a escola)" }],
-            "tags": ["nein-nicht", "centenas-milhares"]
+            "notes": [
+              {
+                "anchor": "Sie",
+                "term": "sie",
+                "text": "ela (aqui, a escola)"
+              }
+            ],
+            "tags": [
+              "nein-nicht",
+              "centenas-milhares"
+            ]
           },
           {
             "id": "l01.s23",
             "de": "Tausend Bücher haben hunderttausend Seiten.",
             "pt": "Mil livros têm cem mil páginas.",
             "notes": [],
-            "tags": ["centenas-milhares"]
+            "tags": [
+              "centenas-milhares"
+            ]
           },
           {
             "id": "l01.s24",
@@ -226,19 +358,149 @@
         "title": "De 0 a 12",
         "subtitle": "a base de todos os números",
         "entries": [
-          { "id": "v.null", "de": "null", "pos": "number", "value": 0, "pronunciation": "[nul]", "pt": "0", "lessons": ["l01"] },
-          { "id": "v.eins", "de": "eins", "pos": "number", "value": 1, "pronunciation": "[áins]", "pt": "1", "lessons": ["l01"] },
-          { "id": "v.zwei", "de": "zwei", "pos": "number", "value": 2, "pronunciation": "[tsvái]", "pt": "2", "lessons": ["l01"] },
-          { "id": "v.drei", "de": "drei", "pos": "number", "value": 3, "pronunciation": "[drái]", "pt": "3", "lessons": ["l01"] },
-          { "id": "v.vier", "de": "vier", "pos": "number", "value": 4, "pronunciation": "[fíâ]", "pt": "4", "lessons": ["l01"] },
-          { "id": "v.fuenf", "de": "fünf", "pos": "number", "value": 5, "pronunciation": "[fünf]", "pt": "5", "lessons": ["l01"] },
-          { "id": "v.sechs", "de": "sechs", "pos": "number", "value": 6, "pronunciation": "[zéks]", "pt": "6", "lessons": ["l01"] },
-          { "id": "v.sieben", "de": "sieben", "pos": "number", "value": 7, "pronunciation": "[zíben]", "pt": "7", "lessons": ["l01"] },
-          { "id": "v.acht", "de": "acht", "pos": "number", "value": 8, "pronunciation": "[arrt]", "pt": "8", "lessons": ["l01"] },
-          { "id": "v.neun", "de": "neun", "pos": "number", "value": 9, "pronunciation": "[nóin]", "pt": "9", "lessons": ["l01"] },
-          { "id": "v.zehn", "de": "zehn", "pos": "number", "value": 10, "pronunciation": "[tsêen]", "pt": "10", "lessons": ["l01"] },
-          { "id": "v.elf", "de": "elf", "pos": "number", "value": 11, "pronunciation": "[élf]", "pt": "11", "lessons": ["l01"] },
-          { "id": "v.zwoelf", "de": "zwölf", "pos": "number", "value": 12, "pronunciation": "[tsvölf]", "pt": "12", "lessons": ["l01"] }
+          {
+            "id": "v.null",
+            "de": "null",
+            "pos": "number",
+            "value": 0,
+            "pronunciation": "[nul]",
+            "pt": "0",
+            "lessons": [
+              "l01"
+            ]
+          },
+          {
+            "id": "v.eins",
+            "de": "eins",
+            "pos": "number",
+            "value": 1,
+            "pronunciation": "[áins]",
+            "pt": "1",
+            "lessons": [
+              "l01"
+            ]
+          },
+          {
+            "id": "v.zwei",
+            "de": "zwei",
+            "pos": "number",
+            "value": 2,
+            "pronunciation": "[tsvái]",
+            "pt": "2",
+            "lessons": [
+              "l01"
+            ]
+          },
+          {
+            "id": "v.drei",
+            "de": "drei",
+            "pos": "number",
+            "value": 3,
+            "pronunciation": "[drái]",
+            "pt": "3",
+            "lessons": [
+              "l01"
+            ]
+          },
+          {
+            "id": "v.vier",
+            "de": "vier",
+            "pos": "number",
+            "value": 4,
+            "pronunciation": "[fíâ]",
+            "pt": "4",
+            "lessons": [
+              "l01"
+            ]
+          },
+          {
+            "id": "v.fuenf",
+            "de": "fünf",
+            "pos": "number",
+            "value": 5,
+            "pronunciation": "[fünf]",
+            "pt": "5",
+            "lessons": [
+              "l01"
+            ]
+          },
+          {
+            "id": "v.sechs",
+            "de": "sechs",
+            "pos": "number",
+            "value": 6,
+            "pronunciation": "[zéks]",
+            "pt": "6",
+            "lessons": [
+              "l01"
+            ]
+          },
+          {
+            "id": "v.sieben",
+            "de": "sieben",
+            "pos": "number",
+            "value": 7,
+            "pronunciation": "[zíben]",
+            "pt": "7",
+            "lessons": [
+              "l01"
+            ]
+          },
+          {
+            "id": "v.acht",
+            "de": "acht",
+            "pos": "number",
+            "value": 8,
+            "pronunciation": "[arrt]",
+            "pt": "8",
+            "lessons": [
+              "l01"
+            ]
+          },
+          {
+            "id": "v.neun",
+            "de": "neun",
+            "pos": "number",
+            "value": 9,
+            "pronunciation": "[nóin]",
+            "pt": "9",
+            "lessons": [
+              "l01"
+            ]
+          },
+          {
+            "id": "v.zehn",
+            "de": "zehn",
+            "pos": "number",
+            "value": 10,
+            "pronunciation": "[tsêen]",
+            "pt": "10",
+            "lessons": [
+              "l01"
+            ]
+          },
+          {
+            "id": "v.elf",
+            "de": "elf",
+            "pos": "number",
+            "value": 11,
+            "pronunciation": "[élf]",
+            "pt": "11",
+            "lessons": [
+              "l01"
+            ]
+          },
+          {
+            "id": "v.zwoelf",
+            "de": "zwölf",
+            "pos": "number",
+            "value": 12,
+            "pronunciation": "[tsvölf]",
+            "pt": "12",
+            "lessons": [
+              "l01"
+            ]
+          }
         ]
       },
       {
@@ -247,9 +509,39 @@
         "title": "Os grandes",
         "subtitle": "centena, milhar e milhão",
         "entries": [
-          { "id": "v.hundert", "de": "hundert", "pos": "number", "value": 100, "pronunciation": "[húndert]", "pt": "100", "lessons": ["l01"] },
-          { "id": "v.tausend", "de": "tausend", "pos": "number", "value": 1000, "pronunciation": "[táuzent]", "pt": "1.000", "lessons": ["l01"] },
-          { "id": "v.eine-million", "de": "eine Million", "pos": "number", "value": 1000000, "pronunciation": "[áine milión]", "pt": "1.000.000", "lessons": ["l01"] }
+          {
+            "id": "v.hundert",
+            "de": "hundert",
+            "pos": "number",
+            "value": 100,
+            "pronunciation": "[húndert]",
+            "pt": "100",
+            "lessons": [
+              "l01"
+            ]
+          },
+          {
+            "id": "v.tausend",
+            "de": "tausend",
+            "pos": "number",
+            "value": 1000,
+            "pronunciation": "[táuzent]",
+            "pt": "1.000",
+            "lessons": [
+              "l01"
+            ]
+          },
+          {
+            "id": "v.eine-million",
+            "de": "eine Million",
+            "pos": "number",
+            "value": 1000000,
+            "pronunciation": "[áine milión]",
+            "pt": "1.000.000",
+            "lessons": [
+              "l01"
+            ]
+          }
         ]
       },
       {
@@ -257,18 +549,54 @@
         "kind": "sounds",
         "title": "Sons que não existem em português",
         "sounds": [
-          { "letters": "z", "text": "soa [ts], como em \"tsé-tsé\": zwei, zehn" },
-          { "letters": "ei", "text": "soa [ái]: eins, drei" },
-          { "letters": "s", "text": "antes de vogal soa [z]: sechs, sieben" },
-          { "letters": "eu", "text": "soa [ói]: neun" },
-          { "letters": "ch", "text": "depois de a, o, u: [rr] raspado na garganta, como o \"rr\" carioca: acht" },
-          { "letters": "ie", "text": "soa [i] longo: vier, sieben" },
-          { "letters": "ü", "text": "diga \"i\" com os lábios de \"u\": fünf" },
-          { "letters": "ö", "text": "diga \"ê\" com os lábios de \"o\": zwölf" },
-          { "letters": "v", "text": "soa [f]: vier" },
-          { "letters": "r final", "text": "quase some, vira [â]: vier" },
-          { "letters": "sch", "text": "soa [ch], como em \"chuva\": Schule" },
-          { "letters": "ß", "text": "é um ss: dreißig" }
+          {
+            "letters": "z",
+            "text": "soa [ts], como em \"tsé-tsé\": zwei, zehn"
+          },
+          {
+            "letters": "ei",
+            "text": "soa [ái]: eins, drei"
+          },
+          {
+            "letters": "s",
+            "text": "antes de vogal soa [z]: sechs, sieben"
+          },
+          {
+            "letters": "eu",
+            "text": "soa [ói]: neun"
+          },
+          {
+            "letters": "ch",
+            "text": "depois de a, o, u: [rr] raspado na garganta, como o \"rr\" carioca: acht"
+          },
+          {
+            "letters": "ie",
+            "text": "soa [i] longo: vier, sieben"
+          },
+          {
+            "letters": "ü",
+            "text": "diga \"i\" com os lábios de \"u\": fünf"
+          },
+          {
+            "letters": "ö",
+            "text": "diga \"ê\" com os lábios de \"o\": zwölf"
+          },
+          {
+            "letters": "v",
+            "text": "soa [f]: vier"
+          },
+          {
+            "letters": "r final",
+            "text": "quase some, vira [â]: vier"
+          },
+          {
+            "letters": "sch",
+            "text": "soa [ch], como em \"chuva\": Schule"
+          },
+          {
+            "letters": "ß",
+            "text": "é um ss: dreißig"
+          }
         ]
       },
       {
@@ -278,12 +606,78 @@
         "title": "Substantivos",
         "subtitle": "com artigo, pronúncia e plural",
         "entries": [
-          { "id": "v.finger", "de": "Finger", "article": "der", "plural": "Finger", "pos": "noun", "pronunciation": "[fínga]", "pt": "dedo (da mão)", "lessons": ["l01"] },
-          { "id": "v.seite", "de": "Seite", "article": "die", "plural": "Seiten", "pos": "noun", "pronunciation": "[záite]", "pt": "página", "lessons": ["l01"] },
-          { "id": "v.hand", "de": "Hand", "article": "die", "plural": "Hände", "pos": "noun", "pronunciation": "[hant]", "pt": "mão", "lessons": ["l01"] },
-          { "id": "v.schule", "de": "Schule", "article": "die", "plural": "Schulen", "pos": "noun", "pronunciation": "[chúle]", "pt": "escola", "lessons": ["l01"] },
-          { "id": "v.buch", "de": "Buch", "article": "das", "plural": "Bücher", "pos": "noun", "pronunciation": "[burr]", "pt": "livro", "lessons": ["l01"] },
-          { "id": "v.zahl", "de": "Zahl", "article": "die", "plural": "Zahlen", "pos": "noun", "pronunciation": "[tsál]", "pt": "número", "lessons": ["l01"] }
+          {
+            "id": "v.finger",
+            "de": "Finger",
+            "article": "der",
+            "plural": "Finger",
+            "pos": "noun",
+            "pronunciation": "[fínga]",
+            "pt": "dedo (da mão)",
+            "lessons": [
+              "l01"
+            ]
+          },
+          {
+            "id": "v.seite",
+            "de": "Seite",
+            "article": "die",
+            "plural": "Seiten",
+            "pos": "noun",
+            "pronunciation": "[záite]",
+            "pt": "página",
+            "lessons": [
+              "l01"
+            ]
+          },
+          {
+            "id": "v.hand",
+            "de": "Hand",
+            "article": "die",
+            "plural": "Hände",
+            "pos": "noun",
+            "pronunciation": "[hant]",
+            "pt": "mão",
+            "lessons": [
+              "l01"
+            ]
+          },
+          {
+            "id": "v.schule",
+            "de": "Schule",
+            "article": "die",
+            "plural": "Schulen",
+            "pos": "noun",
+            "pronunciation": "[chúle]",
+            "pt": "escola",
+            "lessons": [
+              "l01"
+            ]
+          },
+          {
+            "id": "v.buch",
+            "de": "Buch",
+            "article": "das",
+            "plural": "Bücher",
+            "pos": "noun",
+            "pronunciation": "[burr]",
+            "pt": "livro",
+            "lessons": [
+              "l01"
+            ]
+          },
+          {
+            "id": "v.zahl",
+            "de": "Zahl",
+            "article": "die",
+            "plural": "Zahlen",
+            "pos": "noun",
+            "pronunciation": "[tsál]",
+            "pt": "número",
+            "lessons": [
+              "l01"
+            ]
+          }
         ]
       },
       {
@@ -292,15 +686,101 @@
         "title": "Palavras pequenas",
         "subtitle": "para contar e calcular",
         "entries": [
-          { "id": "v.hier", "de": "hier", "pos": "adv", "pronunciation": "[hía]", "pt": "aqui", "lessons": ["l01"] },
-          { "id": "v.mal", "de": "mal", "pos": "other", "pronunciation": "[mal]", "pt": "vezes", "lessons": ["l01"] },
-          { "id": "v.wie-viele", "de": "wie viele?", "pos": "phrase", "pronunciation": "[vi fíle]", "pt": "quantos? quantas?", "lessons": ["l01"] },
-          { "id": "v.ist", "de": "ist", "pos": "verb", "pronunciation": "[ist]", "pt": "é, igual a", "lessons": ["l01"], "examples": [{ "de": "Zwei plus zwei ist vier: 2 + 2 = 4" }] },
-          { "id": "v.viele", "de": "viele", "pos": "other", "pronunciation": "[fíle]", "pt": "muitos, muitas", "lessons": ["l01"] },
-          { "id": "v.ja-nein", "de": "ja / nein", "pos": "other", "pronunciation": "[iá / nain]", "pt": "sim / não", "lessons": ["l01"] },
-          { "id": "v.und", "de": "und", "pos": "other", "pronunciation": "[unt]", "pt": "e", "lessons": ["l01"] },
-          { "id": "v.nicht", "de": "nicht", "pos": "adv", "pronunciation": "[nicht]", "pt": "não (dentro da frase)", "lessons": ["l01"] },
-          { "id": "v.plus-minus", "de": "plus / minus", "pos": "other", "pronunciation": "[plus / mínus]", "pt": "mais / menos (na conta)", "lessons": ["l01"] }
+          {
+            "id": "v.hier",
+            "de": "hier",
+            "pos": "adv",
+            "pronunciation": "[hía]",
+            "pt": "aqui",
+            "lessons": [
+              "l01"
+            ]
+          },
+          {
+            "id": "v.mal",
+            "de": "mal",
+            "pos": "other",
+            "pronunciation": "[mal]",
+            "pt": "vezes",
+            "lessons": [
+              "l01"
+            ]
+          },
+          {
+            "id": "v.wie-viele",
+            "de": "wie viele?",
+            "pos": "phrase",
+            "pronunciation": "[vi fíle]",
+            "pt": "quantos? quantas?",
+            "lessons": [
+              "l01"
+            ]
+          },
+          {
+            "id": "v.ist",
+            "de": "ist",
+            "pos": "verb",
+            "pronunciation": "[ist]",
+            "pt": "é, igual a",
+            "lessons": [
+              "l01"
+            ],
+            "examples": [
+              {
+                "de": "Zwei plus zwei ist vier: 2 + 2 = 4"
+              }
+            ]
+          },
+          {
+            "id": "v.viele",
+            "de": "viele",
+            "pos": "other",
+            "pronunciation": "[fíle]",
+            "pt": "muitos, muitas",
+            "lessons": [
+              "l01"
+            ]
+          },
+          {
+            "id": "v.ja-nein",
+            "de": "ja / nein",
+            "pos": "other",
+            "pronunciation": "[iá / nain]",
+            "pt": "sim / não",
+            "lessons": [
+              "l01"
+            ]
+          },
+          {
+            "id": "v.und",
+            "de": "und",
+            "pos": "other",
+            "pronunciation": "[unt]",
+            "pt": "e",
+            "lessons": [
+              "l01"
+            ]
+          },
+          {
+            "id": "v.nicht",
+            "de": "nicht",
+            "pos": "adv",
+            "pronunciation": "[nicht]",
+            "pt": "não (dentro da frase)",
+            "lessons": [
+              "l01"
+            ]
+          },
+          {
+            "id": "v.plus-minus",
+            "de": "plus / minus",
+            "pos": "other",
+            "pronunciation": "[plus / mínus]",
+            "pt": "mais / menos (na conta)",
+            "lessons": [
+              "l01"
+            ]
+          }
         ]
       }
     ]
@@ -315,32 +795,104 @@
           {
             "type": "callout",
             "tone": "important",
-            "paragraphs": ["A grande diferença para o português: de 21 a 99 a unidade vem antes da dezena. 21 se diz einundzwanzig, literalmente \"um e vinte\"."]
-          },
-          {
-            "type": "table",
-            "columns": ["Zahl", "Peças", "Palavra", "Observação"],
-            "rows": [
-              ["13", "[[drei]] + ==zehn==", "dreizehn", "De 13 a 19: unidade + zehn"],
-              ["16", "[[sech]] + ==zehn==", "sechzehn", "sechs perde o s"],
-              ["17", "[[sieb]] + ==zehn==", "siebzehn", "sieben perde o en"],
-              ["21", "[[ein]] + und + ==zwanzig==", "einundzwanzig", "eins vira ein"],
-              ["58", "[[acht]] + und + ==fünfzig==", "achtundfünfzig", "Escreve-se tudo junto"]
+            "paragraphs": [
+              "A grande diferença para o português: de 21 a 99 a unidade vem antes da dezena. 21 se diz einundzwanzig, literalmente \"um e vinte\"."
             ]
           },
           {
             "type": "table",
-            "columns": ["Zahl", "Dezena", "Formação"],
+            "columns": [
+              "Zahl",
+              "Peças",
+              "Palavra",
+              "Observação"
+            ],
             "rows": [
-              ["20", "zwanzig", "zwei + zig"],
-              ["30", "dreißig", "única com ßig"],
-              ["40", "vierzig", "vier + zig"],
-              ["50", "fünfzig", "fünf + zig"],
-              ["60", "sechzig", "sechs perde o s"],
-              ["70", "siebzig", "sieben perde o en"],
-              ["80", "achtzig", "acht + zig"],
-              ["90", "neunzig", "neun + zig"],
-              ["100", "hundert", "ou einhundert"]
+              [
+                "13",
+                "[[drei]] + ==zehn==",
+                "dreizehn",
+                "De 13 a 19: unidade + zehn"
+              ],
+              [
+                "16",
+                "[[sech]] + ==zehn==",
+                "sechzehn",
+                "sechs perde o s"
+              ],
+              [
+                "17",
+                "[[sieb]] + ==zehn==",
+                "siebzehn",
+                "sieben perde o en"
+              ],
+              [
+                "21",
+                "[[ein]] + und + ==zwanzig==",
+                "einundzwanzig",
+                "eins vira ein"
+              ],
+              [
+                "58",
+                "[[acht]] + und + ==fünfzig==",
+                "achtundfünfzig",
+                "Escreve-se tudo junto"
+              ]
+            ]
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Zahl",
+              "Dezena",
+              "Formação"
+            ],
+            "rows": [
+              [
+                "20",
+                "zwanzig",
+                "zwei + zig"
+              ],
+              [
+                "30",
+                "dreißig",
+                "única com ßig"
+              ],
+              [
+                "40",
+                "vierzig",
+                "vier + zig"
+              ],
+              [
+                "50",
+                "fünfzig",
+                "fünf + zig"
+              ],
+              [
+                "60",
+                "sechzig",
+                "sechs perde o s"
+              ],
+              [
+                "70",
+                "siebzig",
+                "sieben perde o en"
+              ],
+              [
+                "80",
+                "achtzig",
+                "acht + zig"
+              ],
+              [
+                "90",
+                "neunzig",
+                "neun + zig"
+              ],
+              [
+                "100",
+                "hundert",
+                "ou einhundert"
+              ]
             ]
           }
         ]
@@ -352,23 +904,85 @@
           {
             "type": "callout",
             "tone": "important",
-            "paragraphs": ["A ordem é a mesma do português até chegar às dezenas: primeiro o milhar, depois a centena, e no fim o pedaço de 1 a 99, que continua com a unidade antes da dezena. Até 999.999 tudo se escreve numa palavra só."]
+            "paragraphs": [
+              "A ordem é a mesma do português até chegar às dezenas: primeiro o milhar, depois a centena, e no fim o pedaço de 1 a 99, que continua com a unidade antes da dezena. Até 999.999 tudo se escreve numa palavra só."
+            ]
           },
           {
             "type": "table",
-            "columns": ["Zahl", "Peças", "Palavra", "Observação"],
+            "columns": [
+              "Zahl",
+              "Peças",
+              "Palavra",
+              "Observação"
+            ],
             "rows": [
-              ["100", "==hundert==", "hundert", "ou einhundert"],
-              ["101", "==hundert== + [[eins]]", "hunderteins", "no fim, eins fica eins"],
-              ["115", "==hundert== + [[fünfzehn]]", "hundertfünfzehn", ""],
-              ["230", "[[zwei]] + ==hundert== + [[dreißig]]", "zweihundertdreißig", ""],
-              ["345", "[[drei]] + ==hundert== + [[fünf]] + und + [[vierzig]]", "dreihundertfünfundvierzig", "palavra longa, lógica simples"],
-              ["1.000", "==tausend==", "tausend", "ou eintausend"],
-              ["2.026", "[[zwei]] + ==tausend== + [[sechs]] + und + [[zwanzig]]", "zweitausendsechsundzwanzig", ""],
-              ["10.000", "[[zehn]] + ==tausend==", "zehntausend", ""],
-              ["100.000", "[[hundert]] + ==tausend==", "hunderttausend", ""],
-              ["1.000.000", "==eine Million==", "eine Million", "a partir daqui, palavras separadas"],
-              ["2.000.000", "[[zwei]] ==Millionen==", "zwei Millionen", "plural: Millionen"]
+              [
+                "100",
+                "==hundert==",
+                "hundert",
+                "ou einhundert"
+              ],
+              [
+                "101",
+                "==hundert== + [[eins]]",
+                "hunderteins",
+                "no fim, eins fica eins"
+              ],
+              [
+                "115",
+                "==hundert== + [[fünfzehn]]",
+                "hundertfünfzehn",
+                ""
+              ],
+              [
+                "230",
+                "[[zwei]] + ==hundert== + [[dreißig]]",
+                "zweihundertdreißig",
+                ""
+              ],
+              [
+                "345",
+                "[[drei]] + ==hundert== + [[fünf]] + und + [[vierzig]]",
+                "dreihundertfünfundvierzig",
+                "palavra longa, lógica simples"
+              ],
+              [
+                "1.000",
+                "==tausend==",
+                "tausend",
+                "ou eintausend"
+              ],
+              [
+                "2.026",
+                "[[zwei]] + ==tausend== + [[sechs]] + und + [[zwanzig]]",
+                "zweitausendsechsundzwanzig",
+                ""
+              ],
+              [
+                "10.000",
+                "[[zehn]] + ==tausend==",
+                "zehntausend",
+                ""
+              ],
+              [
+                "100.000",
+                "[[hundert]] + ==tausend==",
+                "hunderttausend",
+                ""
+              ],
+              [
+                "1.000.000",
+                "==eine Million==",
+                "eine Million",
+                "a partir daqui, palavras separadas"
+              ],
+              [
+                "2.000.000",
+                "[[zwei]] ==Millionen==",
+                "zwei Millionen",
+                "plural: Millionen"
+              ]
             ]
           },
           {
@@ -392,14 +1006,84 @@
       "title": "Schreiben",
       "instruction": "Escreva por extenso",
       "kind": "write",
-      "tags": ["numeros-0-12"],
+      "tags": [
+        "numeros-0-12"
+      ],
       "items": [
-        { "id": "l01.A.1", "prompt": "4", "answers": [["vier"]], "tags": ["numeros-0-12"] },
-        { "id": "l01.A.2", "prompt": "9", "answers": [["neun"]], "tags": ["numeros-0-12"] },
-        { "id": "l01.A.3", "prompt": "12", "answers": [["zwölf"]], "tags": ["numeros-0-12"] },
-        { "id": "l01.A.4", "prompt": "17", "answers": [["siebzehn"]], "tags": ["numeros-13-19"] },
-        { "id": "l01.A.5", "prompt": "35", "answers": [["fünfunddreißig"]], "tags": ["unidade-antes-dezena", "dezenas"] },
-        { "id": "l01.A.6", "prompt": "81", "answers": [["einundachtzig"]], "tags": ["unidade-antes-dezena", "dezenas"] }
+        {
+          "id": "l01.A.1",
+          "prompt": "4",
+          "answers": [
+            [
+              "vier"
+            ]
+          ],
+          "tags": [
+            "numeros-0-12"
+          ]
+        },
+        {
+          "id": "l01.A.2",
+          "prompt": "9",
+          "answers": [
+            [
+              "neun"
+            ]
+          ],
+          "tags": [
+            "numeros-0-12"
+          ]
+        },
+        {
+          "id": "l01.A.3",
+          "prompt": "12",
+          "answers": [
+            [
+              "zwölf"
+            ]
+          ],
+          "tags": [
+            "numeros-0-12"
+          ]
+        },
+        {
+          "id": "l01.A.4",
+          "prompt": "17",
+          "answers": [
+            [
+              "siebzehn"
+            ]
+          ],
+          "tags": [
+            "numeros-13-19"
+          ]
+        },
+        {
+          "id": "l01.A.5",
+          "prompt": "35",
+          "answers": [
+            [
+              "fünfunddreißig"
+            ]
+          ],
+          "tags": [
+            "unidade-antes-dezena",
+            "dezenas"
+          ]
+        },
+        {
+          "id": "l01.A.6",
+          "prompt": "81",
+          "answers": [
+            [
+              "einundachtzig"
+            ]
+          ],
+          "tags": [
+            "unidade-antes-dezena",
+            "dezenas"
+          ]
+        }
       ]
     },
     {
@@ -408,14 +1092,78 @@
       "title": "Verbinden",
       "instruction": "Ligue os pares",
       "kind": "match",
-      "tags": ["numeros-0-12", "dezenas"],
-      "columns": ["60", "12", "8", "100", "13"],
+      "tags": [
+        "numeros-0-12",
+        "dezenas"
+      ],
+      "columns": [
+        "60",
+        "12",
+        "8",
+        "100",
+        "13"
+      ],
       "items": [
-        { "id": "l01.B.1", "prompt": "acht", "answers": [["8"]], "tags": ["numeros-0-12"] },
-        { "id": "l01.B.2", "prompt": "dreizehn", "answers": [["13"]], "tags": ["numeros-13-19"] },
-        { "id": "l01.B.3", "prompt": "sechzig", "answers": [["60"]], "tags": ["dezenas"] },
-        { "id": "l01.B.4", "prompt": "zwölf", "answers": [["12"]], "tags": ["numeros-0-12"] },
-        { "id": "l01.B.5", "prompt": "hundert", "answers": [["100"]], "tags": ["centenas-milhares"] }
+        {
+          "id": "l01.B.1",
+          "prompt": "acht",
+          "answers": [
+            [
+              "8"
+            ]
+          ],
+          "tags": [
+            "numeros-0-12"
+          ]
+        },
+        {
+          "id": "l01.B.2",
+          "prompt": "dreizehn",
+          "answers": [
+            [
+              "13"
+            ]
+          ],
+          "tags": [
+            "numeros-13-19"
+          ]
+        },
+        {
+          "id": "l01.B.3",
+          "prompt": "sechzig",
+          "answers": [
+            [
+              "60"
+            ]
+          ],
+          "tags": [
+            "dezenas"
+          ]
+        },
+        {
+          "id": "l01.B.4",
+          "prompt": "zwölf",
+          "answers": [
+            [
+              "12"
+            ]
+          ],
+          "tags": [
+            "numeros-0-12"
+          ]
+        },
+        {
+          "id": "l01.B.5",
+          "prompt": "hundert",
+          "answers": [
+            [
+              "100"
+            ]
+          ],
+          "tags": [
+            "centenas-milhares"
+          ]
+        }
       ]
     },
     {
@@ -424,13 +1172,70 @@
       "title": "Ziffern",
       "instruction": "Escreva em algarismos",
       "kind": "write",
-      "tags": ["unidade-antes-dezena"],
+      "tags": [
+        "unidade-antes-dezena"
+      ],
       "items": [
-        { "id": "l01.C.1", "prompt": "vierzehn", "answers": [["14"]], "tags": ["numeros-13-19"] },
-        { "id": "l01.C.2", "prompt": "dreißig", "answers": [["30"]], "tags": ["dezenas"] },
-        { "id": "l01.C.3", "prompt": "siebenundsechzig", "answers": [["67"]], "tags": ["unidade-antes-dezena"] },
-        { "id": "l01.C.4", "prompt": "dreihundertzwölf", "answers": [["312"]], "tags": ["centenas-milhares"] },
-        { "id": "l01.C.5", "prompt": "neunzehnhundertneunzig", "answers": [["1990"]], "tags": ["anos"] }
+        {
+          "id": "l01.C.1",
+          "prompt": "vierzehn",
+          "answers": [
+            [
+              "14"
+            ]
+          ],
+          "tags": [
+            "numeros-13-19"
+          ]
+        },
+        {
+          "id": "l01.C.2",
+          "prompt": "dreißig",
+          "answers": [
+            [
+              "30"
+            ]
+          ],
+          "tags": [
+            "dezenas"
+          ]
+        },
+        {
+          "id": "l01.C.3",
+          "prompt": "siebenundsechzig",
+          "answers": [
+            [
+              "67"
+            ]
+          ],
+          "tags": [
+            "unidade-antes-dezena"
+          ]
+        },
+        {
+          "id": "l01.C.4",
+          "prompt": "dreihundertzwölf",
+          "answers": [
+            [
+              "312"
+            ]
+          ],
+          "tags": [
+            "centenas-milhares"
+          ]
+        },
+        {
+          "id": "l01.C.5",
+          "prompt": "neunzehnhundertneunzig",
+          "answers": [
+            [
+              "1990"
+            ]
+          ],
+          "tags": [
+            "anos"
+          ]
+        }
       ]
     },
     {
@@ -439,13 +1244,75 @@
       "title": "Rechnen",
       "instruction": "Calcule por extenso",
       "kind": "fill",
-      "tags": ["contas"],
+      "tags": [
+        "contas"
+      ],
       "items": [
-        { "id": "l01.D.1", "prompt": "Zwei plus drei ist ___.", "answers": [["fünf"]], "tags": ["contas", "numeros-0-12"] },
-        { "id": "l01.D.2", "prompt": "Zehn minus vier ist ___.", "answers": [["sechs"]], "tags": ["contas", "numeros-0-12"] },
-        { "id": "l01.D.3", "prompt": "Drei mal vier ist ___.", "answers": [["zwölf"]], "tags": ["contas", "numeros-0-12"] },
-        { "id": "l01.D.4", "prompt": "Zehn mal hundert ist ___.", "answers": [["tausend"]], "tags": ["contas", "centenas-milhares"] },
-        { "id": "l01.D.5", "prompt": "Zwanzig plus eins ist ___.", "answers": [["einundzwanzig"]], "tags": ["contas", "unidade-antes-dezena"] }
+        {
+          "id": "l01.D.1",
+          "prompt": "Zwei plus drei ist ___.",
+          "answers": [
+            [
+              "fünf"
+            ]
+          ],
+          "tags": [
+            "contas",
+            "numeros-0-12"
+          ]
+        },
+        {
+          "id": "l01.D.2",
+          "prompt": "Zehn minus vier ist ___.",
+          "answers": [
+            [
+              "sechs"
+            ]
+          ],
+          "tags": [
+            "contas",
+            "numeros-0-12"
+          ]
+        },
+        {
+          "id": "l01.D.3",
+          "prompt": "Drei mal vier ist ___.",
+          "answers": [
+            [
+              "zwölf"
+            ]
+          ],
+          "tags": [
+            "contas",
+            "numeros-0-12"
+          ]
+        },
+        {
+          "id": "l01.D.4",
+          "prompt": "Zehn mal hundert ist ___.",
+          "answers": [
+            [
+              "tausend"
+            ]
+          ],
+          "tags": [
+            "contas",
+            "centenas-milhares"
+          ]
+        },
+        {
+          "id": "l01.D.5",
+          "prompt": "Zwanzig plus eins ist ___.",
+          "answers": [
+            [
+              "einundzwanzig"
+            ]
+          ],
+          "tags": [
+            "contas",
+            "unidade-antes-dezena"
+          ]
+        }
       ]
     },
     {
@@ -456,11 +1323,56 @@
       "kind": "truefalse",
       "tags": [],
       "items": [
-        { "id": "l01.E.1", "prompt": "Eine Hand hat fünf Finger.", "answers": [["R"]], "ref": "l01.s04" },
-        { "id": "l01.E.2", "prompt": "Paul hat elf Finger.", "answers": [["F"]], "ref": "l01.s11" },
-        { "id": "l01.E.3", "prompt": "Das Buch hat hundert Seiten.", "answers": [["R"]], "ref": "l01.s16" },
-        { "id": "l01.E.4", "prompt": "Zehn Bücher haben hundert Seiten.", "answers": [["F"]], "ref": "l01.s19" },
-        { "id": "l01.E.5", "prompt": "Die Schule hat tausend Bücher.", "answers": [["R"]], "ref": "l01.s22" }
+        {
+          "id": "l01.E.1",
+          "prompt": "Eine Hand hat fünf Finger.",
+          "answers": [
+            [
+              "R"
+            ]
+          ],
+          "ref": "l01.s04"
+        },
+        {
+          "id": "l01.E.2",
+          "prompt": "Paul hat elf Finger.",
+          "answers": [
+            [
+              "F"
+            ]
+          ],
+          "ref": "l01.s11"
+        },
+        {
+          "id": "l01.E.3",
+          "prompt": "Das Buch hat hundert Seiten.",
+          "answers": [
+            [
+              "R"
+            ]
+          ],
+          "ref": "l01.s16"
+        },
+        {
+          "id": "l01.E.4",
+          "prompt": "Zehn Bücher haben hundert Seiten.",
+          "answers": [
+            [
+              "F"
+            ]
+          ],
+          "ref": "l01.s19"
+        },
+        {
+          "id": "l01.E.5",
+          "prompt": "Die Schule hat tausend Bücher.",
+          "answers": [
+            [
+              "R"
+            ]
+          ],
+          "ref": "l01.s22"
+        }
       ]
     },
     {
@@ -471,9 +1383,51 @@
       "kind": "fill",
       "tags": [],
       "items": [
-        { "id": "l01.F.1", "prompt": "Wie ___ Finger hat die Hand? Die Hand hat ___ Finger.", "answers": [["viele"], ["fünf"]], "ref": "l01.s03" },
-        { "id": "l01.F.2", "prompt": "Hat Paul elf Finger? ___, Paul hat ___ elf Finger.", "answers": [["Nein"], ["nicht"]], "ref": "l01.s11", "tags": ["nein-nicht"] },
-        { "id": "l01.F.3", "prompt": "Zehn ___ hundert ist tausend. Das sind ___ Seiten!", "answers": [["mal"], ["viele"]], "ref": "l01.s20", "tags": ["contas"] }
+        {
+          "id": "l01.F.1",
+          "prompt": "Wie ___ Finger hat die Hand? Die Hand hat ___ Finger.",
+          "answers": [
+            [
+              "viele"
+            ],
+            [
+              "fünf"
+            ]
+          ],
+          "ref": "l01.s03"
+        },
+        {
+          "id": "l01.F.2",
+          "prompt": "Hat Paul elf Finger? ___, Paul hat ___ elf Finger.",
+          "answers": [
+            [
+              "Nein"
+            ],
+            [
+              "nicht"
+            ]
+          ],
+          "ref": "l01.s11",
+          "tags": [
+            "nein-nicht"
+          ]
+        },
+        {
+          "id": "l01.F.3",
+          "prompt": "Zehn ___ hundert ist tausend. Das sind ___ Seiten!",
+          "answers": [
+            [
+              "mal"
+            ],
+            [
+              "viele"
+            ]
+          ],
+          "ref": "l01.s20",
+          "tags": [
+            "contas"
+          ]
+        }
       ]
     }
   ]

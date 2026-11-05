@@ -1,0 +1,63 @@
+import { NavLink, useLocation } from 'react-router'
+import { LESSON_PARTS, lessons } from '../content'
+
+const TOOLS = [
+  { to: '/numbers', label: 'Zahlen-Trainer', hint: 'Números sem fim' },
+  { to: '/progress', label: 'Fortschritt', hint: 'Progresso' },
+]
+
+export function Sidebar({ onNavigate }: { onNavigate: () => void }) {
+  const location = useLocation()
+  const active = /^\/lessons\/(\d+)/.exec(location.pathname)?.[1]
+
+  return (
+    <nav className="sidebar-nav" aria-label="Lições">
+      <NavLink to="/" className="brand" onClick={onNavigate}>
+        <span className="brand-title">Deutsch</span>
+        <span className="brand-sub">Caderno de estudos de alemão</span>
+      </NavLink>
+
+      <ul className="lesson-list">
+        {lessons.map(lesson => {
+          const isActive = active === String(lesson.number)
+          return (
+            <li key={lesson.id}>
+              <NavLink to={`/lessons/${lesson.number}`} className={`lesson-link${isActive ? ' active' : ''}`} onClick={onNavigate}>
+                <span className="lesson-number">{lesson.number}</span>
+                <span className="lesson-names">
+                  <span className="lesson-title">{lesson.title}</span>
+                  <span className="lesson-label">{lesson.navLabel}</span>
+                </span>
+              </NavLink>
+              {isActive && (
+                <ul className="part-list">
+                  {LESSON_PARTS.map(part => (
+                    <li key={part.slug}>
+                      <NavLink to={`/lessons/${lesson.number}/${part.slug}`} className="part-link" onClick={onNavigate}>
+                        {part.label}
+                      </NavLink>
+                    </li>
+                  ))}
+                </ul>
+              )}
+            </li>
+          )
+        })}
+      </ul>
+
+      <ul className="tool-list">
+        {TOOLS.map(tool => (
+          <li key={tool.to}>
+            <NavLink to={tool.to} className="lesson-link" onClick={onNavigate}>
+              <span className="lesson-number">·</span>
+              <span className="lesson-names">
+                <span className="lesson-title">{tool.label}</span>
+                <span className="lesson-label">{tool.hint}</span>
+              </span>
+            </NavLink>
+          </li>
+        ))}
+      </ul>
+    </nav>
+  )
+}

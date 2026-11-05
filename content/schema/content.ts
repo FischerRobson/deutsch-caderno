@@ -108,6 +108,7 @@ export type Lesson = {
   number: number
   title: string
   subtitle: string
+  navLabel: string
   goal: string
   pages: [number, number]
   lesetext: Lesetext

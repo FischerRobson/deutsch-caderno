@@ -106,7 +106,7 @@ function checkLesson(file: string, tags: TagIndex, ids: Map<string, string>) {
     if (!pageFooter(page).includes(`Lektion ${lesson.number} / ${lesson.title}`))
       fail(file, `page ${page} does not belong to Lektion ${lesson.number}`)
   }
-  checkCoverage(lesson.id, `${lesson.title} ${lesson.subtitle} ${lesson.goal} ${lesson.lesetext.intro}`, known)
+  checkCoverage(lesson.id, `${lesson.title} ${lesson.subtitle} ${lesson.navLabel} ${lesson.goal} ${lesson.lesetext.intro}`, known)
 
   const register = (id: string, where: string) => {
     const previous = ids.get(id)
