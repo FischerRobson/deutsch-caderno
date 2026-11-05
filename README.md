@@ -78,6 +78,48 @@ Requirements: Java 21 and Node 24 (the content check runs TypeScript directly).
 
 The first run downloads DynamoDB Local into `.dynamodb/`. Backend tests start their own in-memory DynamoDB Local.
 
+## AWS
+
+```
+Browser ──HTTPS──► CloudFront ──┬── /*      ──► S3 (site, private, read only by CloudFront)
+                                └── /api/*  ──► API Gateway HTTP API ──► Lambda (Quarkus, SnapStart, alias live) ──► DynamoDB
+                                                 │ JWT authorizer (Cognito)
+```
+
+- **Infrastructure as code**: CDK in Java (`infra/`), stacks `deutsch-caderno` (app) and `deutsch-github` (GitHub
+  Actions role). Region `us-east-1`.
+- **Login**: Cognito user pool with no sign-up; only the owner user exists. Email and password on the Cognito managed
+  login page (authorization code + PKCE), optional TOTP MFA, refresh token valid for 180 days. The first deploy emails
+  a temporary password to `OWNER_EMAIL`.
+- **API protection**: the HTTP API checks the Cognito access token before invoking the Lambda; the API validates it
+  again with `quarkus-oidc` (signature, `token_use=access`, `client_id`) and uses `sub` as the user id.
+  Only `/api/version` is public. The stage is throttled to 20 requests per second.
+- **Site**: hashed files under `assets/` are cached for a year; `index.html`, `auth.json`, icons and the manifest are
+  `no-cache`. A CloudFront Function serves `index.html` for app routes. The site can be installed on the phone home
+  screen (web manifest).
+- **Data**: DynamoDB on demand with point-in-time recovery, deletion protection and `RETAIN`.
+
+### One-time setup
+
+Run once, from an AWS session with admin rights and `gh` logged in:
+
+```bash
+OWNER_EMAIL=you@example.com tools/setup-aws.sh
+```
+
+It creates the private repository and pushes `master`, creates the `production` environment, runs `cdk bootstrap`,
+deploys the `deutsch-github` role (bound to the repository's OIDC subject and environment) and sets the
+`AWS_DEPLOY_ROLE_ARN` and `OWNER_EMAIL` environment variables.
+
+### Deploy
+
+- GitHub: Actions → **Deploy** → Run workflow on `master`. It runs the tests, `./deploy.sh`, `./check-deploy.sh`
+  and creates the `vX.Y.Z` release. The version in `pom.xml` must not have been released yet.
+- From this machine: `OWNER_EMAIL=you@example.com ./deploy.sh && ./check-deploy.sh`.
+
+CI runs on every pull request to `master`: version bump check, content check and frontend tests, backend tests and
+Lambda package, and `cdk synth`.
+
 ## Content
 
 Content lives in `content/lesson-NN.json` following `content/schema/content.ts`. Rich text uses `**bold**`,
@@ -96,6 +138,16 @@ When the PDF changes:
 `npm run build` runs the content check first.
 
 ## Patch notes
+
+### 0.2.0
+
+- AWS deployment with CDK in Java: S3 + CloudFront, API Gateway HTTP API with Cognito JWT authorizer, Lambda with
+  SnapStart, DynamoDB.
+- Login with email and password (Cognito managed login); the API validates the token and keeps each user's data
+  apart.
+- Mobile-first layout: bottom navigation, pinned lesson tabs, larger touch targets, compact finish bar, notes as a
+  bottom sheet, installable on the home screen.
+- CI and Deploy workflows with a post-deploy check.
 
 ### 0.1.1
 
