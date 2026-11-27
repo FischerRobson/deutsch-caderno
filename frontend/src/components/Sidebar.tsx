@@ -1,9 +1,10 @@
 import { NavLink, useLocation } from 'react-router'
 import { logout, type AuthState } from '../auth'
-import { LESSON_PARTS, lessons } from '../content'
+import { lessonParts, lessons } from '../content'
 import { VoiceSettings } from './VoiceSettings'
 
 const TOOLS = [
+  { to: '/treino', label: 'Treino', hint: 'Traduzir e completar' },
   { to: '/numbers', label: 'Zahlen-Trainer', hint: 'Números sem fim' },
   { to: '/progress', label: 'Fortschritt', hint: 'Progresso' },
 ]
@@ -33,7 +34,7 @@ export function Sidebar({ onNavigate, auth }: { onNavigate: () => void; auth: Au
               </NavLink>
               {isActive && (
                 <ul className="part-list">
-                  {LESSON_PARTS.map(part => (
+                  {lessonParts(lesson).map(part => (
                     <li key={part.slug}>
                       <NavLink to={`/lessons/${lesson.number}/${part.slug}`} className="part-link" onClick={onNavigate}>
                         {part.label}

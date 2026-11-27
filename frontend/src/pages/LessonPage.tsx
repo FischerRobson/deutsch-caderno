@@ -1,7 +1,8 @@
-import { Navigate, NavLink, useParams } from 'react-router'
-import { LESSON_PARTS, lessonByNumber, type LessonPart } from '../content'
+import { Link, Navigate, NavLink, useParams } from 'react-router'
+import { lessonByNumber, lessonParts, type LessonPart } from '../content'
 import { ExercisesView } from './lesson/ExercisesView'
 import { GrammarView } from './lesson/GrammarView'
+import { KonjugationView } from './lesson/KonjugationView'
 import { LesetextView } from './lesson/LesetextView'
 import { SolutionsView } from './lesson/SolutionsView'
 import { VocabularyView } from './lesson/VocabularyView'
@@ -10,7 +11,8 @@ export function LessonPage() {
   const params = useParams()
   const lesson = lessonByNumber(Number(params.number))
   if (!lesson) return <Navigate to="/" replace />
-  const part = LESSON_PARTS.find(p => p.slug === params.part)
+  const parts = lessonParts(lesson)
+  const part = parts.find(p => p.slug === params.part)
   if (!part) return <Navigate to={`/lessons/${lesson.number}/lesetext`} replace />
   const slug: LessonPart = part.slug
 
@@ -24,11 +26,14 @@ export function LessonPage() {
           <h1 className="display">{lesson.title}</h1>
           <p className="lesson-subtitle">{lesson.subtitle}</p>
           <p className="lesson-goal">{lesson.goal}</p>
+          <Link to={`/treino?lessons=${lesson.id}`} className="button small lesson-practice">
+            Treinar esta lição
+          </Link>
         </div>
       </header>
 
       <nav className="part-tabs" aria-label="Partes da lição">
-        {LESSON_PARTS.map(p => (
+        {parts.map(p => (
           <NavLink key={p.slug} to={`/lessons/${lesson.number}/${p.slug}`} className="part-tab">
             {p.label}
           </NavLink>
@@ -42,6 +47,7 @@ export function LessonPage() {
         {slug === 'lesetext' && <LesetextView lesson={lesson} />}
         {slug === 'wortschatz' && <VocabularyView lesson={lesson} />}
         {slug === 'grammatik' && <GrammarView lesson={lesson} />}
+        {slug === 'konjugation' && <KonjugationView lesson={lesson} />}
         {slug === 'uebungen' && <ExercisesView lesson={lesson} />}
         {slug === 'loesungen' && <SolutionsView lesson={lesson} />}
       </section>

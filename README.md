@@ -1,7 +1,8 @@
 # deutsch-caderno
 
-Personal German study site built from the study notebook `content/source/Deutsch_Caderno.pdf`.
-Every lesson has a reading text with notes, vocabulary, grammar and exercises that are corrected on the spot.
+Personal German study site built from the study notebook `content/source/Deutsch_Caderno.pdf` (12 lessons).
+Every lesson has a reading text with notes, vocabulary, grammar, verb conjugation tables and exercises that are
+corrected on the spot. The Treino mode draws Duolingo-style tasks from the lessons.
 Attempts are saved so you can redo a lesson and compare it with earlier tries.
 
 ## Architecture
@@ -26,6 +27,19 @@ Browser ── React + Vite (frontend/) ── /api/* ──► Quarkus (backend
 
 - Lessons are discovered from `content/lesson-*.json`, so a new lesson file shows up in the sidebar after a build.
 - Lesetext: highlighted words open their note on hover or tap; the translation stays behind a button.
+- Konjugation: one table per verb (persons × tenses), irregular parts in red, Partizip II and Perfekt auxiliary. The
+  tab only shows when the lesson has `verbs`.
+- Treino (`/treino`, `src/lib/practice.ts`): choose lessons, level, translation direction, task types and size.
+  - Task types: translate sentences (DE→PT, PT→DE), complete the sentence, vocabulary, der/die/das and conjugation.
+  - **Fácil**: sentences are built from word tiles (the answer words plus distractors from other sentences), the
+    other tasks offer four options. **Difícil**: everything is typed.
+  - Sources: Lesetext sentences (unless `practice: false`), the lesson's `practice.sentences`, vocabulary entries
+    (numbers stay in the Zahlen-Trainer) and verb tables.
+  - The draw gives each task type the same share, weighs items in the mistake list more (up to 7×) and uses each
+    sentence or word once per session. A wrong item comes back once at the end; only the first answer counts.
+  - Tiles must match words and order exactly; typed answers use the tolerant grading below, ignore inner
+    punctuation and, in Portuguese, accept missing accents.
+  - The session is saved as scope `practice` and feeds tag stats and the mistake list.
 - Exercises: write, fill gaps, match pairs, true/false, choice, ordering and open answers. Tolerant grading:
   - case, spaces and edge punctuation are ignored;
   - `ae`, `oe`, `ue`, `ss` are accepted for `ä`, `ö`, `ü`, `ß`;
@@ -122,7 +136,17 @@ Lambda package, and `cdk synth`.
 
 ## Content
 
-Content lives in `content/lesson-NN.json` following `content/schema/content.ts`. Rich text uses `**bold**`,
+Content lives in `content/lesson-NN.json` following `content/schema/content.ts`. Besides the Lesetext, vocabulary,
+grammar and exercises a lesson can have:
+
+- `verbs.tables[]`: `{ id: "l02.k.sein", infinitive, pt, kind, participle?, auxiliary?, note?, tenses[], examples?, tags }`
+  where each tense is `{ id: "praesens", label: "Präsens", forms: [ich, du, er/sie/es, wir, ihr, sie/Sie] }` (six
+  forms, `""` when a person has none, `[[red]]` for irregular parts).
+- `practice.sentences[]`: extra sentences for the Treino, `{ id: "l02.p01", de, pt, altDe?, altPt?, gaps?, tags }`.
+  `altDe`/`altPt` are other accepted translations; `gaps` limits which words can become the gap.
+- On Lesetext sentences, `altDe`, `altPt` and `practice: false` work the same way.
+
+ Rich text uses `**bold**`,
 `[[red]]` and `==yellow highlight==`. Tags (`tags.json`) point to the grammar section or vocabulary group that
 explains a rule; exercises, items and sentences carry them.
 

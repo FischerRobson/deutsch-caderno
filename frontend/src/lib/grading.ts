@@ -10,6 +10,7 @@ export type Reason =
   | 'article'
   | 'word-order'
   | 'typo'
+  | 'missing-accent'
   | 'empty'
   | 'different-number'
   | NumberMistake

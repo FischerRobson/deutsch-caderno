@@ -50,6 +50,18 @@ export type TimelinePoint = {
   percent: number
 }
 
+export type Mistake = {
+  itemId: string
+  exerciseId: string
+  scope: string
+  tags: string[]
+  given: string[]
+  expected: string[]
+  reasons: string[]
+  count: number
+  lastSeen: string
+}
+
 export class ApiError extends Error {
   constructor(
     readonly status: number,
@@ -86,5 +98,6 @@ export const api = {
   saveAttempt: (input: AttemptInput) => request<AttemptSummary>('/api/attempts', { method: 'POST', body: JSON.stringify(input) }),
   attempts: (scope?: string, limit?: number) => request<AttemptSummary[]>(`/api/attempts${query({ scope, limit })}`),
   attempt: (id: string) => request<Attempt>(`/api/attempts/${encodeURIComponent(id)}`),
+  mistakes: (tag?: string) => request<Mistake[]>(`/api/mistakes${query({ tag })}`),
   timeline: (scope?: string) => request<TimelinePoint[]>(`/api/progress/timeline${query({ scope })}`),
 }

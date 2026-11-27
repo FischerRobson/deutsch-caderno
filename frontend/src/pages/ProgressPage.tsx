@@ -7,6 +7,7 @@ import { dateTime, delta, percent, shortDate } from '../lib/format'
 
 function scopeLabel(scope: string): string {
   if (scope === 'numbers') return 'Zahlen-Trainer'
+  if (scope === 'practice') return 'Treino'
   const lesson = lessons.find(l => `lesson:${l.id}` === scope)
   return lesson ? `Lektion ${lesson.number} · ${lesson.title}` : scope
 }

@@ -34,6 +34,13 @@ export function HomePage() {
             </Link>
           )
         })}
+        <Link to="/treino" className="lesson-card tool-card">
+          <span className="lesson-card-number">⚡</span>
+          <span className="lesson-card-body">
+            <span className="lesson-card-title">Treino</span>
+            <span className="lesson-card-sub">Traduzir frases, completar lacunas, vocabulário, artigos e conjugação</span>
+          </span>
+        </Link>
         <Link to="/numbers" className="lesson-card tool-card">
           <span className="lesson-card-number">∞</span>
           <span className="lesson-card-body">

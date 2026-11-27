@@ -23,8 +23,8 @@ function Block({ block }: { block: GrammarBlock }) {
       <table className="grammar-table">
         <thead>
           <tr>
-            {block.columns.map(column => (
-              <th key={column}>{column}</th>
+            {block.columns.map((column, index) => (
+              <th key={index}>{column}</th>
             ))}
           </tr>
         </thead>

@@ -1,11 +1,15 @@
 import { existsSync, readdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { dirname, join, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
-import type { Exercise, Lesson, TagIndex, VocabEntry } from '../../content/schema/content.ts'
+import type { ConjugationTable, Exercise, Lesson, PracticeSentence, TagIndex, VocabEntry } from '../../content/schema/content.ts'
 
 const KINDS = ['write', 'match', 'truefalse', 'fill', 'choice', 'order', 'open', 'translate']
 const ARTICLES = ['der', 'die', 'das']
 const GAP = '___'
+const PERSON_COUNT = 6
+const VERB_KINDS = ['regular', 'irregular', 'auxiliary', 'modal', 'separable', 'reflexive']
+/** Tense names are table headers, not notebook text: they may appear before the notebook names them. */
+const TENSE_LABELS = ['Präsens', 'Präteritum', 'Perfekt', 'Plusquamperfekt', 'Futur', 'Imperativ', 'Konjunktiv II']
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '../../content')
 const updateLock = process.argv.includes('--update-lock')
@@ -16,7 +20,7 @@ const readJson = <T>(file: string): T => JSON.parse(readFileSync(join(root, file
 
 const stripRich = (text: string) => text.replace(/\*\*|\[\[|\]\]|==/g, '')
 
-const words = (text: string) => stripRich(text).toLowerCase().match(/[\p{L}\p{N}]+/gu) ?? []
+const words = (text: string): string[] => stripRich(text).toLowerCase().match(/[\p{L}\p{N}]+/gu) ?? []
 
 function pageWords(pages: [number, number]): Set<string> {
   const set = new Set<string>()
@@ -96,6 +100,38 @@ function checkExercise(exercise: Exercise, lesson: Lesson, sentenceIds: Set<stri
   }
 }
 
+function checkVerb(verb: ConjugationTable, lesson: Lesson, known: Set<string>, tags: TagIndex) {
+  const where = verb.id
+  if (!verb.id.startsWith(`${lesson.id}.k.`)) fail(where, `verb id must start with ${lesson.id}.k.`)
+  if (!VERB_KINDS.includes(verb.kind)) fail(where, `invalid kind ${verb.kind}`)
+  if (verb.auxiliary && !['haben', 'sein'].includes(verb.auxiliary)) fail(where, 'auxiliary must be haben or sein')
+  checkCoverage(where, `${verb.infinitive} ${verb.pt} ${verb.participle ?? ''} ${verb.note ?? ''}`, known)
+  for (const tag of verb.tags) if (!tags[tag]) fail(where, `unknown tag ${tag}`)
+  if (verb.tenses.length === 0) fail(where, 'no tenses')
+  const tenseIds = new Set<string>()
+  for (const tense of verb.tenses) {
+    if (!/^[a-z0-9-]+$/.test(tense.id)) fail(where, `tense id ${tense.id} must be a lowercase slug`)
+    if (tenseIds.has(tense.id)) fail(where, `duplicate tense ${tense.id}`)
+    tenseIds.add(tense.id)
+    if (tense.forms.length !== PERSON_COUNT) fail(where, `${tense.id} has ${tense.forms.length} forms, expected ${PERSON_COUNT}`)
+    if (!TENSE_LABELS.includes(tense.label)) checkCoverage(where, tense.label, known)
+    checkCoverage(where, tense.forms.join(' '), known)
+  }
+  for (const example of verb.examples ?? []) checkCoverage(where, `${example.de} ${example.pt ?? ''}`, known)
+}
+
+function checkPracticeSentence(sentence: PracticeSentence, lesson: Lesson, known: Set<string>, tags: TagIndex) {
+  const where = sentence.id
+  if (!/^l\d{2}\.p\d{2,}$/.test(sentence.id) || !sentence.id.startsWith(`${lesson.id}.p`))
+    fail(where, `practice id must look like ${lesson.id}.p01`)
+  if (!sentence.de || !sentence.pt) fail(where, 'de and pt are required')
+  checkCoverage(where, [sentence.de, sentence.pt, ...(sentence.altDe ?? []), ...(sentence.altPt ?? [])].join(' '), known)
+  for (const tag of sentence.tags) if (!tags[tag]) fail(where, `unknown tag ${tag}`)
+  const sentenceWords = words(sentence.de)
+  for (const gap of sentence.gaps ?? [])
+    if (!sentenceWords.includes(gap.toLowerCase())) fail(where, `gap "${gap}" is not a word of the sentence`)
+}
+
 function checkLesson(file: string, tags: TagIndex, ids: Map<string, string>) {
   const lesson = readJson<Lesson>(file)
   const expectedId = `l${String(lesson.number).padStart(2, '0')}`
@@ -122,7 +158,7 @@ function checkLesson(file: string, tags: TagIndex, ids: Map<string, string>) {
       register(sentence.id, file)
       sentenceIds.add(sentence.id)
       if (!sentence.id.startsWith(`${lesson.id}.s`)) fail(sentence.id, 'sentence id must start with the lesson id')
-      checkCoverage(sentence.id, `${sentence.speaker ?? ''} ${sentence.de} ${sentence.pt}`, known)
+      checkCoverage(sentence.id, [sentence.speaker ?? '', sentence.de, sentence.pt, ...(sentence.altDe ?? []), ...(sentence.altPt ?? [])].join(' '), known)
       for (const tag of sentence.tags) if (!tags[tag]) fail(sentence.id, `unknown tag ${tag}`)
       for (const note of sentence.notes) {
         const found = occurrences(sentence.de, note.anchor)
@@ -165,6 +201,17 @@ function checkLesson(file: string, tags: TagIndex, ids: Map<string, string>) {
     }
   }
 
+  checkCoverage(lesson.id, lesson.verbs?.intro, known)
+  for (const verb of lesson.verbs?.tables ?? []) {
+    register(verb.id, file)
+    checkVerb(verb, lesson, known, tags)
+  }
+
+  for (const sentence of lesson.practice?.sentences ?? []) {
+    register(sentence.id, file)
+    checkPracticeSentence(sentence, lesson, known, tags)
+  }
+
   for (const exercise of lesson.exercises) {
     register(exercise.id, file)
     exercise.items.forEach(item => register(item.id, file))
@@ -184,7 +231,9 @@ function checkTags(tags: TagIndex, lessons: Lesson[]) {
     const anchors =
       target.part === 'grammar'
         ? lesson.grammar.sections.map(s => s.id)
-        : lesson.vocabulary.groups.map(g => g.id)
+        : target.part === 'verbs'
+          ? (lesson.verbs?.tables ?? []).map(v => v.id)
+          : lesson.vocabulary.groups.map(g => g.id)
     if (!anchors.includes(target.anchor)) fail(`tag ${tag}`, `${target.part} section ${target.anchor} not found in ${target.lesson}`)
   }
 }

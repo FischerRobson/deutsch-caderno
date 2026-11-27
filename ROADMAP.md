@@ -20,28 +20,39 @@
 - Mobile-first layout: bottom navigation, pinned lesson tabs, larger touch targets, installable on the home screen.
 - CI on pull requests and a manual Deploy workflow with post-deploy checks and releases.
 
+### Phase 3a: structure for conjugation and Treino
+
+- Schema, content check and Konjugation tab for verb tables (`verbs`), shown only in lessons that have them.
+- Treino (`/treino`): translate sentences with word tiles (Fácil) or typing (Difícil), complete the sentence,
+  vocabulary, der/die/das and conjugation, drawn from the chosen lessons with mistakes weighing more. Sentence bank
+  per lesson (`practice`) and `altDe`/`altPt`/`practice: false` on Lesetext sentences. Tests for builders, draw and
+  grading.
+
+### Phase 3b: lessons 2 to 12
+
+- New notebook PDF (118 pages: lessons 1 to 12 and the glossary). Pages 1 to 102 did not change.
+- `lesson-02.json` to `lesson-12.json`. Across the 12 lessons: 351 Lesetext sentences with notes, Wortschatz, Grammatik, 72 exercises with
+  the Lösungen, 17 verb tables (heißen, sein, haben, kommen, wohnen, mögen, möchten, wollen, lernen, studieren,
+  wohnen, leben, hätte gern, kosten, besuchen, kaufen, finden) and 155 Treino sentences taken from the grammar tables
+  and Wortschatz examples.
+- Exercises drawn in the notebook (colour swatches, clocks, the floor plan, the colouring task) use the Portuguese
+  word or the time as the prompt.
+
 ## Next
 
 ### Phase 3: full notebook and study modes
 
-1. **Lessons 2 to 11**, one lesson per commit, following the `update-content` skill (pages 9 to 102). Each lesson adds
-   its grammar tags to `tags.json`. New exercise kinds come in with them: `choice` (du/Sie, mein/meine, ein/kein),
-   `order` (Ordnen), `open` (Meine Familie, Und du?) and `translate` (Übersetzen).
-2. **Glossary** (`glossary.json`, pages 103 to 106): German to Portuguese and back, links to the lessons, words marked
+1. ~~Lessons 2 to 12~~ (phase 3b).
+2. **Glossary** (`glossary.json`, pages 114 to 118): German to Portuguese and back, links to the lessons, words marked
    `novo` that come from outside the lessons.
 3. **Flashcards** with spaced repetition (FSRS via `ts-fsrs`) for the whole vocabulary, both directions, with audio.
    API: `GET /api/cards`, `PUT /api/cards/{cardId}`, review log. Tests for the scheduling and queue.
-4. **Dynamic mode** in the style of Duolingo, drawn from the sentence bank and vocabulary of the lessons chosen, both
-   directions (DE→PT and PT→DE):
-   - translate by building the sentence from word blocks;
-   - translate by typing;
-   - fill a random gap in a sentence;
-   - choose der/die/das.
-
-   The draw favours items and tags with more mistakes. Tests for the sampler.
-5. **Weak-spots panel**: error rate per grammar tag (the API already records it in `TAGSTAT`), suggestions of what to
+4. **Treino content**: verb tables and practice sentences for every lesson. The mode itself is done (phase 3a); it
+   could also weigh tags with a high error rate (`TAGSTAT`), not only single items.
+5. **Speaking** (later): read the sentence aloud and compare with the Web Speech recognition result.
+6. **Weak-spots panel**: error rate per grammar tag (the API already records it in `TAGSTAT`), suggestions of what to
    review, links to the grammar sections.
-6. **My mistakes**: a page to redo only what was answered wrong (the API already keeps the `MISTAKE` list).
+7. **My mistakes**: a page to redo only what was answered wrong (the API already keeps the `MISTAKE` list).
 
 ### Later
 

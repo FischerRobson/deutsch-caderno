@@ -16,6 +16,12 @@ export type Sentence = {
   speaker?: string
   de: string
   pt: string
+  /** Other German translations accepted in the Treino. */
+  altDe?: string[]
+  /** Other Portuguese translations accepted in the Treino. */
+  altPt?: string[]
+  /** false keeps the sentence out of the Treino (too long, dialogue fragment, loose translation). */
+  practice?: boolean
   notes: Note[]
   tags: string[]
 }
@@ -81,6 +87,60 @@ export type Grammar = {
   sections: GrammarSection[]
 }
 
+/** Persons in table order. Every tense has one form per person, '' when it does not exist. */
+export const PERSONS = ['ich', 'du', 'er/sie/es', 'wir', 'ihr', 'sie/Sie'] as const
+
+export type Person = (typeof PERSONS)[number]
+
+export type VerbKind = 'regular' | 'irregular' | 'auxiliary' | 'modal' | 'separable' | 'reflexive'
+
+export type VerbTense = {
+  /** Slug unique inside the verb: praesens, praeteritum, perfekt, imperativ... */
+  id: string
+  /** Label shown in the table header: Präsens, Präteritum, Perfekt... */
+  label: string
+  /** Six forms in PERSONS order, Rich text: mark irregular parts with [[red]]. */
+  forms: Rich[]
+}
+
+export type ConjugationTable = {
+  /** `${lessonId}.k.${infinitive}`, for example l02.k.sein */
+  id: string
+  infinitive: string
+  pt: string
+  kind: VerbKind
+  /** Partizip II, for example gewesen */
+  participle?: string
+  /** haben or sein, for the Perfekt */
+  auxiliary?: 'haben' | 'sein'
+  note?: Rich
+  tenses: VerbTense[]
+  examples?: VocabExample[]
+  tags: string[]
+}
+
+export type Verbs = {
+  intro?: Rich
+  tables: ConjugationTable[]
+}
+
+/** Extra sentences for the Treino, beyond the Lesetext. */
+export type PracticeSentence = {
+  /** `${lessonId}.p${NN}` */
+  id: string
+  de: string
+  pt: string
+  altDe?: string[]
+  altPt?: string[]
+  /** Words of `de` that may become the gap in "complete a frase". Without it any word of 3+ letters can. */
+  gaps?: string[]
+  tags: string[]
+}
+
+export type Practice = {
+  sentences: PracticeSentence[]
+}
+
 export type ExerciseKind = 'write' | 'match' | 'truefalse' | 'fill' | 'choice' | 'order' | 'open' | 'translate'
 
 export type ExerciseItem = {
@@ -114,13 +174,17 @@ export type Lesson = {
   lesetext: Lesetext
   vocabulary: Vocabulary
   grammar: Grammar
+  /** Conjugation tables, shown in the Konjugation tab and drilled in the Treino. */
+  verbs?: Verbs
+  /** Sentence bank for the Treino, added to the Lesetext sentences. */
+  practice?: Practice
   exercises: Exercise[]
 }
 
 export type TagTarget = {
   label: string
   lesson: string
-  part: 'vocabulary' | 'grammar'
+  part: 'vocabulary' | 'grammar' | 'verbs'
   anchor: string
 }
 

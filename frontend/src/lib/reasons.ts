@@ -30,6 +30,8 @@ export function explain(reason: Reason, result: GradeResult): string {
       return 'As palavras estão certas, mas a ordem não.'
     case 'typo':
       return 'Quase: confira a grafia.'
+    case 'missing-accent':
+      return `Aceito sem acento. Com acento: ${result.expected}.`
     case 'empty':
       return 'Sem resposta.'
     case 'different-number':

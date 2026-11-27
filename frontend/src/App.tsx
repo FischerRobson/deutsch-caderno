@@ -9,6 +9,7 @@ import { lessonByNumber } from './content'
 import { HomePage } from './pages/HomePage'
 import { LessonPage } from './pages/LessonPage'
 import { NumbersPage } from './pages/NumbersPage'
+import { PracticePage } from './pages/PracticePage'
 import { ProgressPage } from './pages/ProgressPage'
 
 function useHashScroll() {
@@ -38,6 +39,7 @@ function topbarTitle(pathname: string): string {
   }
   if (pathname.startsWith('/numbers')) return 'Zahlen-Trainer'
   if (pathname.startsWith('/progress')) return 'Fortschritt'
+  if (pathname.startsWith('/treino')) return 'Treino'
   return 'Deutsch'
 }
 
@@ -74,6 +76,7 @@ export function App() {
           <Route path="/lessons/:number" element={<LessonPage />} />
           <Route path="/lessons/:number/:part" element={<LessonPage />} />
           <Route path="/numbers" element={<NumbersPage />} />
+          <Route path="/treino" element={<PracticePage />} />
           <Route path="/progress" element={<ProgressPage />} />
           <Route path="*" element={<Navigate to="/" replace />} />
         </Routes>
