@@ -1,0 +1,1610 @@
+{
+  "id": "l02",
+  "number": 2,
+  "title": "Begrüßungen",
+  "subtitle": "Cumprimentos, despedidas e apresentações",
+  "navLabel": "Cumprimentos",
+  "goal": "Ao final desta lição você vai cumprimentar em qualquer hora do dia, se despedir, se apresentar, perguntar o nome de alguém e agradecer, sabendo quando usar a forma informal e a formal.",
+  "pages": [
+    9,
+    18
+  ],
+  "lesetext": {
+    "intro": "Um dia na escola, da manhã até a noite. Leia cada cena observando o relógio: a hora explica qual cumprimento as pessoas usam. Paul e Anna voltam a aparecer nas próximas lições.",
+    "blocks": [
+      {
+        "id": "l02.b1",
+        "sentences": [
+          {
+            "id": "l02.s01",
+            "de": "Es ist acht Uhr.",
+            "pt": "São oito horas.",
+            "notes": [
+              {
+                "anchor": "Uhr",
+                "term": "die Uhr",
+                "text": "relógio; acht Uhr: oito horas"
+              }
+            ],
+            "tags": []
+          },
+          {
+            "id": "l02.s02",
+            "de": "Es ist Morgen.",
+            "pt": "É de manhã.",
+            "notes": [
+              {
+                "anchor": "Morgen",
+                "term": "der Morgen",
+                "text": "manhã"
+              }
+            ],
+            "tags": [
+              "cumprimentos"
+            ]
+          },
+          {
+            "id": "l02.s03",
+            "de": "Paul ist in der Schule.",
+            "pt": "Paul está na escola.",
+            "notes": [],
+            "tags": []
+          },
+          {
+            "id": "l02.s04",
+            "de": "Da ist eine Frau.",
+            "pt": "Ali está uma mulher.",
+            "notes": [
+              {
+                "anchor": "Da",
+                "term": "da",
+                "text": "ali, lá"
+              }
+            ],
+            "tags": []
+          },
+          {
+            "id": "l02.s05",
+            "de": "Die Frau ist neu.",
+            "pt": "A mulher é nova (ali).",
+            "altPt": [
+              "A mulher é nova."
+            ],
+            "notes": [
+              {
+                "anchor": "neu",
+                "term": "neu",
+                "text": "novo, nova"
+              }
+            ],
+            "tags": []
+          },
+          {
+            "id": "l02.s06",
+            "speaker": "Paul",
+            "de": "Hallo! Guten Morgen!",
+            "pt": "Oi! Bom dia!",
+            "notes": [
+              {
+                "anchor": "Hallo",
+                "term": "Hallo",
+                "text": "oi, olá"
+              }
+            ],
+            "tags": [
+              "cumprimentos"
+            ]
+          },
+          {
+            "id": "l02.s07",
+            "speaker": "Die Frau",
+            "de": "Guten Morgen!",
+            "pt": "Bom dia!",
+            "notes": [],
+            "tags": [
+              "cumprimentos"
+            ]
+          },
+          {
+            "id": "l02.s08",
+            "speaker": "Paul",
+            "de": "Ich heiße Paul. Wie heißt du?",
+            "pt": "Eu me chamo Paul. Como você se chama?",
+            "notes": [
+              {
+                "anchor": "heiße",
+                "term": "heißen",
+                "text": "chamar-se: ich heiße, du heißt"
+              },
+              {
+                "anchor": "heißt",
+                "term": "heißen",
+                "text": "chamar-se: ich heiße, du heißt"
+              }
+            ],
+            "tags": [
+              "heissen",
+              "du-sie"
+            ]
+          },
+          {
+            "id": "l02.s09",
+            "speaker": "Die Frau",
+            "de": "Ich heiße Anna.",
+            "pt": "Eu me chamo Anna.",
+            "notes": [],
+            "tags": [
+              "heissen"
+            ]
+          },
+          {
+            "id": "l02.s10",
+            "speaker": "Paul",
+            "de": "Freut mich, Anna!",
+            "pt": "Prazer, Anna!",
+            "notes": [
+              {
+                "anchor": "Freut mich",
+                "term": "Freut mich",
+                "text": "prazer!"
+              }
+            ],
+            "tags": []
+          },
+          {
+            "id": "l02.s11",
+            "speaker": "Anna",
+            "de": "Freut mich auch, Paul.",
+            "pt": "O prazer é meu, Paul.",
+            "notes": [
+              {
+                "anchor": "auch",
+                "term": "auch",
+                "text": "também"
+              }
+            ],
+            "tags": []
+          },
+          {
+            "id": "l02.s12",
+            "speaker": "Paul",
+            "de": "Bis später, Anna!",
+            "pt": "Até mais tarde, Anna!",
+            "notes": [
+              {
+                "anchor": "später",
+                "term": "später",
+                "text": "mais tarde"
+              }
+            ],
+            "tags": [
+              "despedidas"
+            ]
+          },
+          {
+            "id": "l02.s13",
+            "speaker": "Anna",
+            "de": "Bis später!",
+            "pt": "Até mais tarde!",
+            "notes": [],
+            "tags": [
+              "despedidas"
+            ]
+          }
+        ],
+        "heading": "8 Uhr · Am Morgen"
+      },
+      {
+        "id": "l02.b2",
+        "sentences": [
+          {
+            "id": "l02.s14",
+            "de": "Es ist fünfzehn Uhr.",
+            "pt": "São quinze horas.",
+            "notes": [],
+            "tags": []
+          },
+          {
+            "id": "l02.s15",
+            "de": "Es ist Nachmittag.",
+            "pt": "É de tarde.",
+            "notes": [
+              {
+                "anchor": "Nachmittag",
+                "term": "der Nachmittag",
+                "text": "tarde (nach: depois, Mittag: meio-dia)"
+              }
+            ],
+            "tags": []
+          },
+          {
+            "id": "l02.s16",
+            "de": "Da ist Herr Weber.",
+            "pt": "Ali está o senhor Weber.",
+            "notes": [
+              {
+                "anchor": "Herr",
+                "term": "Herr",
+                "text": "senhor, antes do sobrenome"
+              }
+            ],
+            "tags": [
+              "du-sie"
+            ]
+          },
+          {
+            "id": "l02.s17",
+            "de": "Herr Weber ist Lehrer.",
+            "pt": "O senhor Weber é professor.",
+            "notes": [
+              {
+                "anchor": "Lehrer",
+                "term": "der Lehrer",
+                "text": "professor"
+              }
+            ],
+            "tags": []
+          },
+          {
+            "id": "l02.s18",
+            "de": "Er ist nicht neu.",
+            "pt": "Ele não é novo (ali).",
+            "altPt": [
+              "Ele não é novo."
+            ],
+            "notes": [],
+            "tags": []
+          },
+          {
+            "id": "l02.s19",
+            "speaker": "Herr Weber",
+            "de": "Guten Tag! Wie heißen Sie?",
+            "pt": "Boa tarde! Como a senhora se chama?",
+            "notes": [
+              {
+                "anchor": "Tag",
+                "term": "der Tag",
+                "text": "dia"
+              },
+              {
+                "anchor": "Sie",
+                "term": "Sie",
+                "text": "o senhor, a senhora (formal)"
+              }
+            ],
+            "tags": [
+              "cumprimentos",
+              "du-sie",
+              "heissen"
+            ]
+          },
+          {
+            "id": "l02.s20",
+            "speaker": "Anna",
+            "de": "Guten Tag! Ich heiße Anna Schmidt. Und Sie? Wie ist Ihr Name?",
+            "pt": "Boa tarde! Eu me chamo Anna Schmidt. E o senhor? Qual é o seu nome?",
+            "notes": [
+              {
+                "anchor": "Ihr Name",
+                "term": "Ihr Name",
+                "text": "seu nome (formal)"
+              }
+            ],
+            "tags": [
+              "du-sie"
+            ]
+          },
+          {
+            "id": "l02.s21",
+            "speaker": "Herr Weber",
+            "de": "Mein Name ist Weber, Klaus Weber.",
+            "pt": "Meu nome é Weber, Klaus Weber.",
+            "notes": [
+              {
+                "anchor": "Mein",
+                "term": "mein",
+                "text": "meu"
+              }
+            ],
+            "tags": []
+          },
+          {
+            "id": "l02.s22",
+            "speaker": "Anna",
+            "de": "Freut mich, Herr Weber.",
+            "pt": "Prazer, senhor Weber.",
+            "notes": [],
+            "tags": []
+          },
+          {
+            "id": "l02.s23",
+            "speaker": "Herr Weber",
+            "de": "Freut mich auch, Frau Schmidt. Hier ist ein Buch für Sie.",
+            "pt": "O prazer é meu, senhora Schmidt. Aqui está um livro para a senhora.",
+            "notes": [
+              {
+                "anchor": "für",
+                "term": "für",
+                "text": "para"
+              }
+            ],
+            "tags": [
+              "du-sie"
+            ]
+          },
+          {
+            "id": "l02.s24",
+            "speaker": "Anna",
+            "de": "Danke!",
+            "pt": "Obrigada!",
+            "altPt": [
+              "Obrigado!"
+            ],
+            "notes": [
+              {
+                "anchor": "Danke",
+                "term": "Danke / Bitte",
+                "text": "obrigada / de nada"
+              }
+            ],
+            "tags": [
+              "agradecer"
+            ]
+          },
+          {
+            "id": "l02.s25",
+            "speaker": "Herr Weber",
+            "de": "Bitte!",
+            "pt": "De nada!",
+            "notes": [],
+            "tags": [
+              "agradecer"
+            ]
+          }
+        ],
+        "heading": "15 Uhr · Am Nachmittag"
+      },
+      {
+        "id": "l02.b3",
+        "sentences": [
+          {
+            "id": "l02.s26",
+            "de": "Es ist neunzehn Uhr.",
+            "pt": "São dezenove horas.",
+            "notes": [],
+            "tags": []
+          },
+          {
+            "id": "l02.s27",
+            "de": "Es ist Abend.",
+            "pt": "É noite.",
+            "notes": [
+              {
+                "anchor": "Abend",
+                "term": "der Abend",
+                "text": "noite (do fim da tarde até umas 22h)"
+              }
+            ],
+            "tags": [
+              "cumprimentos"
+            ]
+          },
+          {
+            "id": "l02.s28",
+            "de": "Paul und Anna gehen nach Hause.",
+            "pt": "Paul e Anna vão para casa.",
+            "notes": [
+              {
+                "anchor": "gehen nach Hause",
+                "term": "gehen nach Hause",
+                "text": "vão para casa"
+              }
+            ],
+            "tags": []
+          },
+          {
+            "id": "l02.s29",
+            "speaker": "Herr Weber",
+            "de": "Auf Wiedersehen, Frau Schmidt! Auf Wiedersehen, Paul!",
+            "pt": "Até logo, senhora Schmidt! Até logo, Paul!",
+            "notes": [
+              {
+                "anchor": "Auf Wiedersehen",
+                "term": "Auf Wiedersehen",
+                "text": "até logo, adeus (formal)"
+              }
+            ],
+            "tags": [
+              "despedidas",
+              "du-sie"
+            ]
+          },
+          {
+            "id": "l02.s30",
+            "speaker": "Anna und Paul",
+            "de": "Auf Wiedersehen, Herr Weber! Schönen Abend!",
+            "pt": "Até logo, senhor Weber! Boa noite!",
+            "notes": [
+              {
+                "anchor": "Schönen Abend",
+                "term": "Schönen Abend!",
+                "text": "boa noite! (ao sair)"
+              }
+            ],
+            "tags": [
+              "despedidas",
+              "cumprimentos"
+            ]
+          },
+          {
+            "id": "l02.s31",
+            "speaker": "Anna",
+            "de": "Tschüss, Paul! Bis morgen!",
+            "pt": "Tchau, Paul! Até amanhã!",
+            "notes": [
+              {
+                "anchor": "Tschüss",
+                "term": "Tschüss",
+                "text": "tchau"
+              },
+              {
+                "anchor": "morgen",
+                "term": "morgen",
+                "text": "amanhã (der Morgen: manhã)"
+              }
+            ],
+            "tags": [
+              "despedidas"
+            ]
+          },
+          {
+            "id": "l02.s32",
+            "speaker": "Paul",
+            "de": "Tschüss, Anna! Alles Gute!",
+            "pt": "Tchau, Anna! Tudo de bom!",
+            "notes": [
+              {
+                "anchor": "Alles Gute",
+                "term": "Alles Gute",
+                "text": "tudo de bom"
+              }
+            ],
+            "tags": [
+              "despedidas"
+            ]
+          }
+        ],
+        "heading": "19 Uhr · Am Abend"
+      },
+      {
+        "id": "l02.b4",
+        "sentences": [
+          {
+            "id": "l02.s33",
+            "de": "Es ist dreiundzwanzig Uhr.",
+            "pt": "São vinte e três horas.",
+            "notes": [],
+            "tags": []
+          },
+          {
+            "id": "l02.s34",
+            "de": "Es ist Nacht.",
+            "pt": "É noite.",
+            "notes": [
+              {
+                "anchor": "Nacht",
+                "term": "die Nacht",
+                "text": "noite (tarde, hora de dormir)"
+              }
+            ],
+            "tags": [
+              "cumprimentos"
+            ]
+          },
+          {
+            "id": "l02.s35",
+            "de": "Paul ist zu Hause.",
+            "pt": "Paul está em casa.",
+            "notes": [
+              {
+                "anchor": "zu Hause",
+                "term": "zu Hause",
+                "text": "em casa"
+              }
+            ],
+            "tags": []
+          },
+          {
+            "id": "l02.s36",
+            "de": "Er schreibt Anna eine Nachricht: „Gute Nacht, Anna! Bis morgen!“",
+            "pt": "Ele escreve uma mensagem para Anna: \"Boa noite, Anna! Até amanhã!\"",
+            "notes": [
+              {
+                "anchor": "schreibt",
+                "term": "schreibt",
+                "text": "escreve"
+              },
+              {
+                "anchor": "Nachricht",
+                "term": "die Nachricht",
+                "text": "mensagem"
+              }
+            ],
+            "tags": [
+              "cumprimentos"
+            ]
+          },
+          {
+            "id": "l02.s37",
+            "de": "Anna schreibt: „Danke, Paul! Gute Nacht!“",
+            "pt": "Anna escreve: \"Obrigada, Paul! Boa noite!\"",
+            "notes": [],
+            "tags": [
+              "cumprimentos"
+            ]
+          }
+        ],
+        "heading": "23 Uhr · In der Nacht"
+      }
+    ]
+  },
+  "vocabulary": {
+    "intro": "As expressões da lição organizadas por situação, para consulta rápida. Em alemão em negrito, com a pronúncia aproximada logo abaixo.",
+    "groups": [
+      {
+        "id": "begruessen",
+        "kind": "entries",
+        "title": "Begrüßen",
+        "subtitle": "cumprimentar",
+        "entries": [
+          {
+            "id": "v.guten-morgen",
+            "de": "Guten Morgen!",
+            "pos": "phrase",
+            "pronunciation": "[gúten mórgen]",
+            "pt": "Bom dia! (até umas 11h)",
+            "lessons": [
+              "l02"
+            ]
+          },
+          {
+            "id": "v.guten-tag",
+            "de": "Guten Tag!",
+            "pos": "phrase",
+            "pronunciation": "[gúten tak]",
+            "pt": "Bom dia! / Boa tarde! (durante o dia, mais formal)",
+            "lessons": [
+              "l02"
+            ]
+          },
+          {
+            "id": "v.guten-abend",
+            "de": "Guten Abend!",
+            "pos": "phrase",
+            "pronunciation": "[gúten ábent]",
+            "pt": "Boa noite! (ao chegar, à noite)",
+            "lessons": [
+              "l02"
+            ]
+          },
+          {
+            "id": "v.hallo",
+            "de": "Hallo!",
+            "pos": "phrase",
+            "pronunciation": "[hálo]",
+            "pt": "Oi! / Olá! (informal)",
+            "lessons": [
+              "l02"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "verabschieden",
+        "kind": "entries",
+        "title": "Verabschieden",
+        "subtitle": "despedir-se",
+        "entries": [
+          {
+            "id": "v.auf-wiedersehen",
+            "de": "Auf Wiedersehen!",
+            "pos": "phrase",
+            "pronunciation": "[auf víderzeen]",
+            "pt": "Até logo! / Adeus! (formal)",
+            "lessons": [
+              "l02"
+            ]
+          },
+          {
+            "id": "v.tschuess",
+            "de": "Tschüss!",
+            "pos": "phrase",
+            "pronunciation": "[tchüs]",
+            "pt": "Tchau! (informal)",
+            "lessons": [
+              "l02"
+            ]
+          },
+          {
+            "id": "v.bis-spaeter",
+            "de": "Bis später!",
+            "pos": "phrase",
+            "pronunciation": "[bis chpéta]",
+            "pt": "Até mais tarde!",
+            "lessons": [
+              "l02"
+            ]
+          },
+          {
+            "id": "v.bis-morgen",
+            "de": "Bis morgen!",
+            "pos": "phrase",
+            "pronunciation": "[bis mórgen]",
+            "pt": "Até amanhã!",
+            "lessons": [
+              "l02"
+            ]
+          },
+          {
+            "id": "v.schoenen-abend",
+            "de": "Schönen Abend!",
+            "pos": "phrase",
+            "pronunciation": "[chönen ábent]",
+            "pt": "Boa noite! / Tenha uma boa noite! (ao se despedir à noite)",
+            "lessons": [
+              "l02"
+            ]
+          },
+          {
+            "id": "v.gute-nacht",
+            "de": "Gute Nacht!",
+            "pos": "phrase",
+            "pronunciation": "[gúte narrt]",
+            "pt": "Boa noite! (ao ir dormir)",
+            "lessons": [
+              "l02"
+            ]
+          },
+          {
+            "id": "v.alles-gute",
+            "de": "Alles Gute!",
+            "pos": "phrase",
+            "pronunciation": "[áles gúte]",
+            "pt": "Tudo de bom!",
+            "lessons": [
+              "l02"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "sich-vorstellen",
+        "kind": "entries",
+        "title": "Sich vorstellen",
+        "subtitle": "apresentar-se",
+        "entries": [
+          {
+            "id": "v.wie-heisst-du",
+            "de": "Wie heißt du?",
+            "pos": "phrase",
+            "pronunciation": "[vi háist du]",
+            "pt": "Como você se chama? (informal)",
+            "lessons": [
+              "l02"
+            ]
+          },
+          {
+            "id": "v.wie-heissen-sie",
+            "de": "Wie heißen Sie?",
+            "pos": "phrase",
+            "pronunciation": "[vi háissen zi]",
+            "pt": "Como o senhor / a senhora se chama? (formal)",
+            "lessons": [
+              "l02"
+            ]
+          },
+          {
+            "id": "v.wie-ist-ihr-name",
+            "de": "Wie ist Ihr Name?",
+            "pos": "phrase",
+            "pronunciation": "[vi ist ía náme]",
+            "pt": "Qual é o seu nome? (formal)",
+            "lessons": [
+              "l02"
+            ]
+          },
+          {
+            "id": "v.ich-heisse",
+            "de": "Ich heiße ...",
+            "pos": "phrase",
+            "pronunciation": "[ich háisse]",
+            "pt": "Eu me chamo ...",
+            "lessons": [
+              "l02"
+            ]
+          },
+          {
+            "id": "v.mein-name-ist",
+            "de": "Mein Name ist ...",
+            "pos": "phrase",
+            "pronunciation": "[main náme ist]",
+            "pt": "Meu nome é ...",
+            "lessons": [
+              "l02"
+            ]
+          },
+          {
+            "id": "v.freut-mich",
+            "de": "Freut mich!",
+            "pos": "phrase",
+            "pronunciation": "[fróit mich]",
+            "pt": "Prazer! / Prazer em conhecer!",
+            "lessons": [
+              "l02"
+            ]
+          },
+          {
+            "id": "v.freut-mich-auch",
+            "de": "Freut mich auch!",
+            "pos": "phrase",
+            "pronunciation": "[fróit mich aurr]",
+            "pt": "O prazer é meu!",
+            "lessons": [
+              "l02"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "danken",
+        "kind": "entries",
+        "title": "Danken",
+        "subtitle": "agradecer",
+        "entries": [
+          {
+            "id": "v.danke",
+            "de": "Danke!",
+            "pos": "phrase",
+            "pronunciation": "[dánke]",
+            "pt": "Obrigado! / Obrigada!",
+            "lessons": [
+              "l02"
+            ]
+          },
+          {
+            "id": "v.danke-schoen-vielen-dank",
+            "de": "Danke schön! / Vielen Dank!",
+            "pos": "phrase",
+            "pronunciation": "[dánke chön / fílen dank]",
+            "pt": "Muito obrigado(a)!",
+            "lessons": [
+              "l02"
+            ]
+          },
+          {
+            "id": "v.bitte",
+            "de": "Bitte!",
+            "pos": "phrase",
+            "pronunciation": "[bíte]",
+            "pt": "De nada! / Por favor! (serve para os dois)",
+            "lessons": [
+              "l02"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "substantivos",
+        "kind": "entries",
+        "title": "Substantivos",
+        "subtitle": "com artigo, pronúncia e plural",
+        "entries": [
+          {
+            "id": "v.morgen",
+            "de": "Morgen",
+            "article": "der",
+            "plural": "Morgen",
+            "pos": "noun",
+            "pronunciation": "[mórgen]",
+            "pt": "manhã",
+            "lessons": [
+              "l02"
+            ]
+          },
+          {
+            "id": "v.uhr",
+            "de": "Uhr",
+            "article": "die",
+            "plural": "Uhren",
+            "pos": "noun",
+            "pronunciation": "[úa]",
+            "pt": "relógio; hora",
+            "lessons": [
+              "l02"
+            ]
+          },
+          {
+            "id": "v.tag",
+            "de": "Tag",
+            "article": "der",
+            "plural": "Tage",
+            "pos": "noun",
+            "pronunciation": "[tak]",
+            "pt": "dia",
+            "lessons": [
+              "l02"
+            ]
+          },
+          {
+            "id": "v.name",
+            "de": "Name",
+            "article": "der",
+            "plural": "Namen",
+            "pos": "noun",
+            "pronunciation": "[náme]",
+            "pt": "nome",
+            "lessons": [
+              "l02"
+            ]
+          },
+          {
+            "id": "v.nachmittag",
+            "de": "Nachmittag",
+            "article": "der",
+            "plural": "Nachmittage",
+            "pos": "noun",
+            "pronunciation": "[nárrmitak]",
+            "pt": "tarde",
+            "lessons": [
+              "l02"
+            ]
+          },
+          {
+            "id": "v.lehrer",
+            "de": "Lehrer",
+            "article": "der",
+            "plural": "Lehrer",
+            "pos": "noun",
+            "pronunciation": "[lêra]",
+            "pt": "professor",
+            "lessons": [
+              "l02"
+            ]
+          },
+          {
+            "id": "v.abend",
+            "de": "Abend",
+            "article": "der",
+            "plural": "Abende",
+            "pos": "noun",
+            "pronunciation": "[ábent]",
+            "pt": "noite (começo)",
+            "lessons": [
+              "l02"
+            ]
+          },
+          {
+            "id": "v.lehrerin",
+            "de": "Lehrerin",
+            "article": "die",
+            "plural": "Lehrerinnen",
+            "pos": "noun",
+            "pronunciation": "[lêrerin]",
+            "pt": "professora",
+            "lessons": [
+              "l02"
+            ]
+          },
+          {
+            "id": "v.nacht",
+            "de": "Nacht",
+            "article": "die",
+            "plural": "Nächte",
+            "pos": "noun",
+            "pronunciation": "[narrt]",
+            "pt": "noite (tarde)",
+            "lessons": [
+              "l02"
+            ]
+          },
+          {
+            "id": "v.nachricht",
+            "de": "Nachricht",
+            "article": "die",
+            "plural": "Nachrichten",
+            "pos": "noun",
+            "pronunciation": "[nárrricht]",
+            "pt": "mensagem",
+            "lessons": [
+              "l02"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "sons",
+        "kind": "sounds",
+        "title": "Sons novos desta lição",
+        "sounds": [
+          {
+            "letters": "ch",
+            "text": "depois de i, e, ä, ö, ü: chiado suave, como um gato bravo, com a língua perto do céu da boca: ich, mich, Nachricht"
+          },
+          {
+            "letters": "sp / st",
+            "text": "no início da palavra soam [chp] e [cht]: später"
+          },
+          {
+            "letters": "-er",
+            "text": "no fim da palavra soa [a]: Lehrer, später"
+          },
+          {
+            "letters": "w",
+            "text": "soa [v]: wie, Wiedersehen"
+          },
+          {
+            "letters": "h",
+            "text": "no início é aspirado, como um suspiro: Hallo, Herr"
+          },
+          {
+            "letters": "tsch",
+            "text": "soa [tch], como em \"tchau\": Tschüss"
+          }
+        ]
+      }
+    ]
+  },
+  "grammar": {
+    "intro": "Duas ideias organizam esta lição: o cumprimento muda com a hora do dia, e o tratamento muda com a pessoa com quem você fala.",
+    "sections": [
+      {
+        "id": "cumprimento-hora",
+        "title": "O cumprimento depende da hora",
+        "blocks": [
+          {
+            "type": "table",
+            "columns": [
+              "Cumprimento",
+              "Hora",
+              "Português"
+            ],
+            "rows": [
+              [
+                "Guten Morgen!",
+                "5 – 11 Uhr",
+                "bom dia"
+              ],
+              [
+                "Guten Tag!",
+                "11 – 18 Uhr",
+                "bom dia / boa tarde"
+              ],
+              [
+                "Guten Abend!",
+                "18 – 22 Uhr",
+                "boa noite, ao chegar"
+              ],
+              [
+                "Gute Nacht!",
+                "ao dormir",
+                "boa noite, ao deitar"
+              ]
+            ],
+            "germanColumns": [
+              0
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "important",
+            "paragraphs": [
+              "**Atenção à noite.** Em português \"boa noite\" serve para chegar e para sair. Em alemão são três: Guten Abend para chegar, Schönen Abend para se despedir e Gute Nacht só na hora de dormir.",
+              "**Boa tarde.** Não existe uma expressão própria muito usada: durante a tarde se diz Guten Tag."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "du-ou-sie",
+        "title": "du ou Sie?",
+        "blocks": [
+          {
+            "type": "table",
+            "columns": [
+              "Forma",
+              "Para quem",
+              "Exemplo"
+            ],
+            "rows": [
+              [
+                "du",
+                "amigos, família, crianças, colegas da mesma idade",
+                "Wie heißt du?"
+              ],
+              [
+                "Sie",
+                "desconhecidos, professores, chefes, atendentes; quem você chama de Herr ou Frau",
+                "Wie heißen Sie?"
+              ]
+            ],
+            "germanColumns": [
+              2
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "tip",
+            "paragraphs": [
+              "**Sie sempre com maiúscula** quando é o tratamento formal, mesmo no meio da frase. Na dúvida, comece com Sie: a outra pessoa avisa se quiser passar para du.",
+              "**Herr e Frau** vêm antes do sobrenome: Herr Weber, Frau Schmidt. Frau também quer dizer \"mulher\"."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "verbo-heissen",
+        "title": "O verbo heißen",
+        "blocks": [
+          {
+            "type": "table",
+            "columns": [
+              "Pessoa",
+              "heißen",
+              "Português"
+            ],
+            "rows": [
+              [
+                "ich",
+                "heiß**e**",
+                "eu me chamo"
+              ],
+              [
+                "du",
+                "heiß**t**",
+                "você se chama (informal)"
+              ],
+              [
+                "er / sie",
+                "heiß**t**",
+                "ele / ela se chama"
+              ],
+              [
+                "Sie",
+                "heiß**en**",
+                "o senhor / a senhora se chama"
+              ]
+            ],
+            "germanColumns": [
+              1
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "tip",
+            "paragraphs": [
+              "**Duas formas de dizer o nome.** Ich heiße Anna e Mein Name ist Anna dizem a mesma coisa; a segunda soa um pouco mais formal. Para perguntar a hora em que algo acontece, use os números da lição 1: Es ist acht Uhr, são oito horas."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "l02.A",
+      "letter": "A",
+      "title": "Welcher Gruß?",
+      "instruction": "Escreva o cumprimento certo",
+      "kind": "write",
+      "tags": [
+        "cumprimentos"
+      ],
+      "items": [
+        {
+          "id": "l02.A.1",
+          "prompt": "8 Uhr: Você chega à escola.",
+          "answers": [
+            [
+              "Guten Morgen!"
+            ]
+          ]
+        },
+        {
+          "id": "l02.A.2",
+          "prompt": "15 Uhr: Você encontra o professor.",
+          "answers": [
+            [
+              "Guten Tag!"
+            ]
+          ]
+        },
+        {
+          "id": "l02.A.3",
+          "prompt": "20 Uhr: Você chega a um jantar.",
+          "answers": [
+            [
+              "Guten Abend!"
+            ]
+          ]
+        },
+        {
+          "id": "l02.A.4",
+          "prompt": "23 Uhr: Você vai dormir.",
+          "answers": [
+            [
+              "Gute Nacht!"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l02.B",
+      "letter": "B",
+      "title": "du oder Sie?",
+      "instruction": "Marque a forma certa",
+      "kind": "choice",
+      "tags": [
+        "du-sie"
+      ],
+      "items": [
+        {
+          "id": "l02.B.1",
+          "prompt": "Um amigo da escola",
+          "answers": [
+            [
+              "du"
+            ]
+          ],
+          "options": [
+            "du",
+            "Sie"
+          ]
+        },
+        {
+          "id": "l02.B.2",
+          "prompt": "O professor Weber",
+          "answers": [
+            [
+              "Sie"
+            ]
+          ],
+          "options": [
+            "du",
+            "Sie"
+          ]
+        },
+        {
+          "id": "l02.B.3",
+          "prompt": "Sua mãe",
+          "answers": [
+            [
+              "du"
+            ]
+          ],
+          "options": [
+            "du",
+            "Sie"
+          ]
+        },
+        {
+          "id": "l02.B.4",
+          "prompt": "Uma médica",
+          "answers": [
+            [
+              "Sie"
+            ]
+          ],
+          "options": [
+            "du",
+            "Sie"
+          ]
+        },
+        {
+          "id": "l02.B.5",
+          "prompt": "Uma criança",
+          "answers": [
+            [
+              "du"
+            ]
+          ],
+          "options": [
+            "du",
+            "Sie"
+          ]
+        },
+        {
+          "id": "l02.B.6",
+          "prompt": "Um atendente no banco",
+          "answers": [
+            [
+              "Sie"
+            ]
+          ],
+          "options": [
+            "du",
+            "Sie"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l02.C",
+      "letter": "C",
+      "title": "Verbinden",
+      "instruction": "Ligue alemão e português",
+      "kind": "match",
+      "tags": [
+        "agradecer",
+        "despedidas"
+      ],
+      "columns": [
+        "Prazer!",
+        "Até mais tarde!",
+        "Obrigado!",
+        "Tudo de bom!",
+        "De nada!"
+      ],
+      "items": [
+        {
+          "id": "l02.C.1",
+          "prompt": "Danke!",
+          "answers": [
+            [
+              "Obrigado!"
+            ]
+          ]
+        },
+        {
+          "id": "l02.C.2",
+          "prompt": "Bitte!",
+          "answers": [
+            [
+              "De nada!"
+            ]
+          ]
+        },
+        {
+          "id": "l02.C.3",
+          "prompt": "Alles Gute!",
+          "answers": [
+            [
+              "Tudo de bom!"
+            ]
+          ]
+        },
+        {
+          "id": "l02.C.4",
+          "prompt": "Bis später!",
+          "answers": [
+            [
+              "Até mais tarde!"
+            ]
+          ]
+        },
+        {
+          "id": "l02.C.5",
+          "prompt": "Freut mich!",
+          "answers": [
+            [
+              "Prazer!"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l02.D",
+      "letter": "D",
+      "title": "Ergänzen",
+      "instruction": "Complete o diálogo formal",
+      "kind": "fill",
+      "tags": [
+        "du-sie",
+        "heissen"
+      ],
+      "items": [
+        {
+          "id": "l02.D.1",
+          "prompt": "A: Guten ___! Wie ___ Sie?",
+          "answers": [
+            [
+              "Tag"
+            ],
+            [
+              "heißen"
+            ]
+          ]
+        },
+        {
+          "id": "l02.D.2",
+          "prompt": "B: Ich ___ Klaus Weber. Und Sie? Wie ist ___ Name?",
+          "answers": [
+            [
+              "heiße"
+            ],
+            [
+              "Ihr"
+            ]
+          ]
+        },
+        {
+          "id": "l02.D.3",
+          "prompt": "A: Mein ___ ist Anna Schmidt.",
+          "answers": [
+            [
+              "Name"
+            ]
+          ]
+        },
+        {
+          "id": "l02.D.4",
+          "prompt": "B: ___ mich, Frau Schmidt!",
+          "answers": [
+            [
+              "Freut"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l02.E",
+      "letter": "E",
+      "title": "Ordnen",
+      "instruction": "Numere de 1 a 5",
+      "kind": "order",
+      "tags": [],
+      "items": [
+        {
+          "id": "l02.E.1",
+          "prompt": "Ich heiße Anna. Und du?",
+          "answers": [
+            [
+              "2"
+            ]
+          ]
+        },
+        {
+          "id": "l02.E.2",
+          "prompt": "Freut mich, Paul!",
+          "answers": [
+            [
+              "4"
+            ]
+          ]
+        },
+        {
+          "id": "l02.E.3",
+          "prompt": "Hallo! Wie heißt du?",
+          "answers": [
+            [
+              "1"
+            ]
+          ]
+        },
+        {
+          "id": "l02.E.4",
+          "prompt": "Tschüss, bis morgen!",
+          "answers": [
+            [
+              "5"
+            ]
+          ]
+        },
+        {
+          "id": "l02.E.5",
+          "prompt": "Ich heiße Paul.",
+          "answers": [
+            [
+              "3"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l02.F",
+      "letter": "F",
+      "title": "Richtig / falsch",
+      "instruction": "Sobre o texto",
+      "kind": "truefalse",
+      "tags": [],
+      "items": [
+        {
+          "id": "l02.F.1",
+          "prompt": "Anna ist neu.",
+          "answers": [
+            [
+              "R"
+            ]
+          ],
+          "ref": "l02.s05"
+        },
+        {
+          "id": "l02.F.2",
+          "prompt": "Herr Weber ist neu.",
+          "answers": [
+            [
+              "F"
+            ]
+          ],
+          "ref": "l02.s18"
+        },
+        {
+          "id": "l02.F.3",
+          "prompt": "Herr Weber ist Lehrer.",
+          "answers": [
+            [
+              "R"
+            ]
+          ],
+          "ref": "l02.s17"
+        },
+        {
+          "id": "l02.F.4",
+          "prompt": "Am Abend gehen sie nach Hause.",
+          "answers": [
+            [
+              "R"
+            ]
+          ],
+          "ref": "l02.s28"
+        },
+        {
+          "id": "l02.F.5",
+          "prompt": "In der Nacht ist Paul zu Hause.",
+          "answers": [
+            [
+              "R"
+            ]
+          ],
+          "ref": "l02.s35"
+        }
+      ]
+    }
+  ],
+  "verbs": {
+    "tables": [
+      {
+        "id": "l02.k.heissen",
+        "infinitive": "heißen",
+        "pt": "chamar-se",
+        "kind": "regular",
+        "note": "**Sie heißen**: o senhor / a senhora se chama.",
+        "tenses": [
+          {
+            "id": "praesens",
+            "label": "Präsens",
+            "forms": [
+              "heiß**e**",
+              "heiß**t**",
+              "heiß**t**",
+              "",
+              "",
+              "heiß**en**"
+            ]
+          }
+        ],
+        "examples": [
+          {
+            "de": "Ich heiße Paul.",
+            "pt": "Eu me chamo Paul."
+          },
+          {
+            "de": "Wie heißt du?",
+            "pt": "Como você se chama?"
+          },
+          {
+            "de": "Wie heißen Sie?",
+            "pt": "Como o senhor / a senhora se chama?"
+          }
+        ],
+        "tags": [
+          "heissen"
+        ]
+      }
+    ]
+  },
+  "practice": {
+    "sentences": [
+      {
+        "id": "l02.p01",
+        "de": "Wie heißt du?",
+        "pt": "Como você se chama?",
+        "tags": [
+          "heissen",
+          "du-sie"
+        ]
+      },
+      {
+        "id": "l02.p02",
+        "de": "Wie heißen Sie?",
+        "pt": "Como o senhor se chama?",
+        "altPt": [
+          "Como a senhora se chama?",
+          "Como o senhor / a senhora se chama?"
+        ],
+        "tags": [
+          "heissen",
+          "du-sie"
+        ]
+      },
+      {
+        "id": "l02.p03",
+        "de": "Wie ist Ihr Name?",
+        "pt": "Qual é o seu nome?",
+        "tags": [
+          "du-sie"
+        ]
+      },
+      {
+        "id": "l02.p04",
+        "de": "Mein Name ist Anna.",
+        "pt": "Meu nome é Anna.",
+        "gaps": [
+          "Name",
+          "ist"
+        ],
+        "tags": []
+      },
+      {
+        "id": "l02.p05",
+        "de": "Ich heiße Anna.",
+        "pt": "Eu me chamo Anna.",
+        "gaps": [
+          "heiße"
+        ],
+        "tags": [
+          "heissen"
+        ]
+      },
+      {
+        "id": "l02.p06",
+        "de": "Guten Abend!",
+        "pt": "Boa noite!",
+        "tags": [
+          "cumprimentos"
+        ]
+      },
+      {
+        "id": "l02.p07",
+        "de": "Gute Nacht!",
+        "pt": "Boa noite!",
+        "tags": [
+          "cumprimentos"
+        ]
+      },
+      {
+        "id": "l02.p08",
+        "de": "Danke schön!",
+        "pt": "Muito obrigado!",
+        "altPt": [
+          "Muito obrigada!"
+        ],
+        "tags": [
+          "agradecer"
+        ]
+      },
+      {
+        "id": "l02.p09",
+        "de": "Vielen Dank!",
+        "pt": "Muito obrigado!",
+        "altPt": [
+          "Muito obrigada!"
+        ],
+        "tags": [
+          "agradecer"
+        ]
+      },
+      {
+        "id": "l02.p10",
+        "de": "Bis morgen!",
+        "pt": "Até amanhã!",
+        "tags": [
+          "despedidas"
+        ]
+      }
+    ]
+  }
+}

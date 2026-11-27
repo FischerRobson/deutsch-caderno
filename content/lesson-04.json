@@ -1,0 +1,1316 @@
+{
+  "id": "l04",
+  "number": 4,
+  "title": "Die Farben",
+  "subtitle": "As cores, o claro e o escuro",
+  "navLabel": "As cores",
+  "goal": "Ao final desta lição você vai nomear as cores, dizer se uma cor é clara ou escura, perguntar a cor das coisas e falar da sua cor favorita.",
+  "pages": [
+    27,
+    34
+  ],
+  "lesetext": {
+    "intro": "Aqui as imagens fazem quase todo o trabalho: compare cada cor do desenho com a palavra no texto. Paul, Anna e Herr Weber voltam no fim.",
+    "blocks": [
+      {
+        "id": "l04.b1",
+        "sentences": [
+          {
+            "id": "l04.s01",
+            "de": "Das ist die Flagge von Deutschland.",
+            "pt": "Esta é a bandeira da Alemanha.",
+            "notes": [
+              {
+                "anchor": "Flagge",
+                "term": "die Flagge",
+                "text": "bandeira"
+              }
+            ],
+            "tags": []
+          },
+          {
+            "id": "l04.s02",
+            "de": "Die Flagge hat drei Farben: Schwarz, Rot und Gold.",
+            "pt": "A bandeira tem três cores: preto, vermelho e dourado.",
+            "notes": [
+              {
+                "anchor": "Farben",
+                "term": "die Farbe",
+                "text": "cor"
+              }
+            ],
+            "tags": [
+              "cor-substantivo"
+            ]
+          },
+          {
+            "id": "l04.s03",
+            "de": "Welche Farbe ist oben?",
+            "pt": "Qual cor está em cima?",
+            "notes": [
+              {
+                "anchor": "Welche",
+                "term": "welche?",
+                "text": "qual?"
+              }
+            ],
+            "tags": [
+              "perguntar-cor"
+            ]
+          },
+          {
+            "id": "l04.s04",
+            "de": "Oben ist Schwarz.",
+            "pt": "Em cima está o preto.",
+            "notes": [
+              {
+                "anchor": "Oben",
+                "term": "oben / Mitte / unten",
+                "text": "em cima / no meio / embaixo"
+              }
+            ],
+            "tags": []
+          },
+          {
+            "id": "l04.s05",
+            "de": "In der Mitte ist Rot, und unten ist Gold.",
+            "pt": "No meio está o vermelho, e embaixo está o dourado.",
+            "notes": [],
+            "tags": []
+          }
+        ]
+      },
+      {
+        "id": "l04.b2",
+        "sentences": [
+          {
+            "id": "l04.s06",
+            "de": "Und das ist die Flagge von Brasilien.",
+            "pt": "E esta é a bandeira do Brasil.",
+            "notes": [
+              {
+                "anchor": "Brasilien",
+                "term": "Brasilien",
+                "text": "Brasil"
+              }
+            ],
+            "tags": []
+          },
+          {
+            "id": "l04.s07",
+            "de": "Sie ist grün, gelb, blau und weiß.",
+            "pt": "Ela é verde, amarela, azul e branca.",
+            "notes": [
+              {
+                "anchor": "Sie",
+                "term": "sie",
+                "text": "ela, a bandeira"
+              }
+            ],
+            "tags": [
+              "cor-depois-sein"
+            ]
+          },
+          {
+            "id": "l04.s08",
+            "de": "Ist die Flagge von Brasilien rot?",
+            "pt": "A bandeira do Brasil é vermelha?",
+            "notes": [],
+            "tags": [
+              "cor-depois-sein"
+            ]
+          },
+          {
+            "id": "l04.s09",
+            "de": "Nein, sie ist nicht rot.",
+            "pt": "Não, ela não é vermelha.",
+            "notes": [],
+            "tags": [
+              "cor-depois-sein",
+              "nein-nicht"
+            ]
+          },
+          {
+            "id": "l04.s10",
+            "de": "Und schwarz? Nein, sie ist auch nicht schwarz.",
+            "pt": "E preta? Não, ela também não é preta.",
+            "notes": [],
+            "tags": [
+              "nein-nicht"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "l04.b3",
+        "sentences": [
+          {
+            "id": "l04.s11",
+            "de": "Hier ist eine Ampel.",
+            "pt": "Aqui está um semáforo.",
+            "notes": [
+              {
+                "anchor": "Ampel",
+                "term": "die Ampel",
+                "text": "semáforo"
+              }
+            ],
+            "tags": []
+          },
+          {
+            "id": "l04.s12",
+            "de": "Die Ampel hat drei Lichter: Rot, Gelb und Grün.",
+            "pt": "O semáforo tem três luzes: vermelho, amarelo e verde.",
+            "notes": [
+              {
+                "anchor": "Lichter",
+                "term": "das Licht",
+                "text": "luz; plural Lichter"
+              }
+            ],
+            "tags": [
+              "cor-substantivo"
+            ]
+          },
+          {
+            "id": "l04.s13",
+            "de": "Rot heißt: Stopp!",
+            "pt": "Vermelho significa: pare!",
+            "notes": [
+              {
+                "anchor": "heißt",
+                "term": "heißt",
+                "text": "aqui: significa"
+              }
+            ],
+            "tags": []
+          },
+          {
+            "id": "l04.s14",
+            "de": "Grün heißt: Gehen!",
+            "pt": "Verde significa: siga!",
+            "notes": [],
+            "tags": []
+          }
+        ]
+      },
+      {
+        "id": "l04.b4",
+        "sentences": [
+          {
+            "id": "l04.s15",
+            "de": "Am Morgen ist der Himmel hellblau.",
+            "pt": "De manhã o céu é azul-claro.",
+            "notes": [
+              {
+                "anchor": "Himmel",
+                "term": "der Himmel",
+                "text": "céu"
+              },
+              {
+                "anchor": "hellblau",
+                "term": "hell-",
+                "text": "claro: hellblau, azul-claro"
+              }
+            ],
+            "tags": [
+              "hell-dunkel"
+            ]
+          },
+          {
+            "id": "l04.s16",
+            "de": "Am Abend ist der Himmel dunkelblau.",
+            "pt": "À noite o céu é azul-escuro.",
+            "notes": [
+              {
+                "anchor": "dunkelblau",
+                "term": "dunkel-",
+                "text": "escuro: dunkelblau, azul-escuro"
+              }
+            ],
+            "tags": [
+              "hell-dunkel"
+            ]
+          },
+          {
+            "id": "l04.s17",
+            "de": "In der Nacht ist der Himmel schwarz.",
+            "pt": "De madrugada o céu é preto.",
+            "notes": [],
+            "tags": [
+              "cor-depois-sein"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "l04.b5",
+        "sentences": [
+          {
+            "id": "l04.s18",
+            "speaker": "Anna",
+            "de": "Paul, welche Farbe hat dein Buch?",
+            "pt": "Paul, qual é a cor do seu livro?",
+            "notes": [
+              {
+                "anchor": "dein",
+                "term": "dein",
+                "text": "seu, sua (de você)"
+              }
+            ],
+            "tags": [
+              "perguntar-cor",
+              "possessivos-cor"
+            ]
+          },
+          {
+            "id": "l04.s19",
+            "speaker": "Paul",
+            "de": "Mein Buch ist rot. Und dein Buch?",
+            "pt": "Meu livro é vermelho. E o seu livro?",
+            "notes": [],
+            "tags": [
+              "cor-depois-sein"
+            ]
+          },
+          {
+            "id": "l04.s20",
+            "speaker": "Anna",
+            "de": "Ich habe zwei Bücher. Ein Buch ist grün, ein Buch ist hellgrün.",
+            "pt": "Eu tenho dois livros. Um livro é verde, um livro é verde-claro.",
+            "notes": [],
+            "tags": [
+              "hell-dunkel"
+            ]
+          },
+          {
+            "id": "l04.s21",
+            "speaker": "Anna",
+            "de": "Grün ist meine Lieblingsfarbe!",
+            "pt": "Verde é minha cor favorita!",
+            "notes": [
+              {
+                "anchor": "Lieblingsfarbe",
+                "term": "die Lieblingsfarbe",
+                "text": "cor favorita"
+              }
+            ],
+            "tags": [
+              "cor-substantivo"
+            ]
+          },
+          {
+            "id": "l04.s22",
+            "speaker": "Paul",
+            "de": "Und Herr Weber? Seine Bücher sind bunt: blau, gelb, braun, orange, lila ...",
+            "pt": "E o senhor Weber? Os livros dele são coloridos: azuis, amarelos, marrons, laranja, roxos ...",
+            "practice": false,
+            "notes": [
+              {
+                "anchor": "Seine",
+                "term": "seine",
+                "text": "seus, suas (dele)"
+              },
+              {
+                "anchor": "bunt",
+                "term": "bunt",
+                "text": "colorido"
+              }
+            ],
+            "tags": [
+              "possessivos-cor"
+            ]
+          },
+          {
+            "id": "l04.s23",
+            "speaker": "Anna",
+            "de": "Und seine Haare sind grau!",
+            "pt": "E o cabelo dele é grisalho!",
+            "notes": [
+              {
+                "anchor": "Haare",
+                "term": "die Haare",
+                "text": "cabelo; em alemão, plural"
+              }
+            ],
+            "tags": [
+              "possessivos-cor"
+            ]
+          },
+          {
+            "id": "l04.s24",
+            "speaker": "Herr Weber",
+            "de": "Ja, meine Haare sind grau. Ich bin sechzig Jahre alt!",
+            "pt": "Sim, meu cabelo é grisalho. Eu tenho sessenta anos!",
+            "notes": [],
+            "tags": [
+              "idade"
+            ]
+          }
+        ],
+        "heading": "10 Uhr · In der Schule"
+      }
+    ]
+  },
+  "vocabulary": {
+    "intro": "Cada cor com uma amostra, a pronúncia aproximada e a tradução.",
+    "groups": [
+      {
+        "id": "die-farben",
+        "kind": "entries",
+        "title": "Die Farben",
+        "subtitle": "as cores",
+        "entries": [
+          {
+            "id": "v.schwarz",
+            "de": "schwarz",
+            "pos": "adj",
+            "pronunciation": "[chvarts]",
+            "pt": "preto",
+            "lessons": [
+              "l04"
+            ]
+          },
+          {
+            "id": "v.weiss",
+            "de": "weiß",
+            "pos": "adj",
+            "pronunciation": "[váis]",
+            "pt": "branco",
+            "lessons": [
+              "l04"
+            ]
+          },
+          {
+            "id": "v.rot",
+            "de": "rot",
+            "pos": "adj",
+            "pronunciation": "[rôt]",
+            "pt": "vermelho",
+            "lessons": [
+              "l04"
+            ]
+          },
+          {
+            "id": "v.blau",
+            "de": "blau",
+            "pos": "adj",
+            "pronunciation": "[bláu]",
+            "pt": "azul",
+            "lessons": [
+              "l04"
+            ]
+          },
+          {
+            "id": "v.gelb",
+            "de": "gelb",
+            "pos": "adj",
+            "pronunciation": "[guélp]",
+            "pt": "amarelo",
+            "lessons": [
+              "l04"
+            ]
+          },
+          {
+            "id": "v.gruen",
+            "de": "grün",
+            "pos": "adj",
+            "pronunciation": "[grün]",
+            "pt": "verde",
+            "lessons": [
+              "l04"
+            ]
+          },
+          {
+            "id": "v.braun",
+            "de": "braun",
+            "pos": "adj",
+            "pronunciation": "[bráun]",
+            "pt": "marrom",
+            "lessons": [
+              "l04"
+            ]
+          },
+          {
+            "id": "v.grau",
+            "de": "grau",
+            "pos": "adj",
+            "pronunciation": "[gráu]",
+            "pt": "cinza",
+            "lessons": [
+              "l04"
+            ]
+          },
+          {
+            "id": "v.orange",
+            "de": "orange",
+            "pos": "adj",
+            "pronunciation": "[orãnch]",
+            "pt": "laranja",
+            "lessons": [
+              "l04"
+            ]
+          },
+          {
+            "id": "v.rosa",
+            "de": "rosa",
+            "pos": "adj",
+            "pronunciation": "[rôza]",
+            "pt": "rosa",
+            "lessons": [
+              "l04"
+            ]
+          },
+          {
+            "id": "v.lila",
+            "de": "lila",
+            "pos": "adj",
+            "pronunciation": "[líla]",
+            "pt": "lilás, roxo",
+            "lessons": [
+              "l04"
+            ]
+          },
+          {
+            "id": "v.gold",
+            "de": "gold",
+            "pos": "adj",
+            "pronunciation": "[gólt]",
+            "pt": "dourado",
+            "lessons": [
+              "l04"
+            ]
+          },
+          {
+            "id": "v.silber",
+            "de": "silber",
+            "pos": "adj",
+            "pronunciation": "[zílba]",
+            "pt": "prateado",
+            "lessons": [
+              "l04"
+            ]
+          },
+          {
+            "id": "v.bunt",
+            "de": "bunt",
+            "pos": "adj",
+            "pronunciation": "[bunt]",
+            "pt": "colorido",
+            "lessons": [
+              "l04"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "hell-und-dunkel",
+        "kind": "entries",
+        "title": "Hell und dunkel",
+        "subtitle": "claro e escuro",
+        "entries": [
+          {
+            "id": "v.hellblau",
+            "de": "hellblau",
+            "pos": "adj",
+            "pt": "azul-claro",
+            "lessons": [
+              "l04"
+            ]
+          },
+          {
+            "id": "v.dunkelblau",
+            "de": "dunkelblau",
+            "pos": "adj",
+            "pt": "azul-escuro",
+            "lessons": [
+              "l04"
+            ]
+          },
+          {
+            "id": "v.hellgruen",
+            "de": "hellgrün",
+            "pos": "adj",
+            "pt": "verde-claro",
+            "lessons": [
+              "l04"
+            ]
+          },
+          {
+            "id": "v.dunkelgruen",
+            "de": "dunkelgrün",
+            "pos": "adj",
+            "pt": "verde-escuro",
+            "lessons": [
+              "l04"
+            ]
+          },
+          {
+            "id": "v.hellrot",
+            "de": "hellrot",
+            "pos": "adj",
+            "pt": "vermelho-claro",
+            "lessons": [
+              "l04"
+            ]
+          },
+          {
+            "id": "v.dunkelrot",
+            "de": "dunkelrot",
+            "pos": "adj",
+            "pt": "vermelho-escuro",
+            "lessons": [
+              "l04"
+            ]
+          },
+          {
+            "id": "v.hell",
+            "de": "hell",
+            "pos": "adj",
+            "pronunciation": "[hél]",
+            "pt": "claro",
+            "lessons": [
+              "l04"
+            ]
+          },
+          {
+            "id": "v.dunkel",
+            "de": "dunkel",
+            "pos": "adj",
+            "pronunciation": "[dúnkel]",
+            "pt": "escuro",
+            "lessons": [
+              "l04"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "perguntar-descrever",
+        "kind": "entries",
+        "title": "Para perguntar e descrever",
+        "entries": [
+          {
+            "id": "v.welche-farbe-hat",
+            "de": "Welche Farbe hat ...?",
+            "pos": "phrase",
+            "pronunciation": "[vélche fárbe hat]",
+            "pt": "Qual é a cor de ...?",
+            "lessons": [
+              "l04"
+            ]
+          },
+          {
+            "id": "v.welche-farbe-ist-das",
+            "de": "Welche Farbe ist das?",
+            "pos": "phrase",
+            "pronunciation": "[vélche fárbe ist das]",
+            "pt": "Que cor é essa?",
+            "lessons": [
+              "l04"
+            ]
+          },
+          {
+            "id": "v.das-ist-rot",
+            "de": "Das ist rot.",
+            "pos": "phrase",
+            "pronunciation": "[das ist rôt]",
+            "pt": "Isso é vermelho.",
+            "lessons": [
+              "l04"
+            ]
+          },
+          {
+            "id": "v.meine-lieblingsfarbe-ist",
+            "de": "Meine Lieblingsfarbe ist ...",
+            "pos": "phrase",
+            "pronunciation": "[máine líblingsfarbe ist]",
+            "pt": "Minha cor favorita é ...",
+            "lessons": [
+              "l04"
+            ]
+          },
+          {
+            "id": "v.oben-unten",
+            "de": "oben / unten",
+            "pos": "phrase",
+            "pronunciation": "[óben / únten]",
+            "pt": "em cima / embaixo",
+            "lessons": [
+              "l04"
+            ]
+          },
+          {
+            "id": "v.in-der-mitte",
+            "de": "in der Mitte",
+            "pos": "phrase",
+            "pronunciation": "[in dêa míte]",
+            "pt": "no meio",
+            "lessons": [
+              "l04"
+            ]
+          },
+          {
+            "id": "v.dein-mein",
+            "de": "dein / mein",
+            "pos": "phrase",
+            "pronunciation": "[dáin / máin]",
+            "pt": "seu / meu",
+            "lessons": [
+              "l04"
+            ]
+          },
+          {
+            "id": "v.sein-dele",
+            "de": "sein",
+            "pos": "other",
+            "pronunciation": "[záin]",
+            "pt": "dele",
+            "lessons": [
+              "l04"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "substantivos",
+        "kind": "entries",
+        "title": "Substantivos",
+        "subtitle": "com artigo, pronúncia e plural",
+        "entries": [
+          {
+            "id": "v.farbe",
+            "de": "Farbe",
+            "article": "die",
+            "plural": "Farben",
+            "pos": "noun",
+            "pronunciation": "[fárbe]",
+            "pt": "cor",
+            "lessons": [
+              "l04"
+            ]
+          },
+          {
+            "id": "v.flagge",
+            "de": "Flagge",
+            "article": "die",
+            "plural": "Flaggen",
+            "pos": "noun",
+            "pronunciation": "[fláge]",
+            "pt": "bandeira",
+            "lessons": [
+              "l04"
+            ]
+          },
+          {
+            "id": "v.ampel",
+            "de": "Ampel",
+            "article": "die",
+            "plural": "Ampeln",
+            "pos": "noun",
+            "pronunciation": "[ámpel]",
+            "pt": "semáforo",
+            "lessons": [
+              "l04"
+            ]
+          },
+          {
+            "id": "v.licht",
+            "de": "Licht",
+            "article": "das",
+            "plural": "Lichter",
+            "pos": "noun",
+            "pronunciation": "[licht]",
+            "pt": "luz",
+            "lessons": [
+              "l04"
+            ]
+          },
+          {
+            "id": "v.himmel",
+            "de": "Himmel",
+            "article": "der",
+            "plural": "Himmel",
+            "pos": "noun",
+            "pronunciation": "[hímel]",
+            "pt": "céu",
+            "lessons": [
+              "l04"
+            ]
+          },
+          {
+            "id": "v.haar",
+            "de": "Haar",
+            "article": "das",
+            "plural": "Haare",
+            "pos": "noun",
+            "pronunciation": "[hár]",
+            "pt": "cabelo",
+            "lessons": [
+              "l04"
+            ]
+          },
+          {
+            "id": "v.lieblingsfarbe",
+            "de": "Lieblingsfarbe",
+            "article": "die",
+            "pos": "noun",
+            "pronunciation": "[líblingsfarbe]",
+            "pt": "cor preferida",
+            "lessons": [
+              "l04"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "sons",
+        "kind": "sounds",
+        "title": "Sons novos desta lição",
+        "sounds": [
+          {
+            "letters": "g",
+            "text": "sempre duro, como em \"gato\", mesmo antes de e e i: gelb, Flagge"
+          },
+          {
+            "letters": "b / g finais",
+            "text": "soam [p] / [k]: gelb [guélp], Tag [tak]"
+          },
+          {
+            "letters": "ng",
+            "text": "som nasal sem o \"g\" final, como em \"manga\" dito pelo nariz: Lieblingsfarbe"
+          },
+          {
+            "letters": "orange",
+            "text": "pronúncia francesa: [orãnch], com o \"ch\" chiado"
+          }
+        ]
+      }
+    ]
+  },
+  "grammar": {
+    "intro": "Nesta lição as cores aparecem depois de sein, que é o jeito mais simples de usá-las: sem nenhuma mudança na palavra.",
+    "sections": [
+      {
+        "id": "cor-depois-do-verbo",
+        "title": "A cor depois do verbo não muda",
+        "blocks": [
+          {
+            "type": "table",
+            "columns": [
+              "Alemão",
+              "Português"
+            ],
+            "rows": [
+              [
+                "Das Buch ist **rot**.",
+                "O livro é vermelho."
+              ],
+              [
+                "Die Ampel ist **rot**.",
+                "O semáforo está vermelho."
+              ],
+              [
+                "Die Bücher sind **rot**.",
+                "Os livros são vermelhos."
+              ]
+            ],
+            "germanColumns": [
+              0
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "important",
+            "paragraphs": [
+              "**Mais fácil que o português.** Em português a cor concorda: vermelho, vermelha, vermelhos. Em alemão, depois de sein, a cor nunca muda. Antes do substantivo ela ganha terminações; isso fica para depois.",
+              "**Gold, não gelb.** A bandeira alemã é Schwarz-Rot-Gold, mesmo que o tom pareça amarelo."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "claro-e-escuro",
+        "title": "Claro e escuro",
+        "blocks": [
+          {
+            "type": "text",
+            "rich": "Tudo numa palavra só, sem hífen, como os números."
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Peças",
+              "Palavra",
+              "Português"
+            ],
+            "rows": [
+              [
+                "[[hell]] + blau",
+                "hellblau",
+                "azul-claro"
+              ],
+              [
+                "[[dunkel]] + grün",
+                "dunkelgrün",
+                "verde-escuro"
+              ],
+              [
+                "blau + grün",
+                "blaugrün",
+                "verde-azulado"
+              ]
+            ],
+            "germanColumns": [
+              1
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "tip",
+            "paragraphs": [
+              "**Quando a cor é o assunto, vira substantivo e ganha maiúscula.** Grün ist meine Lieblingsfarbe (verde é minha cor favorita), Die Flagge ist Schwarz, Rot und Gold. Já em Das Buch ist grün a cor descreve o livro e fica com minúscula."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "l04.A",
+      "letter": "A",
+      "title": "Welche Farbe?",
+      "instruction": "Escreva o nome da cor",
+      "kind": "write",
+      "tags": [],
+      "items": [
+        {
+          "id": "l04.A.1",
+          "prompt": "vermelho",
+          "answers": [
+            [
+              "rot"
+            ]
+          ]
+        },
+        {
+          "id": "l04.A.2",
+          "prompt": "verde",
+          "answers": [
+            [
+              "grün"
+            ]
+          ]
+        },
+        {
+          "id": "l04.A.3",
+          "prompt": "preto",
+          "answers": [
+            [
+              "schwarz"
+            ]
+          ]
+        },
+        {
+          "id": "l04.A.4",
+          "prompt": "amarelo",
+          "answers": [
+            [
+              "gelb"
+            ]
+          ]
+        },
+        {
+          "id": "l04.A.5",
+          "prompt": "marrom",
+          "answers": [
+            [
+              "braun"
+            ]
+          ]
+        },
+        {
+          "id": "l04.A.6",
+          "prompt": "azul",
+          "answers": [
+            [
+              "blau"
+            ]
+          ]
+        },
+        {
+          "id": "l04.A.7",
+          "prompt": "cinza",
+          "answers": [
+            [
+              "grau"
+            ]
+          ]
+        },
+        {
+          "id": "l04.A.8",
+          "prompt": "branco",
+          "answers": [
+            [
+              "weiß"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l04.B",
+      "letter": "B",
+      "title": "Verbinden",
+      "instruction": "Ligue alemão e português",
+      "kind": "match",
+      "tags": [],
+      "columns": [
+        "cinza",
+        "amarelo",
+        "branco",
+        "roxo",
+        "marrom"
+      ],
+      "items": [
+        {
+          "id": "l04.B.1",
+          "prompt": "weiß",
+          "answers": [
+            [
+              "branco"
+            ]
+          ]
+        },
+        {
+          "id": "l04.B.2",
+          "prompt": "braun",
+          "answers": [
+            [
+              "marrom"
+            ]
+          ]
+        },
+        {
+          "id": "l04.B.3",
+          "prompt": "grau",
+          "answers": [
+            [
+              "cinza"
+            ]
+          ]
+        },
+        {
+          "id": "l04.B.4",
+          "prompt": "lila",
+          "answers": [
+            [
+              "roxo"
+            ]
+          ]
+        },
+        {
+          "id": "l04.B.5",
+          "prompt": "gelb",
+          "answers": [
+            [
+              "amarelo"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l04.C",
+      "letter": "C",
+      "title": "Hell / dunkel",
+      "instruction": "Cor composta",
+      "kind": "write",
+      "tags": [
+        "hell-dunkel"
+      ],
+      "items": [
+        {
+          "id": "l04.C.1",
+          "prompt": "azul-claro",
+          "answers": [
+            [
+              "hellblau"
+            ]
+          ]
+        },
+        {
+          "id": "l04.C.2",
+          "prompt": "verde-escuro",
+          "answers": [
+            [
+              "dunkelgrün"
+            ]
+          ]
+        },
+        {
+          "id": "l04.C.3",
+          "prompt": "vermelho-escuro",
+          "answers": [
+            [
+              "dunkelrot"
+            ]
+          ]
+        },
+        {
+          "id": "l04.C.4",
+          "prompt": "verde-claro",
+          "answers": [
+            [
+              "hellgrün"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l04.D",
+      "letter": "D",
+      "title": "Ergänzen",
+      "instruction": "Do texto",
+      "kind": "fill",
+      "tags": [],
+      "items": [
+        {
+          "id": "l04.D.1",
+          "prompt": "Die Flagge von Deutschland ist Schwarz, ___ und Gold.",
+          "answers": [
+            [
+              "Rot"
+            ]
+          ],
+          "ref": "l04.s02"
+        },
+        {
+          "id": "l04.D.2",
+          "prompt": "Die Ampel hat drei Lichter: Rot, ___ und Grün.",
+          "answers": [
+            [
+              "Gelb"
+            ]
+          ],
+          "ref": "l04.s12"
+        },
+        {
+          "id": "l04.D.3",
+          "prompt": "Am Abend ist der Himmel ___.",
+          "answers": [
+            [
+              "dunkelblau"
+            ]
+          ],
+          "ref": "l04.s16",
+          "tags": [
+            "hell-dunkel"
+          ]
+        },
+        {
+          "id": "l04.D.4",
+          "prompt": "Welche ___ hat dein Buch?",
+          "answers": [
+            [
+              "Farbe"
+            ]
+          ],
+          "ref": "l04.s18",
+          "tags": [
+            "perguntar-cor"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l04.E",
+      "letter": "E",
+      "title": "Richtig / falsch",
+      "instruction": "Sobre o texto",
+      "kind": "truefalse",
+      "tags": [],
+      "items": [
+        {
+          "id": "l04.E.1",
+          "prompt": "Die Flagge von Brasilien ist rot.",
+          "answers": [
+            [
+              "F"
+            ]
+          ],
+          "ref": "l04.s09"
+        },
+        {
+          "id": "l04.E.2",
+          "prompt": "Oben in der Flagge von Deutschland ist Schwarz.",
+          "answers": [
+            [
+              "R"
+            ]
+          ],
+          "ref": "l04.s04"
+        },
+        {
+          "id": "l04.E.3",
+          "prompt": "Grün heißt: Stopp!",
+          "answers": [
+            [
+              "F"
+            ]
+          ],
+          "ref": "l04.s13"
+        },
+        {
+          "id": "l04.E.4",
+          "prompt": "Annas Lieblingsfarbe ist Grün.",
+          "answers": [
+            [
+              "R"
+            ]
+          ],
+          "ref": "l04.s21"
+        },
+        {
+          "id": "l04.E.5",
+          "prompt": "Herr Weber ist sechzig Jahre alt.",
+          "answers": [
+            [
+              "R"
+            ]
+          ],
+          "ref": "l04.s24"
+        }
+      ]
+    },
+    {
+      "id": "l04.F",
+      "letter": "F",
+      "title": "Anmalen",
+      "instruction": "Pinte seguindo o texto: escreva as cores de cima para baixo",
+      "kind": "fill",
+      "tags": [],
+      "items": [
+        {
+          "id": "l04.F.1",
+          "prompt": "Die Ampel: oben ___, in der Mitte ___, unten ___.",
+          "answers": [
+            [
+              "rot"
+            ],
+            [
+              "gelb"
+            ],
+            [
+              "grün"
+            ]
+          ],
+          "ref": "l04.s12"
+        },
+        {
+          "id": "l04.F.2",
+          "prompt": "Die Flagge: oben ___, in der Mitte ___, unten ___.",
+          "answers": [
+            [
+              "schwarz"
+            ],
+            [
+              "rot"
+            ],
+            [
+              "gold"
+            ]
+          ],
+          "ref": "l04.s02"
+        }
+      ]
+    }
+  ],
+  "practice": {
+    "sentences": [
+      {
+        "id": "l04.p01",
+        "de": "Das Buch ist rot.",
+        "pt": "O livro é vermelho.",
+        "gaps": [
+          "rot",
+          "ist"
+        ],
+        "tags": [
+          "cor-depois-sein"
+        ]
+      },
+      {
+        "id": "l04.p02",
+        "de": "Die Ampel ist rot.",
+        "pt": "O semáforo está vermelho.",
+        "altPt": [
+          "O semáforo é vermelho."
+        ],
+        "gaps": [
+          "rot"
+        ],
+        "tags": [
+          "cor-depois-sein"
+        ]
+      },
+      {
+        "id": "l04.p03",
+        "de": "Die Bücher sind rot.",
+        "pt": "Os livros são vermelhos.",
+        "gaps": [
+          "sind",
+          "rot"
+        ],
+        "tags": [
+          "cor-depois-sein",
+          "plural"
+        ]
+      },
+      {
+        "id": "l04.p04",
+        "de": "Das Buch ist grün.",
+        "pt": "O livro é verde.",
+        "gaps": [
+          "grün"
+        ],
+        "tags": [
+          "cor-depois-sein"
+        ]
+      },
+      {
+        "id": "l04.p05",
+        "de": "Das ist rot.",
+        "pt": "Isso é vermelho.",
+        "tags": [
+          "cor-depois-sein"
+        ]
+      },
+      {
+        "id": "l04.p06",
+        "de": "Welche Farbe ist das?",
+        "pt": "Que cor é essa?",
+        "gaps": [
+          "Welche",
+          "Farbe"
+        ],
+        "tags": [
+          "perguntar-cor"
+        ]
+      },
+      {
+        "id": "l04.p07",
+        "de": "Meine Lieblingsfarbe ist Grün.",
+        "pt": "Minha cor favorita é verde.",
+        "gaps": [
+          "Lieblingsfarbe"
+        ],
+        "tags": [
+          "cor-substantivo"
+        ]
+      }
+    ]
+  }
+}

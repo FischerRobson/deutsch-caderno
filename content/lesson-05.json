@@ -1,0 +1,1512 @@
+{
+  "id": "l05",
+  "number": 5,
+  "title": "Die Familie",
+  "subtitle": "Pais, irmãos, avós e muito mais",
+  "navLabel": "A família",
+  "goal": "Ao final desta lição você vai apresentar sua família, dizer o nome e a idade de cada um, usar meu, seu, dele e dela, e dizer quem você tem e quem você não tem.",
+  "pages": [
+    35,
+    43
+  ],
+  "lesetext": {
+    "intro": "A família de Paul. Acompanhe a árvore: cada frase do texto pode ser conferida no desenho, com nomes e idades. Die Großeltern: Karl (80 Jahre) und Helga (78 Jahre). Die Eltern: Thomas (52 Jahre) und Maria (50 Jahre). Die Kinder: Lena (16 Jahre), Paul (20 Jahre) und Max (10 Jahre).",
+    "blocks": [
+      {
+        "id": "l05.b1",
+        "sentences": [
+          {
+            "id": "l05.s01",
+            "de": "Das ist Pauls Familie.",
+            "pt": "Esta é a família de Paul.",
+            "notes": [
+              {
+                "anchor": "Pauls",
+                "term": "Pauls",
+                "text": "de Paul (como o 's do inglês)"
+              },
+              {
+                "anchor": "Familie",
+                "term": "die Familie",
+                "text": "família"
+              }
+            ],
+            "tags": []
+          },
+          {
+            "id": "l05.s02",
+            "de": "Pauls Vater heißt Thomas.",
+            "pt": "O pai de Paul se chama Thomas.",
+            "notes": [
+              {
+                "anchor": "Vater",
+                "term": "der Vater",
+                "text": "pai"
+              }
+            ],
+            "tags": []
+          },
+          {
+            "id": "l05.s03",
+            "de": "Er ist zweiundfünfzig Jahre alt.",
+            "pt": "Ele tem cinquenta e dois anos.",
+            "notes": [],
+            "tags": [
+              "idade"
+            ]
+          },
+          {
+            "id": "l05.s04",
+            "de": "Pauls Mutter heißt Maria.",
+            "pt": "A mãe de Paul se chama Maria.",
+            "notes": [
+              {
+                "anchor": "Mutter",
+                "term": "die Mutter",
+                "text": "mãe"
+              }
+            ],
+            "tags": []
+          },
+          {
+            "id": "l05.s05",
+            "de": "Sie ist fünfzig.",
+            "pt": "Ela tem cinquenta.",
+            "practice": false,
+            "notes": [],
+            "tags": [
+              "idade"
+            ]
+          },
+          {
+            "id": "l05.s06",
+            "de": "Thomas und Maria sind die Eltern von Paul.",
+            "pt": "Thomas e Maria são os pais de Paul.",
+            "notes": [
+              {
+                "anchor": "Eltern",
+                "term": "die Eltern",
+                "text": "os pais (pai e mãe)"
+              }
+            ],
+            "tags": []
+          }
+        ]
+      },
+      {
+        "id": "l05.b2",
+        "sentences": [
+          {
+            "id": "l05.s07",
+            "de": "Paul hat eine Schwester und einen Bruder.",
+            "pt": "Paul tem uma irmã e um irmão.",
+            "notes": [
+              {
+                "anchor": "Schwester",
+                "term": "die Schwester",
+                "text": "irmã"
+              },
+              {
+                "anchor": "einen",
+                "term": "einen",
+                "text": "um; der-palavras depois de haben"
+              },
+              {
+                "anchor": "Bruder",
+                "term": "der Bruder",
+                "text": "irmão"
+              }
+            ],
+            "tags": [
+              "ein-kein-haben"
+            ]
+          },
+          {
+            "id": "l05.s08",
+            "de": "Die Schwester heißt Lena.",
+            "pt": "A irmã se chama Lena.",
+            "notes": [],
+            "tags": []
+          },
+          {
+            "id": "l05.s09",
+            "de": "Sie ist sechzehn Jahre alt.",
+            "pt": "Ela tem dezesseis anos.",
+            "notes": [],
+            "tags": [
+              "idade"
+            ]
+          },
+          {
+            "id": "l05.s10",
+            "de": "Der Bruder heißt Max.",
+            "pt": "O irmão se chama Max.",
+            "notes": [],
+            "tags": []
+          },
+          {
+            "id": "l05.s11",
+            "de": "Er ist zehn.",
+            "pt": "Ele tem dez.",
+            "practice": false,
+            "notes": [],
+            "tags": [
+              "idade"
+            ]
+          },
+          {
+            "id": "l05.s12",
+            "de": "Paul, Lena und Max sind Geschwister.",
+            "pt": "Paul, Lena e Max são irmãos.",
+            "notes": [
+              {
+                "anchor": "Geschwister",
+                "term": "die Geschwister",
+                "text": "irmãos e irmãs"
+              }
+            ],
+            "tags": []
+          },
+          {
+            "id": "l05.s13",
+            "de": "Sie sind die Kinder von Thomas und Maria.",
+            "pt": "Eles são os filhos de Thomas e Maria.",
+            "notes": [
+              {
+                "anchor": "Kinder",
+                "term": "das Kind",
+                "text": "filho, criança; plural Kinder"
+              }
+            ],
+            "tags": [
+              "plural"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "l05.b3",
+        "sentences": [
+          {
+            "id": "l05.s14",
+            "de": "Thomas hat auch Eltern: Karl und Helga.",
+            "pt": "Thomas também tem pais: Karl e Helga.",
+            "notes": [],
+            "tags": []
+          },
+          {
+            "id": "l05.s15",
+            "de": "Karl ist achtzig, Helga ist achtundsiebzig.",
+            "pt": "Karl tem oitenta, Helga tem setenta e oito.",
+            "notes": [],
+            "tags": [
+              "idade"
+            ]
+          },
+          {
+            "id": "l05.s16",
+            "de": "Sie sind die Großeltern von Paul.",
+            "pt": "Eles são os avós de Paul.",
+            "notes": [
+              {
+                "anchor": "Großeltern",
+                "term": "die Großeltern",
+                "text": "avós (groß: grande)"
+              }
+            ],
+            "tags": []
+          },
+          {
+            "id": "l05.s17",
+            "de": "Karl ist der Großvater, Helga ist die Großmutter.",
+            "pt": "Karl é o avô, Helga é a avó.",
+            "notes": [
+              {
+                "anchor": "Großvater",
+                "term": "der Großvater",
+                "text": "avô"
+              },
+              {
+                "anchor": "Großmutter",
+                "term": "die Großmutter",
+                "text": "avó"
+              }
+            ],
+            "tags": []
+          },
+          {
+            "id": "l05.s18",
+            "de": "Paul sagt: „Opa“ und „Oma“.",
+            "pt": "Paul diz: \"vô\" e \"vó\".",
+            "notes": [
+              {
+                "anchor": "sagt",
+                "term": "sagt",
+                "text": "diz"
+              },
+              {
+                "anchor": "Opa",
+                "term": "Opa / Oma",
+                "text": "vô / vó"
+              }
+            ],
+            "tags": []
+          }
+        ]
+      },
+      {
+        "id": "l05.b4",
+        "sentences": [
+          {
+            "id": "l05.s19",
+            "de": "Thomas ist der Mann von Maria, und Maria ist die Frau von Thomas.",
+            "pt": "Thomas é o marido de Maria, e Maria é a esposa de Thomas.",
+            "notes": [
+              {
+                "anchor": "Mann",
+                "term": "der Mann",
+                "text": "marido (e homem)"
+              },
+              {
+                "anchor": "Frau",
+                "term": "die Frau",
+                "text": "esposa (e mulher)"
+              }
+            ],
+            "tags": []
+          },
+          {
+            "id": "l05.s20",
+            "de": "Paul und Max sind die Söhne, Lena ist die Tochter.",
+            "pt": "Paul e Max são os filhos, Lena é a filha.",
+            "notes": [
+              {
+                "anchor": "Söhne",
+                "term": "der Sohn",
+                "text": "filho; plural Söhne"
+              },
+              {
+                "anchor": "Tochter",
+                "term": "die Tochter",
+                "text": "filha"
+              }
+            ],
+            "tags": [
+              "plural"
+            ]
+          },
+          {
+            "id": "l05.s21",
+            "de": "Die Familie ist groß: sie hat sieben Personen!",
+            "pt": "A família é grande: ela tem sete pessoas!",
+            "notes": [
+              {
+                "anchor": "groß",
+                "term": "groß",
+                "text": "grande"
+              }
+            ],
+            "tags": []
+          }
+        ]
+      },
+      {
+        "id": "l05.b5",
+        "sentences": [
+          {
+            "id": "l05.s22",
+            "speaker": "Anna",
+            "de": "Paul, ist das deine Familie?",
+            "pt": "Paul, essa é a sua família?",
+            "notes": [
+              {
+                "anchor": "deine",
+                "term": "deine / meine",
+                "text": "sua / minha"
+              }
+            ],
+            "tags": [
+              "possessivos"
+            ]
+          },
+          {
+            "id": "l05.s23",
+            "speaker": "Paul",
+            "de": "Ja! Das ist mein Vater, und das ist meine Mutter.",
+            "pt": "Sim! Esse é o meu pai, e essa é a minha mãe.",
+            "notes": [],
+            "tags": [
+              "possessivos"
+            ]
+          },
+          {
+            "id": "l05.s24",
+            "speaker": "Anna",
+            "de": "Und wer ist das Mädchen hier?",
+            "pt": "E quem é a menina aqui?",
+            "notes": [
+              {
+                "anchor": "wer",
+                "term": "wer?",
+                "text": "quem?"
+              },
+              {
+                "anchor": "Mädchen",
+                "term": "das Mädchen",
+                "text": "menina"
+              }
+            ],
+            "tags": []
+          },
+          {
+            "id": "l05.s25",
+            "speaker": "Paul",
+            "de": "Das ist meine Schwester Lena. Ihre Haare sind rot!",
+            "pt": "Essa é a minha irmã Lena. O cabelo dela é ruivo!",
+            "notes": [
+              {
+                "anchor": "Ihre",
+                "term": "ihre",
+                "text": "dela"
+              }
+            ],
+            "tags": [
+              "possessivos"
+            ]
+          },
+          {
+            "id": "l05.s26",
+            "speaker": "Anna",
+            "de": "Und der Junge?",
+            "pt": "E o menino?",
+            "notes": [
+              {
+                "anchor": "Junge",
+                "term": "der Junge",
+                "text": "menino"
+              }
+            ],
+            "tags": []
+          },
+          {
+            "id": "l05.s27",
+            "speaker": "Paul",
+            "de": "Das ist mein Bruder Max. Er ist zehn. Hast du auch Geschwister, Anna?",
+            "pt": "Esse é o meu irmão Max. Ele tem dez. Você também tem irmãos, Anna?",
+            "notes": [],
+            "tags": [
+              "possessivos"
+            ]
+          },
+          {
+            "id": "l05.s28",
+            "speaker": "Anna",
+            "de": "Nein, ich habe keine Geschwister. Ich bin Einzelkind. Meine Familie ist klein.",
+            "pt": "Não, eu não tenho irmãos. Sou filha única. Minha família é pequena.",
+            "notes": [
+              {
+                "anchor": "keine",
+                "term": "keine",
+                "text": "nenhum, nenhuma"
+              },
+              {
+                "anchor": "Einzelkind",
+                "term": "das Einzelkind",
+                "text": "filho único"
+              },
+              {
+                "anchor": "klein",
+                "term": "klein",
+                "text": "pequeno"
+              }
+            ],
+            "tags": [
+              "ein-kein-haben"
+            ]
+          },
+          {
+            "id": "l05.s29",
+            "speaker": "Paul",
+            "de": "Und hast du einen Onkel oder eine Tante?",
+            "pt": "E você tem um tio ou uma tia?",
+            "notes": [
+              {
+                "anchor": "Onkel",
+                "term": "Onkel / Tante",
+                "text": "tio / tia"
+              }
+            ],
+            "tags": [
+              "ein-kein-haben"
+            ]
+          },
+          {
+            "id": "l05.s30",
+            "speaker": "Anna",
+            "de": "Ja, ich habe eine Tante. Sie heißt Clara.",
+            "pt": "Sim, eu tenho uma tia. Ela se chama Clara.",
+            "notes": [],
+            "tags": [
+              "ein-kein-haben"
+            ]
+          }
+        ],
+        "heading": "In der Schule · Das Foto"
+      }
+    ]
+  },
+  "vocabulary": {
+    "intro": "A família organizada por grupos. Repare nos plurais: muitos ganham trema (Vater, Väter).",
+    "groups": [
+      {
+        "id": "eltern-und-kinder",
+        "kind": "entries",
+        "title": "Eltern und Kinder",
+        "subtitle": "pais e filhos",
+        "entries": [
+          {
+            "id": "v.vater",
+            "de": "Vater",
+            "article": "der",
+            "plural": "Väter",
+            "pos": "noun",
+            "pronunciation": "[fáta]",
+            "pt": "pai",
+            "lessons": [
+              "l05"
+            ]
+          },
+          {
+            "id": "v.mutter",
+            "de": "Mutter",
+            "article": "die",
+            "plural": "Mütter",
+            "pos": "noun",
+            "pronunciation": "[múta]",
+            "pt": "mãe",
+            "lessons": [
+              "l05"
+            ]
+          },
+          {
+            "id": "v.sohn",
+            "de": "Sohn",
+            "article": "der",
+            "plural": "Söhne",
+            "pos": "noun",
+            "pronunciation": "[zôn]",
+            "pt": "filho",
+            "lessons": [
+              "l05"
+            ]
+          },
+          {
+            "id": "v.tochter",
+            "de": "Tochter",
+            "article": "die",
+            "plural": "Töchter",
+            "pos": "noun",
+            "pronunciation": "[tórrta]",
+            "pt": "filha",
+            "lessons": [
+              "l05"
+            ]
+          },
+          {
+            "id": "v.kind",
+            "de": "Kind",
+            "article": "das",
+            "plural": "Kinder",
+            "pos": "noun",
+            "pronunciation": "[kint]",
+            "pt": "filho, criança",
+            "lessons": [
+              "l05"
+            ]
+          },
+          {
+            "id": "v.eltern",
+            "de": "Eltern",
+            "article": "die",
+            "pluralOnly": true,
+            "pos": "noun",
+            "pronunciation": "[éltern]",
+            "pt": "pais (só plural)",
+            "lessons": [
+              "l05"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "geschwister",
+        "kind": "entries",
+        "title": "Geschwister",
+        "subtitle": "irmãos",
+        "entries": [
+          {
+            "id": "v.bruder",
+            "de": "Bruder",
+            "article": "der",
+            "plural": "Brüder",
+            "pos": "noun",
+            "pronunciation": "[brúda]",
+            "pt": "irmão",
+            "lessons": [
+              "l05"
+            ]
+          },
+          {
+            "id": "v.schwester",
+            "de": "Schwester",
+            "article": "die",
+            "plural": "Schwestern",
+            "pos": "noun",
+            "pronunciation": "[chvésta]",
+            "pt": "irmã",
+            "lessons": [
+              "l05"
+            ]
+          },
+          {
+            "id": "v.geschwister",
+            "de": "Geschwister",
+            "article": "die",
+            "pluralOnly": true,
+            "pos": "noun",
+            "pronunciation": "[guechvísta]",
+            "pt": "irmãos (só plural)",
+            "lessons": [
+              "l05"
+            ]
+          },
+          {
+            "id": "v.einzelkind",
+            "de": "Einzelkind",
+            "article": "das",
+            "plural": "Einzelkinder",
+            "pos": "noun",
+            "pronunciation": "[áintselkint]",
+            "pt": "filho único",
+            "lessons": [
+              "l05"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "grosseltern-und-enkel",
+        "kind": "entries",
+        "title": "Großeltern und Enkel",
+        "subtitle": "avós e netos",
+        "entries": [
+          {
+            "id": "v.grossvater",
+            "de": "Großvater",
+            "article": "der",
+            "plural": "Großväter",
+            "pos": "noun",
+            "pronunciation": "[grôsfata]",
+            "pt": "avô",
+            "lessons": [
+              "l05"
+            ]
+          },
+          {
+            "id": "v.grossmutter",
+            "de": "Großmutter",
+            "article": "die",
+            "plural": "Großmütter",
+            "pos": "noun",
+            "pronunciation": "[grôsmuta]",
+            "pt": "avó",
+            "lessons": [
+              "l05"
+            ]
+          },
+          {
+            "id": "v.opa",
+            "de": "Opa",
+            "article": "der",
+            "plural": "Opas",
+            "pos": "noun",
+            "pronunciation": "[ôpa]",
+            "pt": "vô",
+            "lessons": [
+              "l05"
+            ]
+          },
+          {
+            "id": "v.oma",
+            "de": "Oma",
+            "article": "die",
+            "plural": "Omas",
+            "pos": "noun",
+            "pronunciation": "[ôma]",
+            "pt": "vó",
+            "lessons": [
+              "l05"
+            ]
+          },
+          {
+            "id": "v.grosseltern",
+            "de": "Großeltern",
+            "article": "die",
+            "pluralOnly": true,
+            "pos": "noun",
+            "pronunciation": "[grôséltern]",
+            "pt": "avós (só plural)",
+            "lessons": [
+              "l05"
+            ]
+          },
+          {
+            "id": "v.enkel",
+            "de": "Enkel",
+            "article": "der",
+            "plural": "Enkel",
+            "pos": "noun",
+            "pronunciation": "[énkel]",
+            "pt": "neto",
+            "lessons": [
+              "l05"
+            ]
+          },
+          {
+            "id": "v.enkelin",
+            "de": "Enkelin",
+            "article": "die",
+            "plural": "Enkelinnen",
+            "pos": "noun",
+            "pronunciation": "[énkelin]",
+            "pt": "neta",
+            "lessons": [
+              "l05"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "mais-familia",
+        "kind": "entries",
+        "title": "Mais família",
+        "subtitle": "tios, primos e casal",
+        "entries": [
+          {
+            "id": "v.onkel",
+            "de": "Onkel",
+            "article": "der",
+            "plural": "Onkel",
+            "pos": "noun",
+            "pronunciation": "[ónkel]",
+            "pt": "tio",
+            "lessons": [
+              "l05"
+            ]
+          },
+          {
+            "id": "v.tante",
+            "de": "Tante",
+            "article": "die",
+            "plural": "Tanten",
+            "pos": "noun",
+            "pronunciation": "[tánte]",
+            "pt": "tia",
+            "lessons": [
+              "l05"
+            ]
+          },
+          {
+            "id": "v.cousin",
+            "de": "Cousin",
+            "article": "der",
+            "plural": "Cousins",
+            "pos": "noun",
+            "pronunciation": "[kuzã]",
+            "pt": "primo",
+            "lessons": [
+              "l05"
+            ]
+          },
+          {
+            "id": "v.cousine",
+            "de": "Cousine",
+            "article": "die",
+            "plural": "Cousinen",
+            "pos": "noun",
+            "pronunciation": "[kuzíne]",
+            "pt": "prima",
+            "lessons": [
+              "l05"
+            ]
+          },
+          {
+            "id": "v.mann-l05",
+            "de": "Mann",
+            "article": "der",
+            "plural": "Männer",
+            "pos": "noun",
+            "pronunciation": "[man]",
+            "pt": "marido; homem",
+            "lessons": [
+              "l05"
+            ]
+          },
+          {
+            "id": "v.frau-l05",
+            "de": "Frau",
+            "article": "die",
+            "plural": "Frauen",
+            "pos": "noun",
+            "pronunciation": "[frau]",
+            "pt": "esposa; mulher",
+            "lessons": [
+              "l05"
+            ]
+          },
+          {
+            "id": "v.junge",
+            "de": "Junge",
+            "article": "der",
+            "plural": "Jungen",
+            "pos": "noun",
+            "pronunciation": "[iúnge]",
+            "pt": "menino",
+            "lessons": [
+              "l05"
+            ]
+          },
+          {
+            "id": "v.maedchen",
+            "de": "Mädchen",
+            "article": "das",
+            "plural": "Mädchen",
+            "pos": "noun",
+            "pronunciation": "[métchen]",
+            "pt": "menina",
+            "lessons": [
+              "l05"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "palavras-pequenas",
+        "kind": "entries",
+        "title": "Palavras pequenas",
+        "entries": [
+          {
+            "id": "v.wer",
+            "de": "wer?",
+            "pos": "other",
+            "pronunciation": "[vêa]",
+            "pt": "quem?",
+            "lessons": [
+              "l05"
+            ]
+          },
+          {
+            "id": "v.kein-keine",
+            "de": "kein / keine",
+            "pos": "other",
+            "pronunciation": "[káin / káine]",
+            "pt": "nenhum, nenhuma",
+            "lessons": [
+              "l05"
+            ]
+          },
+          {
+            "id": "v.gross",
+            "de": "groß",
+            "pos": "adj",
+            "pronunciation": "[grôs]",
+            "pt": "grande",
+            "lessons": [
+              "l05"
+            ]
+          },
+          {
+            "id": "v.klein",
+            "de": "klein",
+            "pos": "adj",
+            "pronunciation": "[kláin]",
+            "pt": "pequeno",
+            "lessons": [
+              "l05"
+            ]
+          },
+          {
+            "id": "v.sagt",
+            "de": "sagt",
+            "pos": "verb",
+            "pronunciation": "[zakt]",
+            "pt": "diz",
+            "lessons": [
+              "l05"
+            ]
+          },
+          {
+            "id": "v.person",
+            "de": "Person",
+            "article": "die",
+            "plural": "Personen",
+            "pos": "noun",
+            "pronunciation": "[perzôn]",
+            "pt": "pessoa",
+            "lessons": [
+              "l05"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "sons",
+        "kind": "sounds",
+        "title": "Sons novos desta lição",
+        "sounds": [
+          {
+            "letters": "-chen",
+            "text": "com o ch chiado suave da lição 2: Mädchen [métchen]"
+          },
+          {
+            "letters": "tt, ss, ll",
+            "text": "consoante dobrada deixa a vogal anterior curta: Mutter, Schwester; com uma só, longa: Vater"
+          },
+          {
+            "letters": "Cousin",
+            "text": "pronúncia francesa, nasal: [kuzã], Cousine [kuzíne]"
+          },
+          {
+            "letters": "ö longo",
+            "text": "Söhne, Töchter: o \"ê\" com lábios de \"o\" da lição 1"
+          }
+        ]
+      }
+    ]
+  },
+  "grammar": {
+    "intro": "Três ferramentas para falar da família: os possessivos (meu, seu), o artigo depois de haben e a negação com kein.",
+    "sections": [
+      {
+        "id": "possessivos",
+        "title": "Meu, seu, dele, dela: os possessivos",
+        "blocks": [
+          {
+            "type": "table",
+            "columns": [
+              "Pessoa",
+              "der / das",
+              "die / plural",
+              "Português"
+            ],
+            "rows": [
+              [
+                "ich",
+                "mein Vater",
+                "mein[[e]] Mutter",
+                "meu, minha"
+              ],
+              [
+                "du",
+                "dein Bruder",
+                "dein[[e]] Schwester",
+                "seu, sua (de você)"
+              ],
+              [
+                "er",
+                "sein Kind",
+                "sein[[e]] Eltern",
+                "dele"
+              ],
+              [
+                "sie",
+                "ihr Sohn",
+                "ihr[[e]] Tochter",
+                "dela"
+              ],
+              [
+                "wir",
+                "unser Opa",
+                "unser[[e]] Oma",
+                "nosso, nossa"
+              ],
+              [
+                "ihr",
+                "euer Onkel",
+                "eur[[e]] Tante",
+                "de vocês"
+              ],
+              [
+                "sie / Sie",
+                "ihr / Ihr Vater",
+                "ihr[[e]] / Ihr[[e]] Familie",
+                "deles / do senhor"
+              ]
+            ],
+            "germanColumns": [
+              1,
+              2
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "important",
+            "paragraphs": [
+              "**A terminação segue a palavra possuída, não o dono.** Com palavras de die e no plural, o possessivo ganha -e: meine Mutter, meine Eltern. Com der e das, fica sem nada: mein Vater, mein Kind.",
+              "**sein ou ihr?** Depende do dono: Paul und seine Schwester (a irmã dele), Lena und ihr Bruder (o irmão dela). Em português \"seu\" serve para os dois; em alemão não."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "depois-de-haben",
+        "title": "Depois de haben: um, uma, nenhum",
+        "blocks": [
+          {
+            "type": "table",
+            "columns": [
+              "Artigo",
+              "Tenho um(a)",
+              "Não tenho nenhum(a)"
+            ],
+            "rows": [
+              [
+                "der Bruder",
+                "Ich habe ein[[en]] Bruder.",
+                "Ich habe kein[[en]] Bruder."
+              ],
+              [
+                "die Schwester",
+                "Ich habe eine Schwester.",
+                "Ich habe keine Schwester."
+              ],
+              [
+                "das Kind",
+                "Ich habe ein Kind.",
+                "Ich habe kein Kind."
+              ],
+              [
+                "die Geschwister",
+                "Ich habe Geschwister.",
+                "Ich habe keine Geschwister."
+              ]
+            ],
+            "germanColumns": [
+              1,
+              2
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "tip",
+            "paragraphs": [
+              "**Só o masculino muda.** Depois de haben, ein vira einen e kein vira keinen com palavras de der. É o acusativo, o caso do objeto, que veremos com calma mais adiante.",
+              "**kein ou nicht?** Para negar um substantivo com um/uma (ou sem artigo) use kein: Ich habe keine Geschwister. Para o resto, nicht: Paul ist nicht müde."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "l05.A",
+      "letter": "A",
+      "title": "Wer ist das?",
+      "instruction": "Visão de Paul",
+      "kind": "fill",
+      "tags": [],
+      "items": [
+        {
+          "id": "l05.A.1",
+          "prompt": "Thomas ist Pauls ___.",
+          "answers": [
+            [
+              "Vater"
+            ]
+          ],
+          "ref": "l05.s02"
+        },
+        {
+          "id": "l05.A.2",
+          "prompt": "Maria ist Pauls ___.",
+          "answers": [
+            [
+              "Mutter"
+            ]
+          ]
+        },
+        {
+          "id": "l05.A.3",
+          "prompt": "Lena ist Pauls ___.",
+          "answers": [
+            [
+              "Schwester"
+            ]
+          ]
+        },
+        {
+          "id": "l05.A.4",
+          "prompt": "Max ist Pauls ___.",
+          "answers": [
+            [
+              "Bruder"
+            ]
+          ]
+        },
+        {
+          "id": "l05.A.5",
+          "prompt": "Karl ist Pauls ___.",
+          "answers": [
+            [
+              "Großvater",
+              "Opa"
+            ]
+          ]
+        },
+        {
+          "id": "l05.A.6",
+          "prompt": "Helga ist Pauls ___.",
+          "answers": [
+            [
+              "Großmutter",
+              "Oma"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l05.B",
+      "letter": "B",
+      "title": "Verbinden",
+      "instruction": "Ligue os pares",
+      "kind": "match",
+      "tags": [],
+      "columns": [
+        "die Tante",
+        "die Oma",
+        "die Mutter",
+        "die Tochter",
+        "die Schwester"
+      ],
+      "items": [
+        {
+          "id": "l05.B.1",
+          "prompt": "der Vater",
+          "answers": [
+            [
+              "die Mutter"
+            ]
+          ]
+        },
+        {
+          "id": "l05.B.2",
+          "prompt": "der Bruder",
+          "answers": [
+            [
+              "die Schwester"
+            ]
+          ]
+        },
+        {
+          "id": "l05.B.3",
+          "prompt": "der Sohn",
+          "answers": [
+            [
+              "die Tochter"
+            ]
+          ]
+        },
+        {
+          "id": "l05.B.4",
+          "prompt": "der Onkel",
+          "answers": [
+            [
+              "die Tante"
+            ]
+          ]
+        },
+        {
+          "id": "l05.B.5",
+          "prompt": "der Opa",
+          "answers": [
+            [
+              "die Oma"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l05.C",
+      "letter": "C",
+      "title": "mein oder meine?",
+      "instruction": "Complete",
+      "kind": "fill",
+      "tags": [
+        "possessivos"
+      ],
+      "items": [
+        {
+          "id": "l05.C.1",
+          "prompt": "___ Vater",
+          "answers": [
+            [
+              "mein"
+            ]
+          ]
+        },
+        {
+          "id": "l05.C.2",
+          "prompt": "___ Mutter",
+          "answers": [
+            [
+              "meine"
+            ]
+          ]
+        },
+        {
+          "id": "l05.C.3",
+          "prompt": "___ Eltern",
+          "answers": [
+            [
+              "meine"
+            ]
+          ]
+        },
+        {
+          "id": "l05.C.4",
+          "prompt": "___ Kind",
+          "answers": [
+            [
+              "mein"
+            ]
+          ]
+        },
+        {
+          "id": "l05.C.5",
+          "prompt": "___ Schwester",
+          "answers": [
+            [
+              "meine"
+            ]
+          ]
+        },
+        {
+          "id": "l05.C.6",
+          "prompt": "___ Bruder",
+          "answers": [
+            [
+              "mein"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l05.D",
+      "letter": "D",
+      "title": "ein / kein",
+      "instruction": "Complete: (1) um, uma; (0) nenhum",
+      "kind": "fill",
+      "tags": [
+        "ein-kein-haben"
+      ],
+      "items": [
+        {
+          "id": "l05.D.1",
+          "prompt": "Ich habe ___ Bruder. (1)",
+          "answers": [
+            [
+              "einen"
+            ]
+          ]
+        },
+        {
+          "id": "l05.D.2",
+          "prompt": "Paul hat ___ Schwester. (1)",
+          "answers": [
+            [
+              "eine"
+            ]
+          ]
+        },
+        {
+          "id": "l05.D.3",
+          "prompt": "Anna hat ___ Tante. (1)",
+          "answers": [
+            [
+              "eine"
+            ]
+          ]
+        },
+        {
+          "id": "l05.D.4",
+          "prompt": "Sie hat ___ Geschwister. (0)",
+          "answers": [
+            [
+              "keine"
+            ]
+          ]
+        },
+        {
+          "id": "l05.D.5",
+          "prompt": "Hast du ___ Onkel? (1)",
+          "answers": [
+            [
+              "einen"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l05.E",
+      "letter": "E",
+      "title": "Richtig / falsch",
+      "instruction": "Sobre o texto",
+      "kind": "truefalse",
+      "tags": [],
+      "items": [
+        {
+          "id": "l05.E.1",
+          "prompt": "Pauls Vater heißt Thomas.",
+          "answers": [
+            [
+              "R"
+            ]
+          ],
+          "ref": "l05.s02"
+        },
+        {
+          "id": "l05.E.2",
+          "prompt": "Lena ist zehn Jahre alt.",
+          "answers": [
+            [
+              "F"
+            ]
+          ],
+          "ref": "l05.s09"
+        },
+        {
+          "id": "l05.E.3",
+          "prompt": "Karl und Helga sind die Großeltern von Paul.",
+          "answers": [
+            [
+              "R"
+            ]
+          ],
+          "ref": "l05.s16"
+        },
+        {
+          "id": "l05.E.4",
+          "prompt": "Paul hat zwei Schwestern.",
+          "answers": [
+            [
+              "F"
+            ]
+          ],
+          "ref": "l05.s07"
+        },
+        {
+          "id": "l05.E.5",
+          "prompt": "Anna hat keine Geschwister.",
+          "answers": [
+            [
+              "R"
+            ]
+          ],
+          "ref": "l05.s28"
+        }
+      ]
+    },
+    {
+      "id": "l05.F",
+      "letter": "F",
+      "title": "Meine Familie",
+      "instruction": "Escreva sobre a sua família",
+      "kind": "open",
+      "tags": [],
+      "items": [
+        {
+          "id": "l05.F.1",
+          "prompt": "Ich heiße ___. Ich bin ___ Jahre alt.",
+          "answers": []
+        },
+        {
+          "id": "l05.F.2",
+          "prompt": "Mein Vater heißt ___.",
+          "answers": []
+        },
+        {
+          "id": "l05.F.3",
+          "prompt": "Meine Mutter heißt ___.",
+          "answers": []
+        },
+        {
+          "id": "l05.F.4",
+          "prompt": "Ich habe ___.",
+          "answers": []
+        }
+      ]
+    }
+  ],
+  "practice": {
+    "sentences": [
+      {
+        "id": "l05.p01",
+        "de": "Ich habe einen Bruder.",
+        "pt": "Tenho um irmão.",
+        "altPt": [
+          "Eu tenho um irmão."
+        ],
+        "gaps": [
+          "einen"
+        ],
+        "tags": [
+          "ein-kein-haben"
+        ]
+      },
+      {
+        "id": "l05.p02",
+        "de": "Ich habe keinen Bruder.",
+        "pt": "Não tenho nenhum irmão.",
+        "altPt": [
+          "Eu não tenho nenhum irmão.",
+          "Não tenho irmão.",
+          "Eu não tenho irmão."
+        ],
+        "gaps": [
+          "keinen"
+        ],
+        "tags": [
+          "ein-kein-haben"
+        ]
+      },
+      {
+        "id": "l05.p03",
+        "de": "Ich habe eine Schwester.",
+        "pt": "Tenho uma irmã.",
+        "altPt": [
+          "Eu tenho uma irmã."
+        ],
+        "gaps": [
+          "eine"
+        ],
+        "tags": [
+          "ein-kein-haben"
+        ]
+      },
+      {
+        "id": "l05.p04",
+        "de": "Ich habe keine Schwester.",
+        "pt": "Não tenho nenhuma irmã.",
+        "altPt": [
+          "Eu não tenho nenhuma irmã.",
+          "Não tenho irmã.",
+          "Eu não tenho irmã."
+        ],
+        "gaps": [
+          "keine"
+        ],
+        "tags": [
+          "ein-kein-haben"
+        ]
+      },
+      {
+        "id": "l05.p05",
+        "de": "Ich habe ein Kind.",
+        "pt": "Tenho um filho.",
+        "altPt": [
+          "Eu tenho um filho.",
+          "Tenho uma criança."
+        ],
+        "gaps": [
+          "ein"
+        ],
+        "tags": [
+          "ein-kein-haben"
+        ]
+      },
+      {
+        "id": "l05.p06",
+        "de": "Ich habe kein Kind.",
+        "pt": "Não tenho nenhum filho.",
+        "altPt": [
+          "Eu não tenho nenhum filho.",
+          "Não tenho filho.",
+          "Eu não tenho filho."
+        ],
+        "gaps": [
+          "kein"
+        ],
+        "tags": [
+          "ein-kein-haben"
+        ]
+      },
+      {
+        "id": "l05.p07",
+        "de": "Ich habe Geschwister.",
+        "pt": "Tenho irmãos.",
+        "altPt": [
+          "Eu tenho irmãos."
+        ],
+        "tags": [
+          "ein-kein-haben"
+        ]
+      },
+      {
+        "id": "l05.p08",
+        "de": "Das ist meine Mutter.",
+        "pt": "Essa é a minha mãe.",
+        "altPt": [
+          "Esta é a minha mãe.",
+          "Essa é minha mãe."
+        ],
+        "gaps": [
+          "meine"
+        ],
+        "tags": [
+          "possessivos"
+        ]
+      },
+      {
+        "id": "l05.p09",
+        "de": "Das ist mein Kind.",
+        "pt": "Esse é o meu filho.",
+        "altPt": [
+          "Esse é meu filho."
+        ],
+        "gaps": [
+          "mein"
+        ],
+        "tags": [
+          "possessivos"
+        ]
+      },
+      {
+        "id": "l05.p10",
+        "de": "Paul und seine Schwester",
+        "pt": "Paul e a irmã dele",
+        "gaps": [
+          "seine"
+        ],
+        "tags": [
+          "possessivos"
+        ]
+      },
+      {
+        "id": "l05.p11",
+        "de": "Lena und ihr Bruder",
+        "pt": "Lena e o irmão dela",
+        "gaps": [
+          "ihr"
+        ],
+        "tags": [
+          "possessivos"
+        ]
+      }
+    ]
+  }
+}

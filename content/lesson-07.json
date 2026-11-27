@@ -1,0 +1,1953 @@
+{
+  "id": "l07",
+  "number": 7,
+  "title": "Kleine Wörter",
+  "subtitle": "Perguntas, comparações e palavras curtas",
+  "navLabel": "Perguntas e comparações",
+  "goal": "Ao final desta lição você vai fazer perguntas com quem, o que, onde, quando, como e por quê, comparar pessoas e coisas (maior, mais velho, mais que) e usar as palavras curtas que aparecem em toda frase: aber, alles, schon, noch, immer, nie.",
+  "pages": [
+    54,
+    64
+  ],
+  "lesetext": {
+    "intro": "A festa de aniversário da Anna, combinada na lição 6. Primeiro chegam as perguntas, depois as comparações e, no fim, o diário da Anna com as palavras curtas do dia a dia.",
+    "blocks": [
+      {
+        "id": "l07.b1",
+        "sentences": [
+          {
+            "id": "l07.s01",
+            "de": "Es ist Samstag, der siebzehnte Oktober.",
+            "pt": "É sábado, dezessete de outubro.",
+            "notes": [],
+            "tags": [
+              "ordinais"
+            ]
+          },
+          {
+            "id": "l07.s02",
+            "de": "Anna hat Geburtstag und macht eine Party.",
+            "pt": "Anna faz aniversário e dá uma festa.",
+            "notes": [],
+            "tags": []
+          },
+          {
+            "id": "l07.s03",
+            "de": "Lena, Pauls Schwester, kommt zuerst.",
+            "pt": "Lena, a irmã de Paul, chega primeiro.",
+            "notes": [
+              {
+                "anchor": "kommt",
+                "term": "kommt",
+                "text": "vem, chega (do verbo kommen)"
+              }
+            ],
+            "tags": [
+              "kommen"
+            ]
+          },
+          {
+            "id": "l07.s04",
+            "speaker": "Lena",
+            "de": "Hallo! Bist du Anna?",
+            "pt": "Oi! Você é a Anna?",
+            "notes": [],
+            "tags": [
+              "w-fragen"
+            ]
+          },
+          {
+            "id": "l07.s05",
+            "speaker": "Anna",
+            "de": "Ja! Und wer bist du?",
+            "pt": "Sou! E quem é você?",
+            "notes": [
+              {
+                "anchor": "wer",
+                "term": "wer?",
+                "text": "quem? (atenção: não é where!)"
+              }
+            ],
+            "tags": [
+              "w-fragen"
+            ]
+          },
+          {
+            "id": "l07.s06",
+            "speaker": "Lena",
+            "de": "Ich bin Lena, die Schwester von Paul. Alles Gute zum Geburtstag! Wie alt bist du heute?",
+            "pt": "Eu sou a Lena, irmã do Paul. Feliz aniversário! Quantos anos você faz hoje?",
+            "notes": [
+              {
+                "anchor": "Wie",
+                "term": "wie?",
+                "text": "como? (wie alt: quantos anos)"
+              }
+            ],
+            "tags": [
+              "w-fragen"
+            ]
+          },
+          {
+            "id": "l07.s07",
+            "speaker": "Anna",
+            "de": "Heute bin ich dreiundzwanzig.",
+            "pt": "Hoje eu faço vinte e três.",
+            "notes": [],
+            "tags": [
+              "verbo-segundo"
+            ]
+          },
+          {
+            "id": "l07.s08",
+            "speaker": "Lena",
+            "de": "Woher kommst du, Anna?",
+            "pt": "De onde você é, Anna?",
+            "notes": [
+              {
+                "anchor": "Woher",
+                "term": "woher?",
+                "text": "de onde?"
+              }
+            ],
+            "tags": [
+              "w-fragen",
+              "kommen"
+            ]
+          },
+          {
+            "id": "l07.s09",
+            "speaker": "Anna",
+            "de": "Ich komme aus Brasilien, aus Blumenau. Aber jetzt wohne ich hier in Berlin.",
+            "pt": "Eu sou do Brasil, de Blumenau. Mas agora moro aqui em Berlim.",
+            "notes": [
+              {
+                "anchor": "aus",
+                "term": "aus",
+                "text": "de (origem)"
+              },
+              {
+                "anchor": "jetzt",
+                "term": "jetzt",
+                "text": "agora"
+              },
+              {
+                "anchor": "wohne",
+                "term": "wohnen",
+                "text": "morar"
+              }
+            ],
+            "tags": [
+              "kommen",
+              "wohnen"
+            ]
+          },
+          {
+            "id": "l07.s10",
+            "speaker": "Lena",
+            "de": "Und wo wohnt Paul?",
+            "pt": "E onde o Paul mora?",
+            "notes": [
+              {
+                "anchor": "wo",
+                "term": "wo?",
+                "text": "onde?"
+              }
+            ],
+            "tags": [
+              "w-fragen",
+              "wohnen"
+            ]
+          },
+          {
+            "id": "l07.s11",
+            "speaker": "Anna",
+            "de": "Auch in Berlin.",
+            "pt": "Também em Berlim.",
+            "practice": false,
+            "notes": [],
+            "tags": []
+          },
+          {
+            "id": "l07.s12",
+            "speaker": "Lena",
+            "de": "Was ist das? Ein Kuchen?",
+            "pt": "O que é isso? Um bolo?",
+            "notes": [
+              {
+                "anchor": "Was",
+                "term": "was?",
+                "text": "o quê?"
+              },
+              {
+                "anchor": "Kuchen",
+                "term": "der Kuchen",
+                "text": "bolo"
+              }
+            ],
+            "tags": [
+              "w-fragen"
+            ]
+          },
+          {
+            "id": "l07.s13",
+            "speaker": "Anna",
+            "de": "Ja, das ist mein Geburtstagskuchen.",
+            "pt": "Sim, é o meu bolo de aniversário.",
+            "notes": [],
+            "tags": []
+          },
+          {
+            "id": "l07.s14",
+            "speaker": "Lena",
+            "de": "Warum hat der Kuchen nur zwei Kerzen?",
+            "pt": "Por que o bolo só tem duas velas?",
+            "notes": [
+              {
+                "anchor": "Warum",
+                "term": "warum?",
+                "text": "por quê?"
+              },
+              {
+                "anchor": "Kerzen",
+                "term": "die Kerze",
+                "text": "vela"
+              }
+            ],
+            "tags": [
+              "w-fragen"
+            ]
+          },
+          {
+            "id": "l07.s15",
+            "speaker": "Anna",
+            "de": "Weil ich dreiundzwanzig bin: eine Zwei und eine Drei!",
+            "pt": "Porque eu tenho vinte e três anos: um dois e um três!",
+            "practice": false,
+            "notes": [
+              {
+                "anchor": "Weil",
+                "term": "weil",
+                "text": "porque (verbo vai para o fim)"
+              }
+            ],
+            "tags": [
+              "conectores"
+            ]
+          },
+          {
+            "id": "l07.s16",
+            "speaker": "Lena",
+            "de": "Ach so! Und wann kommt Paul? Um halb neun oder um neun?",
+            "pt": "Ah, entendi! E quando o Paul chega? Às oito e meia ou às nove?",
+            "notes": [
+              {
+                "anchor": "wann",
+                "term": "wann?",
+                "text": "quando?"
+              },
+              {
+                "anchor": "oder",
+                "term": "oder",
+                "text": "ou"
+              }
+            ],
+            "tags": [
+              "w-fragen",
+              "horas"
+            ]
+          },
+          {
+            "id": "l07.s17",
+            "speaker": "Anna",
+            "de": "Um halb neun. Aber Paul kommt oft zu spät ...",
+            "pt": "Às oito e meia. Mas o Paul muitas vezes chega atrasado ...",
+            "notes": [
+              {
+                "anchor": "oft",
+                "term": "oft",
+                "text": "muitas vezes"
+              },
+              {
+                "anchor": "zu spät",
+                "term": "zu spät",
+                "text": "atrasado, tarde demais"
+              }
+            ],
+            "tags": [
+              "frequencia"
+            ]
+          }
+        ],
+        "heading": "Samstag, 20 Uhr · Die Party"
+      },
+      {
+        "id": "l07.b2",
+        "sentences": [
+          {
+            "id": "l07.s18",
+            "de": "Um neun Uhr kommt Paul.",
+            "pt": "Às nove horas o Paul chega.",
+            "notes": [],
+            "tags": [
+              "verbo-segundo"
+            ]
+          },
+          {
+            "id": "l07.s19",
+            "de": "Er ist zu spät, aber er hat ein Geschenk für Anna.",
+            "pt": "Ele está atrasado, mas tem um presente para a Anna.",
+            "notes": [
+              {
+                "anchor": "Geschenk",
+                "term": "das Geschenk",
+                "text": "presente"
+              }
+            ],
+            "tags": [
+              "conectores"
+            ]
+          },
+          {
+            "id": "l07.s20",
+            "de": "Paul ist zwanzig, und Lena ist sechzehn.",
+            "pt": "Paul tem vinte, e Lena tem dezesseis.",
+            "notes": [],
+            "tags": [
+              "idade"
+            ]
+          },
+          {
+            "id": "l07.s21",
+            "de": "Paul ist älter als Lena.",
+            "pt": "Paul é mais velho que Lena.",
+            "notes": [
+              {
+                "anchor": "älter als",
+                "term": "älter als",
+                "text": "mais velho que (alt, älter)"
+              }
+            ],
+            "tags": [
+              "comparar"
+            ]
+          },
+          {
+            "id": "l07.s22",
+            "de": "Lena ist jünger als Paul.",
+            "pt": "Lena é mais nova que Paul.",
+            "notes": [
+              {
+                "anchor": "jünger",
+                "term": "jünger",
+                "text": "mais novo (jung, jünger)"
+              }
+            ],
+            "tags": [
+              "comparar"
+            ]
+          },
+          {
+            "id": "l07.s23",
+            "de": "Und Anna? Anna ist dreiundzwanzig: sie ist älter als Paul und Lena.",
+            "pt": "E a Anna? Anna tem vinte e três: ela é mais velha que Paul e Lena.",
+            "notes": [],
+            "tags": [
+              "comparar"
+            ]
+          },
+          {
+            "id": "l07.s24",
+            "de": "Max ist zehn. Er ist kleiner als Paul und Lena.",
+            "pt": "Max tem dez. Ele é menor que Paul e Lena.",
+            "notes": [
+              {
+                "anchor": "kleiner",
+                "term": "kleiner",
+                "text": "menor (klein, kleiner)"
+              }
+            ],
+            "tags": [
+              "comparar"
+            ]
+          },
+          {
+            "id": "l07.s25",
+            "de": "In der Familie ist Max der Jüngste, und Opa Karl ist der Älteste: er ist achtzig!",
+            "pt": "Na família, Max é o mais novo, e o vô Karl é o mais velho: ele tem oitenta!",
+            "notes": [
+              {
+                "anchor": "Jüngste",
+                "term": "der Jüngste",
+                "text": "o mais novo de todos"
+              },
+              {
+                "anchor": "Älteste",
+                "term": "der Älteste",
+                "text": "o mais velho de todos"
+              }
+            ],
+            "tags": [
+              "comparar"
+            ]
+          },
+          {
+            "id": "l07.s26",
+            "de": "Herr Weber hat hundert Bücher. Anna hat zwei Bücher.",
+            "pt": "O senhor Weber tem cem livros. Anna tem dois livros.",
+            "notes": [],
+            "tags": []
+          },
+          {
+            "id": "l07.s27",
+            "de": "Herr Weber hat mehr Bücher als Anna, und Anna hat weniger Bücher als Herr Weber.",
+            "pt": "O senhor Weber tem mais livros que Anna, e Anna tem menos livros que o senhor Weber.",
+            "notes": [
+              {
+                "anchor": "mehr",
+                "term": "mehr",
+                "text": "mais"
+              },
+              {
+                "anchor": "weniger",
+                "term": "weniger",
+                "text": "menos"
+              }
+            ],
+            "tags": [
+              "comparar"
+            ]
+          },
+          {
+            "id": "l07.s28",
+            "de": "Paul hat ein Buch, und Max hat auch ein Buch: Max hat so viele Bücher wie Paul.",
+            "pt": "Paul tem um livro, e Max também tem um livro: Max tem tantos livros quanto Paul.",
+            "notes": [
+              {
+                "anchor": "so viele",
+                "term": "so viele ... wie",
+                "text": "tantos ... quanto"
+              }
+            ],
+            "tags": [
+              "comparar"
+            ]
+          }
+        ],
+        "heading": "21 Uhr · Wer ist älter?"
+      },
+      {
+        "id": "l07.b3",
+        "sentences": [
+          {
+            "id": "l07.s29",
+            "de": "Heute ist mein Geburtstag, und alles ist gut.",
+            "pt": "Hoje é meu aniversário, e está tudo bem.",
+            "notes": [
+              {
+                "anchor": "alles",
+                "term": "alles",
+                "text": "tudo"
+              }
+            ],
+            "tags": [
+              "palavras-curtas"
+            ]
+          },
+          {
+            "id": "l07.s30",
+            "de": "Die Party ist klein: wir sind nur sieben Personen.",
+            "pt": "A festa é pequena: somos só sete pessoas.",
+            "notes": [
+              {
+                "anchor": "nur",
+                "term": "nur",
+                "text": "só, apenas"
+              }
+            ],
+            "tags": [
+              "palavras-curtas"
+            ]
+          },
+          {
+            "id": "l07.s31",
+            "de": "Paul kommt oft zu spät, aber er kommt immer!",
+            "pt": "O Paul muitas vezes chega atrasado, mas ele sempre vem!",
+            "notes": [
+              {
+                "anchor": "immer",
+                "term": "immer",
+                "text": "sempre"
+              }
+            ],
+            "tags": [
+              "frequencia",
+              "conectores"
+            ]
+          },
+          {
+            "id": "l07.s32",
+            "de": "Lena ist sechzehn, aber sie ist schon sehr groß.",
+            "pt": "A Lena tem dezesseis, mas já é muito alta.",
+            "notes": [
+              {
+                "anchor": "schon",
+                "term": "schon",
+                "text": "já"
+              }
+            ],
+            "tags": [
+              "palavras-curtas"
+            ]
+          },
+          {
+            "id": "l07.s33",
+            "de": "Der Kuchen ist gut, aber Pauls Geschenk ist noch besser: ein Buch, natürlich!",
+            "pt": "O bolo está bom, mas o presente do Paul é ainda melhor: um livro, claro!",
+            "notes": [
+              {
+                "anchor": "noch besser",
+                "term": "noch besser",
+                "text": "ainda melhor (gut, besser)"
+              },
+              {
+                "anchor": "natürlich",
+                "term": "natürlich",
+                "text": "claro, naturalmente"
+              }
+            ],
+            "tags": [
+              "comparar"
+            ]
+          },
+          {
+            "id": "l07.s34",
+            "de": "Es ist schon Mitternacht, aber ich bin noch nicht müde.",
+            "pt": "Já é meia-noite, mas eu ainda não estou cansada.",
+            "notes": [
+              {
+                "anchor": "Mitternacht",
+                "term": "die Mitternacht",
+                "text": "meia-noite"
+              },
+              {
+                "anchor": "noch nicht",
+                "term": "noch nicht",
+                "text": "ainda não"
+              }
+            ],
+            "tags": [
+              "palavras-curtas"
+            ]
+          },
+          {
+            "id": "l07.s35",
+            "de": "Am Geburtstag bin ich nie müde.",
+            "pt": "No aniversário eu nunca fico cansada.",
+            "notes": [
+              {
+                "anchor": "nie",
+                "term": "nie",
+                "text": "nunca"
+              }
+            ],
+            "tags": [
+              "frequencia"
+            ]
+          },
+          {
+            "id": "l07.s36",
+            "de": "Und morgen? Morgen ist Sonntag. Sonntag ist immer gut!",
+            "pt": "E amanhã? Amanhã é domingo. Domingo é sempre bom!",
+            "notes": [],
+            "tags": [
+              "frequencia"
+            ]
+          }
+        ],
+        "heading": "Mitternacht · Annas Tagebuch"
+      }
+    ]
+  },
+  "vocabulary": {
+    "intro": "As palavras interrogativas com a tradução em português e o equivalente em inglês, já que quase todas começam com W, como em inglês.",
+    "groups": [
+      {
+        "id": "w-fragen",
+        "kind": "entries",
+        "title": "W-Fragen",
+        "subtitle": "as perguntas com W",
+        "entries": [
+          {
+            "id": "v.wer-l07",
+            "de": "wer?",
+            "pos": "other",
+            "pronunciation": "[vêa]",
+            "pt": "quem? (who?)",
+            "lessons": [
+              "l07"
+            ],
+            "examples": [
+              {
+                "de": "Wer ist das?"
+              }
+            ]
+          },
+          {
+            "id": "v.was",
+            "de": "was?",
+            "pos": "other",
+            "pronunciation": "[vas]",
+            "pt": "o quê? (what?)",
+            "lessons": [
+              "l07"
+            ],
+            "examples": [
+              {
+                "de": "Was ist das?"
+              }
+            ]
+          },
+          {
+            "id": "v.wie",
+            "de": "wie?",
+            "pos": "other",
+            "pronunciation": "[vi]",
+            "pt": "como? (how?)",
+            "lessons": [
+              "l07"
+            ],
+            "examples": [
+              {
+                "de": "Wie heißt du?"
+              }
+            ]
+          },
+          {
+            "id": "v.wo",
+            "de": "wo?",
+            "pos": "other",
+            "pronunciation": "[vô]",
+            "pt": "onde? (where?)",
+            "lessons": [
+              "l07"
+            ],
+            "examples": [
+              {
+                "de": "Wo wohnst du?"
+              }
+            ]
+          },
+          {
+            "id": "v.woher",
+            "de": "woher?",
+            "pos": "other",
+            "pronunciation": "[vohêa]",
+            "pt": "de onde? (where from?)",
+            "lessons": [
+              "l07"
+            ],
+            "examples": [
+              {
+                "de": "Woher kommst du?"
+              }
+            ]
+          },
+          {
+            "id": "v.wohin",
+            "de": "wohin?",
+            "pos": "other",
+            "pronunciation": "[vohín]",
+            "pt": "para onde? (where to?)",
+            "lessons": [
+              "l07"
+            ],
+            "examples": [
+              {
+                "de": "Wohin gehst du?"
+              }
+            ]
+          },
+          {
+            "id": "v.wann-l07",
+            "de": "wann?",
+            "pos": "other",
+            "pronunciation": "[van]",
+            "pt": "quando? (when?)",
+            "lessons": [
+              "l07"
+            ],
+            "examples": [
+              {
+                "de": "Wann kommt Paul?"
+              }
+            ]
+          },
+          {
+            "id": "v.warum",
+            "de": "warum?",
+            "pos": "other",
+            "pronunciation": "[varúm]",
+            "pt": "por quê? (why?)",
+            "lessons": [
+              "l07"
+            ],
+            "examples": [
+              {
+                "de": "Warum ist er müde?"
+              }
+            ]
+          },
+          {
+            "id": "v.welche",
+            "de": "welche?",
+            "pos": "other",
+            "pronunciation": "[vélche]",
+            "pt": "qual? (which?)",
+            "lessons": [
+              "l07"
+            ],
+            "examples": [
+              {
+                "de": "Welche Farbe?"
+              }
+            ]
+          },
+          {
+            "id": "v.wie-viel-e",
+            "de": "wie viel(e)?",
+            "pos": "other",
+            "pronunciation": "[vi fíl(e)]",
+            "pt": "quanto(s)? (how much / many?)",
+            "lessons": [
+              "l07"
+            ],
+            "examples": [
+              {
+                "de": "Wie viele Bücher?"
+              }
+            ]
+          },
+          {
+            "id": "v.wie-alt",
+            "de": "wie alt?",
+            "pos": "other",
+            "pronunciation": "[vi alt]",
+            "pt": "quantos anos? (how old?)",
+            "lessons": [
+              "l07"
+            ],
+            "examples": [
+              {
+                "de": "Wie alt bist du?"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "conectores",
+        "kind": "entries",
+        "title": "Conectores",
+        "subtitle": "ligam frases",
+        "entries": [
+          {
+            "id": "v.und-l07",
+            "de": "und",
+            "pos": "other",
+            "pronunciation": "[unt]",
+            "pt": "e",
+            "lessons": [
+              "l07"
+            ]
+          },
+          {
+            "id": "v.aber-l07",
+            "de": "aber",
+            "pos": "other",
+            "pronunciation": "[ába]",
+            "pt": "mas",
+            "lessons": [
+              "l07"
+            ]
+          },
+          {
+            "id": "v.oder-l07",
+            "de": "oder",
+            "pos": "other",
+            "pronunciation": "[ôda]",
+            "pt": "ou",
+            "lessons": [
+              "l07"
+            ]
+          },
+          {
+            "id": "v.denn",
+            "de": "denn",
+            "pos": "other",
+            "pronunciation": "[dén]",
+            "pt": "pois",
+            "lessons": [
+              "l07"
+            ]
+          },
+          {
+            "id": "v.weil",
+            "de": "weil",
+            "pos": "other",
+            "pronunciation": "[váil]",
+            "pt": "porque (verbo vai para o fim)",
+            "lessons": [
+              "l07"
+            ]
+          },
+          {
+            "id": "v.als",
+            "de": "als",
+            "pos": "other",
+            "pronunciation": "[als]",
+            "pt": "do que (comparação)",
+            "lessons": [
+              "l07"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "comparar",
+        "kind": "entries",
+        "title": "Comparar",
+        "entries": [
+          {
+            "id": "v.mehr",
+            "de": "mehr",
+            "pos": "other",
+            "pronunciation": "[mêa]",
+            "pt": "mais",
+            "lessons": [
+              "l07"
+            ]
+          },
+          {
+            "id": "v.weniger",
+            "de": "weniger",
+            "pos": "other",
+            "pronunciation": "[vêniga]",
+            "pt": "menos",
+            "lessons": [
+              "l07"
+            ]
+          },
+          {
+            "id": "v.groesser",
+            "de": "größer",
+            "pos": "adj",
+            "pronunciation": "[grösa]",
+            "pt": "maior",
+            "lessons": [
+              "l07"
+            ]
+          },
+          {
+            "id": "v.kleiner",
+            "de": "kleiner",
+            "pos": "adj",
+            "pronunciation": "[kláina]",
+            "pt": "menor",
+            "lessons": [
+              "l07"
+            ]
+          },
+          {
+            "id": "v.aelter",
+            "de": "älter",
+            "pos": "adj",
+            "pronunciation": "[élta]",
+            "pt": "mais velho",
+            "lessons": [
+              "l07"
+            ]
+          },
+          {
+            "id": "v.juenger",
+            "de": "jünger",
+            "pos": "adj",
+            "pronunciation": "[iünga]",
+            "pt": "mais novo",
+            "lessons": [
+              "l07"
+            ]
+          },
+          {
+            "id": "v.besser",
+            "de": "besser",
+            "pos": "adj",
+            "pronunciation": "[bésa]",
+            "pt": "melhor",
+            "lessons": [
+              "l07"
+            ]
+          },
+          {
+            "id": "v.so-wie",
+            "de": "so ... wie",
+            "pos": "other",
+            "pronunciation": "[zô ... vi]",
+            "pt": "tão ... quanto",
+            "lessons": [
+              "l07"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "palavras-curtas",
+        "kind": "entries",
+        "title": "Palavras curtas",
+        "subtitle": "as que aparecem em toda frase",
+        "entries": [
+          {
+            "id": "v.alles",
+            "de": "alles",
+            "pos": "adv",
+            "pronunciation": "[áles]",
+            "pt": "tudo",
+            "lessons": [
+              "l07"
+            ]
+          },
+          {
+            "id": "v.auch-l07",
+            "de": "auch",
+            "pos": "adv",
+            "pronunciation": "[aurr]",
+            "pt": "também",
+            "lessons": [
+              "l07"
+            ]
+          },
+          {
+            "id": "v.sehr-l07",
+            "de": "sehr",
+            "pos": "adv",
+            "pronunciation": "[zêa]",
+            "pt": "muito",
+            "lessons": [
+              "l07"
+            ]
+          },
+          {
+            "id": "v.nur",
+            "de": "nur",
+            "pos": "adv",
+            "pronunciation": "[nua]",
+            "pt": "só, apenas",
+            "lessons": [
+              "l07"
+            ]
+          },
+          {
+            "id": "v.schon",
+            "de": "schon",
+            "pos": "adv",
+            "pronunciation": "[chôn]",
+            "pt": "já",
+            "lessons": [
+              "l07"
+            ]
+          },
+          {
+            "id": "v.noch",
+            "de": "noch",
+            "pos": "adv",
+            "pronunciation": "[norr]",
+            "pt": "ainda",
+            "lessons": [
+              "l07"
+            ]
+          },
+          {
+            "id": "v.immer",
+            "de": "immer",
+            "pos": "adv",
+            "pronunciation": "[íma]",
+            "pt": "sempre",
+            "lessons": [
+              "l07"
+            ]
+          },
+          {
+            "id": "v.oft",
+            "de": "oft",
+            "pos": "adv",
+            "pronunciation": "[oft]",
+            "pt": "muitas vezes",
+            "lessons": [
+              "l07"
+            ]
+          },
+          {
+            "id": "v.manchmal",
+            "de": "manchmal",
+            "pos": "adv",
+            "pronunciation": "[mánchmal]",
+            "pt": "às vezes",
+            "lessons": [
+              "l07"
+            ]
+          },
+          {
+            "id": "v.nie",
+            "de": "nie",
+            "pos": "adv",
+            "pronunciation": "[ni]",
+            "pt": "nunca",
+            "lessons": [
+              "l07"
+            ]
+          },
+          {
+            "id": "v.jetzt",
+            "de": "jetzt",
+            "pos": "adv",
+            "pronunciation": "[iétst]",
+            "pt": "agora",
+            "lessons": [
+              "l07"
+            ]
+          },
+          {
+            "id": "v.natuerlich",
+            "de": "natürlich",
+            "pos": "adv",
+            "pronunciation": "[natüalich]",
+            "pt": "claro",
+            "lessons": [
+              "l07"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "substantivos",
+        "kind": "entries",
+        "title": "Substantivos",
+        "subtitle": "com artigo, pronúncia e plural",
+        "entries": [
+          {
+            "id": "v.kuchen",
+            "de": "Kuchen",
+            "article": "der",
+            "plural": "Kuchen",
+            "pos": "noun",
+            "pronunciation": "[kúrren]",
+            "pt": "bolo",
+            "lessons": [
+              "l07"
+            ]
+          },
+          {
+            "id": "v.kerze",
+            "de": "Kerze",
+            "article": "die",
+            "plural": "Kerzen",
+            "pos": "noun",
+            "pronunciation": "[kértse]",
+            "pt": "vela",
+            "lessons": [
+              "l07"
+            ]
+          },
+          {
+            "id": "v.geschenk",
+            "de": "Geschenk",
+            "article": "das",
+            "plural": "Geschenke",
+            "pos": "noun",
+            "pronunciation": "[guechénk]",
+            "pt": "presente",
+            "lessons": [
+              "l07"
+            ]
+          },
+          {
+            "id": "v.tagebuch",
+            "de": "Tagebuch",
+            "article": "das",
+            "plural": "Tagebücher",
+            "pos": "noun",
+            "pronunciation": "[tágueburr]",
+            "pt": "diário",
+            "lessons": [
+              "l07"
+            ]
+          },
+          {
+            "id": "v.mitternacht",
+            "de": "Mitternacht",
+            "article": "die",
+            "pos": "noun",
+            "pronunciation": "[mítanarrt]",
+            "pt": "meia-noite",
+            "lessons": [
+              "l07"
+            ]
+          },
+          {
+            "id": "v.person-l07",
+            "de": "Person",
+            "article": "die",
+            "plural": "Personen",
+            "pos": "noun",
+            "pronunciation": "[perzôn]",
+            "pt": "pessoa",
+            "lessons": [
+              "l07"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "verbos-novos",
+        "kind": "entries",
+        "title": "Verbos novos",
+        "subtitle": "regulares: mesma terminação para todos",
+        "entries": [
+          {
+            "id": "v.kommen",
+            "de": "kommen",
+            "pos": "verb",
+            "pronunciation": "[kómen]",
+            "pt": "vir, chegar",
+            "lessons": [
+              "l07"
+            ],
+            "examples": [
+              {
+                "de": "Ich komme aus Brasilien."
+              }
+            ]
+          },
+          {
+            "id": "v.wohnen",
+            "de": "wohnen",
+            "pos": "verb",
+            "pronunciation": "[vônen]",
+            "pt": "morar",
+            "lessons": [
+              "l07"
+            ],
+            "examples": [
+              {
+                "de": "Ich wohne in Berlin."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "grammar": {
+    "intro": "Quatro ideias: onde fica o verbo na pergunta, o que cada conector faz com a frase, como comparar e como dizer com que frequência algo acontece.",
+    "sections": [
+      {
+        "id": "pergunta-com-w",
+        "title": "A pergunta com W: verbo em segundo lugar",
+        "blocks": [
+          {
+            "type": "table",
+            "columns": [
+              "Tipo",
+              "1º lugar",
+              "2º lugar (verbo)",
+              "Resto"
+            ],
+            "rows": [
+              [
+                "sim / não",
+                "[[Wohnst]]",
+                "du",
+                "in Berlin?"
+              ],
+              [
+                "com W",
+                "Wo",
+                "[[wohnst]]",
+                "du?"
+              ],
+              [
+                "com W",
+                "Wann",
+                "[[kommt]]",
+                "Paul?"
+              ],
+              [
+                "com W",
+                "Wie viele Bücher",
+                "[[hat]]",
+                "Herr Weber?"
+              ]
+            ],
+            "germanColumns": [
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "tip",
+            "paragraphs": [
+              "**Falsos amigos com o inglês.** wer é who (quem), não where. wo é where (onde). E wie é how (como), não we. Vale grifar essa linha."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "conectores",
+        "title": "Conectores: und, aber, oder, denn e o diferente, weil",
+        "blocks": [
+          {
+            "type": "table",
+            "columns": [
+              "Conector",
+              "Exemplo",
+              "O que acontece"
+            ],
+            "rows": [
+              [
+                "und / aber / oder / denn",
+                "Paul kommt spät, aber er kommt.",
+                "nada muda: a frase segue normal"
+              ],
+              [
+                "weil",
+                "... weil ich dreiundzwanzig [[bin]].",
+                "o verbo vai para o fim da frase"
+              ]
+            ],
+            "germanColumns": [
+              1
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "important",
+            "paragraphs": [
+              "**weil e denn** dizem quase o mesmo (\"porque\", \"pois\"), mas weil empurra o verbo para o fim. Se estiver em dúvida ao falar, use denn: Ich bin müde, denn es ist spät. Para responder um Warum?, porém, os alemães quase sempre usam weil."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "comparar",
+        "title": "Comparar: mais, menos, tão ... quanto",
+        "blocks": [
+          {
+            "type": "table",
+            "columns": [
+              "Normal",
+              "Comparativo + als",
+              "O mais ...",
+              "Português"
+            ],
+            "rows": [
+              [
+                "klein",
+                "klein[[er]] als",
+                "der Kleinste",
+                "pequeno, menor, o menor"
+              ],
+              [
+                "alt",
+                "[[ä]]lt[[er]] als",
+                "der Älteste",
+                "velho, mais velho, o mais velho"
+              ],
+              [
+                "jung",
+                "j[[ü]]ng[[er]] als",
+                "der Jüngste",
+                "novo, mais novo, o mais novo"
+              ],
+              [
+                "groß",
+                "gr[[ö]]ß[[er]] als",
+                "der Größte",
+                "grande, maior, o maior"
+              ],
+              [
+                "gut",
+                "[[besser]] als",
+                "der Beste",
+                "bom, melhor, o melhor"
+              ],
+              [
+                "viel",
+                "[[mehr]] als",
+                "am meisten",
+                "muito, mais, o máximo"
+              ]
+            ],
+            "germanColumns": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "important",
+            "paragraphs": [
+              "**A regra:** acrescente -er e use als para \"do que\". Adjetivos curtos com a, o, u costumam ganhar trema: alt, älter; groß, größer; jung, jünger. gut e viel são irregulares, como bom e melhor em português.",
+              "**Igualdade:** so ... wie é \"tão ... quanto\": Max hat so viele Bücher wie Paul. Atenção: na igualdade é wie, na diferença é als."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "frequencia",
+        "title": "Com que frequência?",
+        "blocks": [
+          {
+            "type": "table",
+            "columns": [
+              "nie",
+              "manchmal",
+              "oft",
+              "immer"
+            ],
+            "rows": [
+              [
+                "nunca",
+                "às vezes",
+                "muitas vezes",
+                "sempre"
+              ]
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "tip",
+            "paragraphs": [
+              "**schon e noch.** schon é \"já\" (Es ist schon Mitternacht), noch é \"ainda\" (Ich bin noch jung). Juntos com nicht: noch nicht é \"ainda não\"; nicht mehr é \"não mais\": Max ist nicht mehr klein."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "l07.A",
+      "letter": "A",
+      "title": "Fragewort",
+      "instruction": "Complete com W",
+      "kind": "fill",
+      "tags": [
+        "w-fragen"
+      ],
+      "items": [
+        {
+          "id": "l07.A.1",
+          "prompt": "___ heißt du?",
+          "answers": [
+            [
+              "Wie"
+            ]
+          ]
+        },
+        {
+          "id": "l07.A.2",
+          "prompt": "___ wohnst du?",
+          "answers": [
+            [
+              "Wo"
+            ]
+          ]
+        },
+        {
+          "id": "l07.A.3",
+          "prompt": "___ kommst du? Aus Brasilien.",
+          "answers": [
+            [
+              "Woher"
+            ]
+          ]
+        },
+        {
+          "id": "l07.A.4",
+          "prompt": "___ ist das? Ein Kuchen.",
+          "answers": [
+            [
+              "Was"
+            ]
+          ]
+        },
+        {
+          "id": "l07.A.5",
+          "prompt": "___ hast du Geburtstag?",
+          "answers": [
+            [
+              "Wann"
+            ]
+          ]
+        },
+        {
+          "id": "l07.A.6",
+          "prompt": "___ ist das? Das ist Lena.",
+          "answers": [
+            [
+              "Wer"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l07.B",
+      "letter": "B",
+      "title": "Verbinden",
+      "instruction": "Escreva a letra",
+      "kind": "match",
+      "tags": [
+        "w-fragen"
+      ],
+      "columns": [
+        "Weil es spät ist.",
+        "In Berlin.",
+        "Das ist Max.",
+        "Um neun.",
+        "Ich bin 23."
+      ],
+      "items": [
+        {
+          "id": "l07.B.1",
+          "prompt": "Wer ist das?",
+          "answers": [
+            [
+              "Das ist Max."
+            ]
+          ]
+        },
+        {
+          "id": "l07.B.2",
+          "prompt": "Wo wohnst du?",
+          "answers": [
+            [
+              "In Berlin."
+            ]
+          ]
+        },
+        {
+          "id": "l07.B.3",
+          "prompt": "Wann kommt er?",
+          "answers": [
+            [
+              "Um neun."
+            ]
+          ]
+        },
+        {
+          "id": "l07.B.4",
+          "prompt": "Wie alt bist du?",
+          "answers": [
+            [
+              "Ich bin 23."
+            ]
+          ]
+        },
+        {
+          "id": "l07.B.5",
+          "prompt": "Warum bist du müde?",
+          "answers": [
+            [
+              "Weil es spät ist."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l07.C",
+      "letter": "C",
+      "title": "Vergleichen",
+      "instruction": "Complete a comparação",
+      "kind": "fill",
+      "tags": [
+        "comparar"
+      ],
+      "items": [
+        {
+          "id": "l07.C.1",
+          "prompt": "Paul ist ___ als Max. (alt)",
+          "answers": [
+            [
+              "älter"
+            ]
+          ]
+        },
+        {
+          "id": "l07.C.2",
+          "prompt": "Max ist ___ als Paul. (jung)",
+          "answers": [
+            [
+              "jünger"
+            ]
+          ]
+        },
+        {
+          "id": "l07.C.3",
+          "prompt": "Eine Hand ist ___ als ein Finger. (groß)",
+          "answers": [
+            [
+              "größer"
+            ]
+          ]
+        },
+        {
+          "id": "l07.C.4",
+          "prompt": "Herr Weber hat ___ Bücher als Anna. (viel)",
+          "answers": [
+            [
+              "mehr"
+            ]
+          ]
+        },
+        {
+          "id": "l07.C.5",
+          "prompt": "Pauls Geschenk ist ___ als der Kuchen. (gut)",
+          "answers": [
+            [
+              "besser"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l07.D",
+      "letter": "D",
+      "title": "und, aber, oder?",
+      "instruction": "Complete",
+      "kind": "fill",
+      "tags": [
+        "conectores"
+      ],
+      "items": [
+        {
+          "id": "l07.D.1",
+          "prompt": "Ich habe einen Bruder ___ eine Schwester.",
+          "answers": [
+            [
+              "und"
+            ]
+          ]
+        },
+        {
+          "id": "l07.D.2",
+          "prompt": "Paul kommt spät, ___ er kommt.",
+          "answers": [
+            [
+              "aber"
+            ]
+          ]
+        },
+        {
+          "id": "l07.D.3",
+          "prompt": "Um acht ___ um neun?",
+          "answers": [
+            [
+              "oder"
+            ]
+          ]
+        },
+        {
+          "id": "l07.D.4",
+          "prompt": "Lena ist jung, ___ schon groß.",
+          "answers": [
+            [
+              "aber"
+            ]
+          ]
+        },
+        {
+          "id": "l07.D.5",
+          "prompt": "Anna ist dreiundzwanzig ___ wohnt in Berlin.",
+          "answers": [
+            [
+              "und"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l07.E",
+      "letter": "E",
+      "title": "Richtig / falsch",
+      "instruction": "Sobre o texto",
+      "kind": "truefalse",
+      "tags": [],
+      "items": [
+        {
+          "id": "l07.E.1",
+          "prompt": "Anna ist heute dreiundzwanzig.",
+          "answers": [
+            [
+              "R"
+            ]
+          ],
+          "ref": "l07.s07"
+        },
+        {
+          "id": "l07.E.2",
+          "prompt": "Anna kommt aus Berlin.",
+          "answers": [
+            [
+              "F"
+            ]
+          ],
+          "ref": "l07.s09"
+        },
+        {
+          "id": "l07.E.3",
+          "prompt": "Paul ist jünger als Lena.",
+          "answers": [
+            [
+              "F"
+            ]
+          ],
+          "ref": "l07.s21"
+        },
+        {
+          "id": "l07.E.4",
+          "prompt": "Herr Weber hat mehr Bücher als Anna.",
+          "answers": [
+            [
+              "R"
+            ]
+          ],
+          "ref": "l07.s27"
+        },
+        {
+          "id": "l07.E.5",
+          "prompt": "Um Mitternacht ist Anna müde.",
+          "answers": [
+            [
+              "F"
+            ]
+          ],
+          "ref": "l07.s34"
+        }
+      ]
+    },
+    {
+      "id": "l07.F",
+      "letter": "F",
+      "title": "Und du?",
+      "instruction": "Responda em alemão",
+      "kind": "open",
+      "tags": [],
+      "items": [
+        {
+          "id": "l07.F.1",
+          "prompt": "Wie heißt du?",
+          "answers": []
+        },
+        {
+          "id": "l07.F.2",
+          "prompt": "Woher kommst du?",
+          "answers": []
+        },
+        {
+          "id": "l07.F.3",
+          "prompt": "Wo wohnst du?",
+          "answers": []
+        },
+        {
+          "id": "l07.F.4",
+          "prompt": "Wann hast du Geburtstag?",
+          "answers": []
+        }
+      ]
+    }
+  ],
+  "verbs": {
+    "tables": [
+      {
+        "id": "l07.k.kommen",
+        "infinitive": "kommen",
+        "pt": "vir, chegar",
+        "kind": "regular",
+        "note": "**woher?** de onde? Ich komme aus Brasilien.",
+        "tenses": [
+          {
+            "id": "praesens",
+            "label": "Präsens",
+            "forms": [
+              "komm[[e]]",
+              "komm[[st]]",
+              "komm[[t]]",
+              "komm[[en]]",
+              "komm[[t]]",
+              "komm[[en]]"
+            ]
+          }
+        ],
+        "examples": [
+          {
+            "de": "Ich komme aus Brasilien.",
+            "pt": "Eu sou do Brasil."
+          },
+          {
+            "de": "Woher kommst du?",
+            "pt": "De onde você é?"
+          },
+          {
+            "de": "Wann kommt Paul?",
+            "pt": "Quando o Paul chega?"
+          }
+        ],
+        "tags": [
+          "kommen"
+        ]
+      },
+      {
+        "id": "l07.k.wohnen",
+        "infinitive": "wohnen",
+        "pt": "morar",
+        "kind": "regular",
+        "tenses": [
+          {
+            "id": "praesens",
+            "label": "Präsens",
+            "forms": [
+              "wohn[[e]]",
+              "wohn[[st]]",
+              "wohn[[t]]",
+              "wohn[[en]]",
+              "wohn[[t]]",
+              "wohn[[en]]"
+            ]
+          }
+        ],
+        "examples": [
+          {
+            "de": "Ich wohne in Berlin.",
+            "pt": "Eu moro em Berlim."
+          },
+          {
+            "de": "Wo wohnst du?",
+            "pt": "Onde você mora?"
+          }
+        ],
+        "tags": [
+          "wohnen"
+        ]
+      }
+    ],
+    "intro": "Verbos novos regulares: mesma terminação para todos."
+  },
+  "practice": {
+    "sentences": [
+      {
+        "id": "l07.p01",
+        "de": "Wer ist das?",
+        "pt": "Quem é?",
+        "gaps": [
+          "Wer"
+        ],
+        "tags": [
+          "w-fragen"
+        ]
+      },
+      {
+        "id": "l07.p02",
+        "de": "Was ist das?",
+        "pt": "O que é isso?",
+        "gaps": [
+          "Was"
+        ],
+        "tags": [
+          "w-fragen"
+        ]
+      },
+      {
+        "id": "l07.p03",
+        "de": "Wo wohnst du?",
+        "pt": "Onde você mora?",
+        "gaps": [
+          "Wo",
+          "wohnst"
+        ],
+        "tags": [
+          "w-fragen",
+          "wohnen"
+        ]
+      },
+      {
+        "id": "l07.p04",
+        "de": "Woher kommst du?",
+        "pt": "De onde você é?",
+        "altPt": [
+          "De onde você vem?"
+        ],
+        "gaps": [
+          "Woher",
+          "kommst"
+        ],
+        "tags": [
+          "w-fragen",
+          "kommen"
+        ]
+      },
+      {
+        "id": "l07.p05",
+        "de": "Wann kommt Paul?",
+        "pt": "Quando o Paul chega?",
+        "altPt": [
+          "Quando Paul chega?",
+          "Quando o Paul vem?"
+        ],
+        "gaps": [
+          "Wann",
+          "kommt"
+        ],
+        "tags": [
+          "w-fragen",
+          "kommen"
+        ]
+      },
+      {
+        "id": "l07.p06",
+        "de": "Wie viele Bücher hat Herr Weber?",
+        "pt": "Quantos livros o senhor Weber tem?",
+        "gaps": [
+          "viele",
+          "hat"
+        ],
+        "tags": [
+          "w-fragen",
+          "verbo-segundo"
+        ]
+      },
+      {
+        "id": "l07.p07",
+        "de": "Wohnst du in Berlin?",
+        "pt": "Você mora em Berlim?",
+        "gaps": [
+          "Wohnst"
+        ],
+        "tags": [
+          "verbo-segundo",
+          "wohnen"
+        ]
+      },
+      {
+        "id": "l07.p08",
+        "de": "Ich komme aus Brasilien.",
+        "pt": "Eu sou do Brasil.",
+        "altPt": [
+          "Sou do Brasil."
+        ],
+        "gaps": [
+          "komme",
+          "aus"
+        ],
+        "tags": [
+          "kommen"
+        ]
+      },
+      {
+        "id": "l07.p09",
+        "de": "Ich wohne in Berlin.",
+        "pt": "Eu moro em Berlim.",
+        "altPt": [
+          "Moro em Berlim."
+        ],
+        "gaps": [
+          "wohne"
+        ],
+        "tags": [
+          "wohnen"
+        ]
+      },
+      {
+        "id": "l07.p10",
+        "de": "Paul kommt spät, aber er kommt.",
+        "pt": "Paul chega tarde, mas ele vem.",
+        "gaps": [
+          "aber"
+        ],
+        "tags": [
+          "conectores"
+        ]
+      },
+      {
+        "id": "l07.p11",
+        "de": "Ich bin müde, denn es ist spät.",
+        "pt": "Estou cansada, pois é tarde.",
+        "altPt": [
+          "Eu estou cansada, pois é tarde."
+        ],
+        "gaps": [
+          "denn"
+        ],
+        "tags": [
+          "conectores"
+        ]
+      },
+      {
+        "id": "l07.p12",
+        "de": "Es ist schon Mitternacht.",
+        "pt": "Já é meia-noite.",
+        "gaps": [
+          "schon"
+        ],
+        "tags": [
+          "palavras-curtas"
+        ]
+      },
+      {
+        "id": "l07.p13",
+        "de": "Max ist nicht mehr klein.",
+        "pt": "Max não é mais pequeno.",
+        "gaps": [
+          "mehr",
+          "nicht"
+        ],
+        "tags": [
+          "palavras-curtas"
+        ]
+      },
+      {
+        "id": "l07.p14",
+        "de": "Paul ist älter als Lena.",
+        "pt": "Paul é mais velho que Lena.",
+        "altPt": [
+          "Paul é mais velho do que Lena."
+        ],
+        "gaps": [
+          "älter",
+          "als"
+        ],
+        "tags": [
+          "comparar"
+        ]
+      },
+      {
+        "id": "l07.p15",
+        "de": "Max hat so viele Bücher wie Paul.",
+        "pt": "Max tem tantos livros quanto Paul.",
+        "gaps": [
+          "so",
+          "wie"
+        ],
+        "tags": [
+          "comparar"
+        ]
+      }
+    ]
+  }
+}

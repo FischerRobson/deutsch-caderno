@@ -1,0 +1,1644 @@
+{
+  "id": "l10",
+  "number": 10,
+  "title": "Lernen und wohnen",
+  "subtitle": "Estudar e morar",
+  "navLabel": "Estudar e morar",
+  "goal": "Ao final desta lição você vai conjugar qualquer verbo regular, dizer o que estuda e onde mora, escolher entre lernen e studieren e entre wohnen e leben, e responder a um Wie geht's? com bem, mal ou mais ou menos.",
+  "pages": [
+    84,
+    93
+  ],
+  "lesetext": {
+    "intro": "Português tem um verbo para estudar e um para morar; o alemão tem dois para cada. O texto mostra os quatro em uso, sempre com o mesmo modelo de terminações (-e, -st, -t, -en). A imagem mostra onde cada um mora e estuda: Anna, eine Wohnung in der Bergstraße 12; Paul, ein Haus bei den Eltern in der Lindenstraße 5; Anna und Paul studieren an der Universität.",
+    "blocks": [
+      {
+        "id": "l10.b1",
+        "sentences": [
+          {
+            "id": "l10.s01",
+            "de": "Paul und Anna sind Studenten.",
+            "pt": "Paul e Anna são universitários.",
+            "notes": [
+              {
+                "anchor": "Studenten",
+                "term": "der Student",
+                "text": "estudante universitário; pl. Studenten"
+              }
+            ],
+            "tags": []
+          },
+          {
+            "id": "l10.s02",
+            "de": "Sie studieren an der Universität in Berlin.",
+            "pt": "Eles estudam na universidade, em Berlim.",
+            "notes": [
+              {
+                "anchor": "studieren",
+                "term": "studieren",
+                "text": "estudar, cursar (faculdade)"
+              },
+              {
+                "anchor": "Universität",
+                "term": "die Universität",
+                "text": "universidade; curto: die Uni"
+              }
+            ],
+            "tags": [
+              "lernen-studieren"
+            ]
+          },
+          {
+            "id": "l10.s03",
+            "de": "Heute ist Dienstag.",
+            "pt": "Hoje é terça-feira.",
+            "notes": [],
+            "tags": []
+          },
+          {
+            "id": "l10.s04",
+            "de": "Paul ist in der Bibliothek.",
+            "pt": "Paul está na biblioteca.",
+            "notes": [
+              {
+                "anchor": "Bibliothek",
+                "term": "die Bibliothek",
+                "text": "biblioteca"
+              }
+            ],
+            "tags": []
+          },
+          {
+            "id": "l10.s05",
+            "de": "Anna kommt.",
+            "pt": "Anna chega.",
+            "notes": [],
+            "tags": [
+              "kommen"
+            ]
+          },
+          {
+            "id": "l10.s06",
+            "speaker": "Anna",
+            "de": "Hallo Paul! Wie geht's?",
+            "pt": "Oi, Paul! Tudo bem?",
+            "notes": [
+              {
+                "anchor": "Wie geht's",
+                "term": "Wie geht's?",
+                "text": "como vai? tudo bem?"
+              }
+            ],
+            "tags": [
+              "wie-gehts"
+            ]
+          },
+          {
+            "id": "l10.s07",
+            "speaker": "Paul",
+            "de": "Schlecht. Ich bin müde. Ich lerne für eine Prüfung.",
+            "pt": "Mal. Estou cansado. Estou estudando para uma prova.",
+            "notes": [
+              {
+                "anchor": "Schlecht",
+                "term": "schlecht",
+                "text": "mal"
+              },
+              {
+                "anchor": "lerne",
+                "term": "lernen",
+                "text": "estudar, aprender"
+              },
+              {
+                "anchor": "Prüfung",
+                "term": "die Prüfung",
+                "text": "prova, exame"
+              }
+            ],
+            "tags": [
+              "wie-gehts",
+              "lernen-studieren"
+            ]
+          },
+          {
+            "id": "l10.s08",
+            "speaker": "Anna",
+            "de": "Was für eine Prüfung?",
+            "pt": "Que prova?",
+            "notes": [],
+            "tags": []
+          },
+          {
+            "id": "l10.s09",
+            "speaker": "Paul",
+            "de": "Mathe. Ich studiere Mathe, und morgen ist die Prüfung. Und dir? Wie geht's?",
+            "pt": "Matemática. Eu faço matemática, e amanhã é a prova. E você? Tudo bem?",
+            "notes": [
+              {
+                "anchor": "Und dir",
+                "term": "Und dir?",
+                "text": "e você? (como vai?)"
+              }
+            ],
+            "tags": [
+              "lernen-studieren",
+              "wie-gehts"
+            ]
+          },
+          {
+            "id": "l10.s10",
+            "speaker": "Anna",
+            "de": "Danke, gut! Ich studiere Kunst, und heute habe ich keine Prüfung.",
+            "pt": "Tudo, obrigada! Eu faço artes, e hoje não tenho prova.",
+            "notes": [
+              {
+                "anchor": "gut",
+                "term": "gut",
+                "text": "bem"
+              }
+            ],
+            "tags": [
+              "lernen-studieren",
+              "wie-gehts"
+            ]
+          },
+          {
+            "id": "l10.s11",
+            "speaker": "Anna",
+            "de": "Ich lerne nur Deutsch, wie jeden Tag.",
+            "pt": "Só estudo alemão, como todo dia.",
+            "notes": [
+              {
+                "anchor": "jeden Tag",
+                "term": "jeden Tag",
+                "text": "todo dia"
+              }
+            ],
+            "tags": [
+              "lernen-studieren"
+            ]
+          },
+          {
+            "id": "l10.s12",
+            "speaker": "Paul",
+            "de": "Du sprichst sehr gut Deutsch!",
+            "pt": "Você fala alemão muito bem!",
+            "notes": [],
+            "tags": [
+              "gut-schlecht"
+            ]
+          },
+          {
+            "id": "l10.s13",
+            "speaker": "Anna",
+            "de": "Danke! Ich lerne viel.",
+            "pt": "Obrigada! Eu estudo muito.",
+            "notes": [
+              {
+                "anchor": "viel",
+                "term": "viel",
+                "text": "muito"
+              }
+            ],
+            "tags": [
+              "lernen-studieren"
+            ]
+          }
+        ],
+        "heading": "Dienstag, 10 Uhr · An der Uni"
+      },
+      {
+        "id": "l10.b2",
+        "sentences": [
+          {
+            "id": "l10.s14",
+            "de": "Anna wohnt in der Bergstraße, Nummer zwölf.",
+            "pt": "Anna mora na Bergstraße, número doze.",
+            "notes": [
+              {
+                "anchor": "wohnt",
+                "term": "wohnen",
+                "text": "morar (endereço, casa)"
+              }
+            ],
+            "tags": [
+              "wohnen-leben"
+            ]
+          },
+          {
+            "id": "l10.s15",
+            "de": "Sie wohnt allein.",
+            "pt": "Ela mora sozinha.",
+            "notes": [
+              {
+                "anchor": "allein",
+                "term": "allein",
+                "text": "sozinho"
+              }
+            ],
+            "tags": [
+              "wohnen-leben"
+            ]
+          },
+          {
+            "id": "l10.s16",
+            "de": "Ihre Wohnung ist klein, aber schön.",
+            "pt": "O apartamento dela é pequeno, mas bonito.",
+            "notes": [
+              {
+                "anchor": "Wohnung",
+                "term": "die Wohnung",
+                "text": "apartamento"
+              }
+            ],
+            "tags": [
+              "possessivos"
+            ]
+          },
+          {
+            "id": "l10.s17",
+            "de": "Paul wohnt nicht allein: er wohnt bei seinen Eltern, in der Lindenstraße 5.",
+            "pt": "Paul não mora sozinho: ele mora com os pais, na Lindenstraße 5.",
+            "notes": [
+              {
+                "anchor": "bei",
+                "term": "bei",
+                "text": "na casa de, com"
+              }
+            ],
+            "tags": [
+              "wohnen-leben"
+            ]
+          },
+          {
+            "id": "l10.s18",
+            "de": "Das Haus ist groß.",
+            "pt": "A casa é grande.",
+            "notes": [
+              {
+                "anchor": "Haus",
+                "term": "das Haus",
+                "text": "casa"
+              }
+            ],
+            "tags": []
+          },
+          {
+            "id": "l10.s19",
+            "de": "Lena und Max wohnen auch da.",
+            "pt": "Lena e Max também moram lá.",
+            "notes": [],
+            "tags": [
+              "wohnen-leben"
+            ]
+          },
+          {
+            "id": "l10.s20",
+            "de": "Lena ist sechzehn. Sie studiert nicht, sie lernt in der Schule.",
+            "pt": "Lena tem dezesseis. Ela não faz faculdade, ela estuda na escola.",
+            "notes": [],
+            "tags": [
+              "lernen-studieren"
+            ]
+          },
+          {
+            "id": "l10.s21",
+            "de": "Max ist zehn und lernt Englisch.",
+            "pt": "Max tem dez e está aprendendo inglês.",
+            "notes": [],
+            "tags": [
+              "lernen-studieren"
+            ]
+          },
+          {
+            "id": "l10.s22",
+            "de": "Und Herr Weber? Er lernt nicht mehr, er lehrt: er ist Lehrer!",
+            "pt": "E o senhor Weber? Ele não estuda mais, ele ensina: ele é professor!",
+            "notes": [
+              {
+                "anchor": "lehrt",
+                "term": "lehren",
+                "text": "ensinar (lernen: aprender)"
+              }
+            ],
+            "tags": [
+              "lernen-studieren"
+            ]
+          }
+        ],
+        "heading": "12 Uhr · Wo wohnst du?"
+      },
+      {
+        "id": "l10.b3",
+        "sentences": [
+          {
+            "id": "l10.s23",
+            "de": "Am Abend ruft Paul Oma Helga an.",
+            "pt": "À noite, Paul liga para a vó Helga.",
+            "notes": [
+              {
+                "anchor": "ruft",
+                "term": "ruft ... an",
+                "text": "telefona (anrufen)"
+              }
+            ],
+            "tags": []
+          },
+          {
+            "id": "l10.s24",
+            "de": "Oma Helga und Opa Karl wohnen nicht in Berlin.",
+            "pt": "A vó Helga e o vô Karl não moram em Berlim.",
+            "notes": [],
+            "tags": [
+              "wohnen-leben"
+            ]
+          },
+          {
+            "id": "l10.s25",
+            "de": "Sie leben in Hamburg.",
+            "pt": "Eles vivem em Hamburgo.",
+            "notes": [
+              {
+                "anchor": "leben",
+                "term": "leben",
+                "text": "viver"
+              }
+            ],
+            "tags": [
+              "wohnen-leben"
+            ]
+          },
+          {
+            "id": "l10.s26",
+            "speaker": "Paul",
+            "de": "Hallo Oma! Wie geht es euch?",
+            "pt": "Oi, vó! Como vocês estão?",
+            "notes": [
+              {
+                "anchor": "euch",
+                "term": "euch",
+                "text": "vocês (wie geht es euch?)"
+              }
+            ],
+            "tags": [
+              "wie-gehts"
+            ]
+          },
+          {
+            "id": "l10.s27",
+            "speaker": "Oma Helga",
+            "de": "Sehr gut, danke! Opa Karl ist achtzig, aber er ist fit. Und dir, Paul?",
+            "pt": "Muito bem, obrigada! O vô Karl tem oitenta, mas está em forma. E você, Paul?",
+            "notes": [
+              {
+                "anchor": "fit",
+                "term": "fit",
+                "text": "em forma"
+              }
+            ],
+            "tags": [
+              "wie-gehts"
+            ]
+          },
+          {
+            "id": "l10.s28",
+            "speaker": "Paul",
+            "de": "Nicht so gut. Morgen habe ich eine Prüfung.",
+            "pt": "Não muito bem. Amanhã tenho uma prova.",
+            "notes": [],
+            "tags": [
+              "wie-gehts"
+            ]
+          },
+          {
+            "id": "l10.s29",
+            "speaker": "Oma Helga",
+            "de": "Du lernst viel, das ist gut! Und lebst du gern in Berlin?",
+            "pt": "Você estuda muito, isso é bom! E você gosta de viver em Berlim?",
+            "notes": [
+              {
+                "anchor": "gern",
+                "term": "gern",
+                "text": "com gosto: lebst du gern? gosta de viver?"
+              }
+            ],
+            "tags": [
+              "lernen-studieren",
+              "wohnen-leben"
+            ]
+          },
+          {
+            "id": "l10.s30",
+            "speaker": "Paul",
+            "de": "Ja, sehr gern. Und ihr? Lebt ihr gern in Hamburg?",
+            "pt": "Sim, gosto muito. E vocês? Gostam de viver em Hamburgo?",
+            "notes": [],
+            "tags": [
+              "wohnen-leben"
+            ]
+          },
+          {
+            "id": "l10.s31",
+            "speaker": "Oma Helga",
+            "de": "Ja! Wir leben schon fünfzig Jahre hier.",
+            "pt": "Sim! Já vivemos aqui há cinquenta anos.",
+            "notes": [],
+            "tags": [
+              "wohnen-leben"
+            ]
+          }
+        ],
+        "heading": "20 Uhr · Am Telefon"
+      }
+    ]
+  },
+  "vocabulary": {
+    "intro": "Os quatro verbos da lição, os lugares onde se estuda e se mora, e a escala de bem e mal.",
+    "groups": [
+      {
+        "id": "os-quatro-verbos",
+        "kind": "entries",
+        "title": "Os quatro verbos",
+        "subtitle": "todos regulares",
+        "entries": [
+          {
+            "id": "v.lernen",
+            "de": "lernen",
+            "pos": "verb",
+            "pronunciation": "[lérnen]",
+            "pt": "estudar, aprender (escola, prova, idioma)",
+            "lessons": [
+              "l10"
+            ],
+            "examples": [
+              {
+                "de": "Ich lerne Deutsch."
+              }
+            ]
+          },
+          {
+            "id": "v.studieren",
+            "de": "studieren",
+            "pos": "verb",
+            "pronunciation": "[chtudíren]",
+            "pt": "estudar (na faculdade), cursar",
+            "lessons": [
+              "l10"
+            ],
+            "examples": [
+              {
+                "de": "Ich studiere Kunst an der Uni."
+              }
+            ]
+          },
+          {
+            "id": "v.wohnen-l10",
+            "de": "wohnen",
+            "pos": "verb",
+            "pronunciation": "[vônen]",
+            "pt": "morar (casa, endereço, cidade)",
+            "lessons": [
+              "l10"
+            ],
+            "examples": [
+              {
+                "de": "Ich wohne in der Bergstraße."
+              }
+            ]
+          },
+          {
+            "id": "v.leben",
+            "de": "leben",
+            "pos": "verb",
+            "pronunciation": "[lêben]",
+            "pt": "viver (vida, país, estar vivo)",
+            "lessons": [
+              "l10"
+            ],
+            "examples": [
+              {
+                "de": "Ich lebe gern in Berlin."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "bem-e-mal",
+        "kind": "entries",
+        "title": "Bem e mal",
+        "subtitle": "Wie geht's?",
+        "entries": [
+          {
+            "id": "v.wie-geht-s-wie-geht-es-dir",
+            "de": "Wie geht's? / Wie geht es dir?",
+            "pos": "phrase",
+            "pronunciation": "[vi guêts / vi guêt es día]",
+            "pt": "Como vai? / Tudo bem? (informal)",
+            "lessons": [
+              "l10"
+            ]
+          },
+          {
+            "id": "v.wie-geht-es-ihnen",
+            "de": "Wie geht es Ihnen?",
+            "pos": "phrase",
+            "pronunciation": "[vi guêt es ínen]",
+            "pt": "Como vai o senhor? (formal)",
+            "lessons": [
+              "l10"
+            ]
+          },
+          {
+            "id": "v.mir-geht-es-gut",
+            "de": "Mir geht es gut.",
+            "pos": "phrase",
+            "pronunciation": "[mía guêt es gut]",
+            "pt": "Eu estou bem.",
+            "lessons": [
+              "l10"
+            ]
+          },
+          {
+            "id": "v.gut-sehr-gut",
+            "de": "gut / sehr gut",
+            "pos": "adv",
+            "pronunciation": "[gut / zêa gut]",
+            "pt": "bem / muito bem",
+            "lessons": [
+              "l10"
+            ]
+          },
+          {
+            "id": "v.es-geht",
+            "de": "es geht",
+            "pos": "phrase",
+            "pronunciation": "[es guêt]",
+            "pt": "mais ou menos, vai indo",
+            "lessons": [
+              "l10"
+            ]
+          },
+          {
+            "id": "v.nicht-so-gut",
+            "de": "nicht so gut",
+            "pos": "phrase",
+            "pronunciation": "[nicht zô gut]",
+            "pt": "não muito bem",
+            "lessons": [
+              "l10"
+            ]
+          },
+          {
+            "id": "v.schlecht",
+            "de": "schlecht",
+            "pos": "adj",
+            "pronunciation": "[chlécht]",
+            "pt": "mal, ruim",
+            "lessons": [
+              "l10"
+            ],
+            "examples": [
+              {
+                "de": "Mir geht es schlecht."
+              }
+            ]
+          },
+          {
+            "id": "v.und-dir-und-ihnen",
+            "de": "Und dir? / Und Ihnen?",
+            "pos": "phrase",
+            "pronunciation": "[unt día / unt ínen]",
+            "pt": "E você? / E o senhor?",
+            "lessons": [
+              "l10"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "substantivos",
+        "kind": "entries",
+        "title": "Substantivos",
+        "subtitle": "com artigo, pronúncia e plural",
+        "entries": [
+          {
+            "id": "v.universitaet",
+            "de": "Universität",
+            "article": "die",
+            "plural": "Universitäten",
+            "pos": "noun",
+            "pronunciation": "[univerzitét]",
+            "pt": "universidade",
+            "lessons": [
+              "l10"
+            ]
+          },
+          {
+            "id": "v.uni",
+            "de": "Uni",
+            "article": "die",
+            "plural": "Unis",
+            "pos": "noun",
+            "pronunciation": "[úni]",
+            "pt": "facul (curto)",
+            "lessons": [
+              "l10"
+            ]
+          },
+          {
+            "id": "v.student",
+            "de": "Student",
+            "article": "der",
+            "plural": "Studenten",
+            "pos": "noun",
+            "pronunciation": "[chtudént]",
+            "pt": "estudante (univ.)",
+            "lessons": [
+              "l10"
+            ]
+          },
+          {
+            "id": "v.studentin",
+            "de": "Studentin",
+            "article": "die",
+            "plural": "Studentinnen",
+            "pos": "noun",
+            "pronunciation": "[chtudéntin]",
+            "pt": "estudante (univ.)",
+            "lessons": [
+              "l10"
+            ]
+          },
+          {
+            "id": "v.pruefung",
+            "de": "Prüfung",
+            "article": "die",
+            "plural": "Prüfungen",
+            "pos": "noun",
+            "pronunciation": "[prüfung]",
+            "pt": "prova, exame",
+            "lessons": [
+              "l10"
+            ]
+          },
+          {
+            "id": "v.bibliothek",
+            "de": "Bibliothek",
+            "article": "die",
+            "plural": "Bibliotheken",
+            "pos": "noun",
+            "pronunciation": "[bibliotêk]",
+            "pt": "biblioteca",
+            "lessons": [
+              "l10"
+            ]
+          },
+          {
+            "id": "v.wohnung",
+            "de": "Wohnung",
+            "article": "die",
+            "plural": "Wohnungen",
+            "pos": "noun",
+            "pronunciation": "[vônung]",
+            "pt": "apartamento",
+            "lessons": [
+              "l10"
+            ]
+          },
+          {
+            "id": "v.haus",
+            "de": "Haus",
+            "article": "das",
+            "plural": "Häuser",
+            "pos": "noun",
+            "pronunciation": "[haus]",
+            "pt": "casa",
+            "lessons": [
+              "l10"
+            ]
+          },
+          {
+            "id": "v.strasse",
+            "de": "Straße",
+            "article": "die",
+            "plural": "Straßen",
+            "pos": "noun",
+            "pronunciation": "[chtrásse]",
+            "pt": "rua",
+            "lessons": [
+              "l10"
+            ]
+          },
+          {
+            "id": "v.stadt",
+            "de": "Stadt",
+            "article": "die",
+            "plural": "Städte",
+            "pos": "noun",
+            "pronunciation": "[chtat]",
+            "pt": "cidade",
+            "lessons": [
+              "l10"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "palavras-pequenas",
+        "kind": "entries",
+        "title": "Palavras pequenas",
+        "entries": [
+          {
+            "id": "v.allein",
+            "de": "allein",
+            "pos": "adv",
+            "pronunciation": "[aláin]",
+            "pt": "sozinho",
+            "lessons": [
+              "l10"
+            ]
+          },
+          {
+            "id": "v.bei",
+            "de": "bei",
+            "pos": "other",
+            "pronunciation": "[bái]",
+            "pt": "na casa de, com",
+            "lessons": [
+              "l10"
+            ]
+          },
+          {
+            "id": "v.jeden-tag",
+            "de": "jeden Tag",
+            "pos": "phrase",
+            "pronunciation": "[iêden tak]",
+            "pt": "todo dia",
+            "lessons": [
+              "l10"
+            ]
+          },
+          {
+            "id": "v.viel",
+            "de": "viel",
+            "pos": "adv",
+            "pronunciation": "[fíl]",
+            "pt": "muito",
+            "lessons": [
+              "l10"
+            ]
+          },
+          {
+            "id": "v.gern-l10",
+            "de": "gern",
+            "pos": "adv",
+            "pronunciation": "[guérn]",
+            "pt": "com gosto",
+            "lessons": [
+              "l10"
+            ]
+          },
+          {
+            "id": "v.an-der-uni",
+            "de": "an der Uni",
+            "pos": "phrase",
+            "pronunciation": "[an dêa úni]",
+            "pt": "na facul",
+            "lessons": [
+              "l10"
+            ]
+          },
+          {
+            "id": "v.in-der-schule",
+            "de": "in der Schule",
+            "pos": "phrase",
+            "pronunciation": "[in dêa chúle]",
+            "pt": "na escola",
+            "lessons": [
+              "l10"
+            ]
+          },
+          {
+            "id": "v.zu-hause",
+            "de": "zu Hause",
+            "pos": "phrase",
+            "pronunciation": "[tsu háuze]",
+            "pt": "em casa",
+            "lessons": [
+              "l10"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "sons",
+        "kind": "sounds",
+        "title": "Sons novos desta lição",
+        "sounds": [
+          {
+            "letters": "st / sp",
+            "text": "no início soam [cht] / [chp]: studieren [chtudíren], Straße, Stadt"
+          },
+          {
+            "letters": "-ieren",
+            "text": "o acento cai no ie: studieren [chtu-DÍ-ren]"
+          },
+          {
+            "letters": "-ung",
+            "text": "nasal, sem \"g\" no fim: Wohnung [vônung], Prüfung"
+          },
+          {
+            "letters": "äu",
+            "text": "soa [ói]: Häuser [hóiza]"
+          }
+        ]
+      }
+    ]
+  },
+  "grammar": {
+    "intro": "Esta lição traz o modelo que vale para a maioria dos verbos alemães, e duas escolhas que o português não pede: lernen ou studieren, wohnen ou leben.",
+    "sections": [
+      {
+        "id": "verbo-regular",
+        "title": "O verbo regular: radical + terminação",
+        "blocks": [
+          {
+            "type": "table",
+            "columns": [
+              "Pessoa",
+              "Terminação",
+              "lernen",
+              "studieren",
+              "wohnen",
+              "leben"
+            ],
+            "rows": [
+              [
+                "ich",
+                "[[-e]]",
+                "lern[[e]]",
+                "studier[[e]]",
+                "wohn[[e]]",
+                "leb[[e]]"
+              ],
+              [
+                "du",
+                "[[-st]]",
+                "lern[[st]]",
+                "studier[[st]]",
+                "wohn[[st]]",
+                "leb[[st]]"
+              ],
+              [
+                "er · sie · es",
+                "[[-t]]",
+                "lern[[t]]",
+                "studier[[t]]",
+                "wohn[[t]]",
+                "leb[[t]]"
+              ],
+              [
+                "wir",
+                "[[-en]]",
+                "lern[[en]]",
+                "studier[[en]]",
+                "wohn[[en]]",
+                "leb[[en]]"
+              ],
+              [
+                "ihr",
+                "[[-t]]",
+                "lern[[t]]",
+                "studier[[t]]",
+                "wohn[[t]]",
+                "leb[[t]]"
+              ],
+              [
+                "sie · Sie",
+                "[[-en]]",
+                "lern[[en]]",
+                "studier[[en]]",
+                "wohn[[en]]",
+                "leb[[en]]"
+              ]
+            ],
+            "germanColumns": [
+              2,
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "important",
+            "paragraphs": [
+              "**Como usar a tabela.** Tire o -en do infinitivo (lernen) e cole a terminação. Você já conhece este modelo de kommen, wohnen (lição 7) e heißen (lição 2). Ele vale para centenas de verbos: machen, sagen, fragen, trinken, kaufen ..."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "lernen-ou-studieren",
+        "title": "lernen ou studieren?",
+        "blocks": [
+          {
+            "type": "table",
+            "columns": [
+              "Verbo",
+              "Quando",
+              "Exemplos"
+            ],
+            "rows": [
+              [
+                "lernen",
+                "aprender algo, estudar para uma prova, estudar na escola, aprender um idioma",
+                "Ich lerne Deutsch. Paul lernt für die Prüfung. Max lernt Englisch."
+              ],
+              [
+                "studieren",
+                "cursar uma faculdade, ser universitário; o curso que você faz",
+                "Anna studiert Kunst. Ich studiere an der Uni."
+              ]
+            ],
+            "germanColumns": [
+              2
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "tip",
+            "paragraphs": [
+              "**A armadilha:** \"estou estudando alemão\" é Ich lerne Deutsch, não studiere. Só diga Ich studiere Deutsch se alemão for o seu curso na faculdade. E repare: lernen (aprender) e lehren (ensinar) são parentes; o Lehrer é quem lehrt."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "wohnen-ou-leben",
+        "title": "wohnen ou leben?",
+        "blocks": [
+          {
+            "type": "table",
+            "columns": [
+              "Verbo",
+              "Quando",
+              "Exemplos"
+            ],
+            "rows": [
+              [
+                "wohnen",
+                "onde fica sua casa: endereço, rua, cidade, com quem você mora",
+                "Ich wohne in der Bergstraße 12. Paul wohnt bei seinen Eltern."
+              ],
+              [
+                "leben",
+                "viver: a vida num lugar, estar vivo, viver de algo",
+                "Wir leben in Hamburg. Opa lebt noch. Fische leben im Wasser."
+              ]
+            ],
+            "germanColumns": [
+              2
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "tip",
+            "paragraphs": [
+              "**Na dúvida, wohnen.** Para cidade ou país, os dois funcionam (Ich wohne / lebe in Berlin). Para endereço e casa, só wohnen. Preposições úteis: in + cidade (in Berlin), in der + rua (in der Bergstraße), an der Uni, in der Schule, bei + pessoa (bei meinen Eltern), zu Hause (em casa)."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "bem-e-mal",
+        "title": "Bem e mal: Wie geht's?",
+        "blocks": [
+          {
+            "type": "table",
+            "columns": [
+              "sehr gut",
+              "gut",
+              "es geht",
+              "nicht so gut",
+              "schlecht"
+            ],
+            "rows": [
+              [
+                "muito bem",
+                "bem",
+                "mais ou menos",
+                "não muito bem",
+                "mal"
+              ]
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "important",
+            "paragraphs": [
+              "**gut e schlecht servem para os dois sentidos.** Como adjetivo, gut é bom e schlecht é ruim: Das Buch ist gut, Der Kaffee ist schlecht. Como advérbio, são bem e mal: Anna spricht gut Deutsch, Mir geht es schlecht. O português troca a palavra; o alemão não.",
+              "**Mir geht es gut** é um bloco fixo: literalmente \"para mim vai bem\". Não diga Ich bin gut para responder Wie geht's?"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "l10.A",
+      "letter": "A",
+      "title": "Konjugieren",
+      "instruction": "Complete",
+      "kind": "fill",
+      "tags": [
+        "verbo-regular"
+      ],
+      "items": [
+        {
+          "id": "l10.A.1",
+          "prompt": "Ich ___ in Berlin. (wohnen)",
+          "answers": [
+            [
+              "wohne"
+            ]
+          ]
+        },
+        {
+          "id": "l10.A.2",
+          "prompt": "Du ___ Deutsch. (lernen)",
+          "answers": [
+            [
+              "lernst"
+            ]
+          ]
+        },
+        {
+          "id": "l10.A.3",
+          "prompt": "Anna ___ Kunst. (studieren)",
+          "answers": [
+            [
+              "studiert"
+            ]
+          ]
+        },
+        {
+          "id": "l10.A.4",
+          "prompt": "Wir ___ gern hier. (leben)",
+          "answers": [
+            [
+              "leben"
+            ]
+          ]
+        },
+        {
+          "id": "l10.A.5",
+          "prompt": "Ihr ___ viel. (lernen)",
+          "answers": [
+            [
+              "lernt"
+            ]
+          ]
+        },
+        {
+          "id": "l10.A.6",
+          "prompt": "Paul und Lena ___ bei den Eltern. (wohnen)",
+          "answers": [
+            [
+              "wohnen"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l10.B",
+      "letter": "B",
+      "title": "lernen / studieren",
+      "instruction": "Escolha e conjugue",
+      "kind": "fill",
+      "tags": [
+        "lernen-studieren"
+      ],
+      "items": [
+        {
+          "id": "l10.B.1",
+          "prompt": "Ich ___ Deutsch.",
+          "answers": [
+            [
+              "lerne"
+            ]
+          ]
+        },
+        {
+          "id": "l10.B.2",
+          "prompt": "Paul ___ Mathe an der Uni.",
+          "answers": [
+            [
+              "studiert"
+            ]
+          ]
+        },
+        {
+          "id": "l10.B.3",
+          "prompt": "Max ___ in der Schule.",
+          "answers": [
+            [
+              "lernt"
+            ]
+          ]
+        },
+        {
+          "id": "l10.B.4",
+          "prompt": "Lena ___ für eine Prüfung.",
+          "answers": [
+            [
+              "lernt"
+            ]
+          ]
+        },
+        {
+          "id": "l10.B.5",
+          "prompt": "Was ___ du an der Uni?",
+          "answers": [
+            [
+              "studierst"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l10.C",
+      "letter": "C",
+      "title": "wohnen / leben",
+      "instruction": "Escolha e conjugue",
+      "kind": "fill",
+      "tags": [
+        "wohnen-leben"
+      ],
+      "items": [
+        {
+          "id": "l10.C.1",
+          "prompt": "Ich ___ in der Bergstraße 12.",
+          "answers": [
+            [
+              "wohne"
+            ]
+          ]
+        },
+        {
+          "id": "l10.C.2",
+          "prompt": "Opa Karl ist achtzig. Er ___ noch.",
+          "answers": [
+            [
+              "lebt"
+            ]
+          ]
+        },
+        {
+          "id": "l10.C.3",
+          "prompt": "Max ___ bei seinen Eltern.",
+          "answers": [
+            [
+              "wohnt"
+            ]
+          ]
+        },
+        {
+          "id": "l10.C.4",
+          "prompt": "Wir ___ in einer Wohnung.",
+          "answers": [
+            [
+              "wohnen"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l10.D",
+      "letter": "D",
+      "title": "Wie geht's?",
+      "instruction": "Escreva a resposta",
+      "kind": "write",
+      "tags": [
+        "wie-gehts"
+      ],
+      "items": [
+        {
+          "id": "l10.D.1",
+          "prompt": "muito bem",
+          "answers": [
+            [
+              "Sehr gut!",
+              "Sehr gut, danke!"
+            ]
+          ]
+        },
+        {
+          "id": "l10.D.2",
+          "prompt": "mal",
+          "answers": [
+            [
+              "Schlecht."
+            ]
+          ]
+        },
+        {
+          "id": "l10.D.3",
+          "prompt": "mais ou menos",
+          "answers": [
+            [
+              "Es geht."
+            ]
+          ]
+        },
+        {
+          "id": "l10.D.4",
+          "prompt": "bem",
+          "answers": [
+            [
+              "Gut, danke.",
+              "Gut!",
+              "Danke, gut!"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l10.E",
+      "letter": "E",
+      "title": "Richtig / falsch",
+      "instruction": "Sobre o texto",
+      "kind": "truefalse",
+      "tags": [],
+      "items": [
+        {
+          "id": "l10.E.1",
+          "prompt": "Paul hat morgen eine Prüfung.",
+          "answers": [
+            [
+              "R"
+            ]
+          ],
+          "ref": "l10.s09"
+        },
+        {
+          "id": "l10.E.2",
+          "prompt": "Anna studiert Mathe.",
+          "answers": [
+            [
+              "F"
+            ]
+          ],
+          "ref": "l10.s10"
+        },
+        {
+          "id": "l10.E.3",
+          "prompt": "Anna wohnt allein.",
+          "answers": [
+            [
+              "R"
+            ]
+          ],
+          "ref": "l10.s15"
+        },
+        {
+          "id": "l10.E.4",
+          "prompt": "Paul wohnt in der Bergstraße.",
+          "answers": [
+            [
+              "F"
+            ]
+          ],
+          "ref": "l10.s17"
+        },
+        {
+          "id": "l10.E.5",
+          "prompt": "Oma und Opa leben in Hamburg.",
+          "answers": [
+            [
+              "R"
+            ]
+          ],
+          "ref": "l10.s25"
+        }
+      ]
+    },
+    {
+      "id": "l10.F",
+      "letter": "F",
+      "title": "Und du?",
+      "instruction": "Responda em alemão",
+      "kind": "open",
+      "tags": [],
+      "items": [
+        {
+          "id": "l10.F.1",
+          "prompt": "Wie geht's?",
+          "answers": []
+        },
+        {
+          "id": "l10.F.2",
+          "prompt": "Wo wohnst du?",
+          "answers": []
+        },
+        {
+          "id": "l10.F.3",
+          "prompt": "Was lernst du?",
+          "answers": []
+        }
+      ]
+    }
+  ],
+  "verbs": {
+    "tables": [
+      {
+        "id": "l10.k.lernen",
+        "infinitive": "lernen",
+        "pt": "estudar, aprender",
+        "kind": "regular",
+        "tenses": [
+          {
+            "id": "praesens",
+            "label": "Präsens",
+            "forms": [
+              "lern[[e]]",
+              "lern[[st]]",
+              "lern[[t]]",
+              "lern[[en]]",
+              "lern[[t]]",
+              "lern[[en]]"
+            ]
+          }
+        ],
+        "examples": [
+          {
+            "de": "Ich lerne Deutsch."
+          },
+          {
+            "de": "Paul lernt für die Prüfung."
+          },
+          {
+            "de": "Max lernt Englisch."
+          }
+        ],
+        "tags": [
+          "lernen",
+          "verbo-regular"
+        ]
+      },
+      {
+        "id": "l10.k.studieren",
+        "infinitive": "studieren",
+        "pt": "estudar (na faculdade), cursar",
+        "kind": "regular",
+        "tenses": [
+          {
+            "id": "praesens",
+            "label": "Präsens",
+            "forms": [
+              "studier[[e]]",
+              "studier[[st]]",
+              "studier[[t]]",
+              "studier[[en]]",
+              "studier[[t]]",
+              "studier[[en]]"
+            ]
+          }
+        ],
+        "examples": [
+          {
+            "de": "Anna studiert Kunst."
+          },
+          {
+            "de": "Ich studiere an der Uni."
+          }
+        ],
+        "tags": [
+          "studieren",
+          "verbo-regular"
+        ]
+      },
+      {
+        "id": "l10.k.wohnen",
+        "infinitive": "wohnen",
+        "pt": "morar",
+        "kind": "regular",
+        "tenses": [
+          {
+            "id": "praesens",
+            "label": "Präsens",
+            "forms": [
+              "wohn[[e]]",
+              "wohn[[st]]",
+              "wohn[[t]]",
+              "wohn[[en]]",
+              "wohn[[t]]",
+              "wohn[[en]]"
+            ]
+          }
+        ],
+        "examples": [
+          {
+            "de": "Ich wohne in der Bergstraße 12."
+          },
+          {
+            "de": "Paul wohnt bei seinen Eltern."
+          }
+        ],
+        "tags": [
+          "wohnen-l10",
+          "verbo-regular"
+        ]
+      },
+      {
+        "id": "l10.k.leben",
+        "infinitive": "leben",
+        "pt": "viver",
+        "kind": "regular",
+        "tenses": [
+          {
+            "id": "praesens",
+            "label": "Präsens",
+            "forms": [
+              "leb[[e]]",
+              "leb[[st]]",
+              "leb[[t]]",
+              "leb[[en]]",
+              "leb[[t]]",
+              "leb[[en]]"
+            ]
+          }
+        ],
+        "examples": [
+          {
+            "de": "Wir leben in Hamburg."
+          },
+          {
+            "de": "Opa lebt noch."
+          }
+        ],
+        "tags": [
+          "leben",
+          "verbo-regular"
+        ]
+      }
+    ],
+    "intro": "Tire o -en do infinitivo (lernen) e cole a terminação: -e, -st, -t, -en, -t, -en."
+  },
+  "practice": {
+    "sentences": [
+      {
+        "id": "l10.p01",
+        "de": "Ich lerne Deutsch.",
+        "pt": "Eu estudo alemão.",
+        "altPt": [
+          "Estudo alemão.",
+          "Estou estudando alemão."
+        ],
+        "gaps": [
+          "lerne"
+        ],
+        "tags": [
+          "lernen-studieren"
+        ]
+      },
+      {
+        "id": "l10.p02",
+        "de": "Paul lernt für die Prüfung.",
+        "pt": "Paul estuda para a prova.",
+        "gaps": [
+          "lernt"
+        ],
+        "tags": [
+          "lernen-studieren"
+        ]
+      },
+      {
+        "id": "l10.p03",
+        "de": "Max lernt Englisch.",
+        "pt": "Max está aprendendo inglês.",
+        "altPt": [
+          "Max estuda inglês."
+        ],
+        "gaps": [
+          "lernt"
+        ],
+        "tags": [
+          "lernen-studieren"
+        ]
+      },
+      {
+        "id": "l10.p04",
+        "de": "Anna studiert Kunst.",
+        "pt": "Anna faz artes.",
+        "altPt": [
+          "Anna estuda artes."
+        ],
+        "gaps": [
+          "studiert"
+        ],
+        "tags": [
+          "lernen-studieren"
+        ]
+      },
+      {
+        "id": "l10.p05",
+        "de": "Ich studiere an der Uni.",
+        "pt": "Eu estudo na universidade.",
+        "altPt": [
+          "Estudo na universidade.",
+          "Eu estudo na facul."
+        ],
+        "gaps": [
+          "studiere"
+        ],
+        "tags": [
+          "lernen-studieren"
+        ]
+      },
+      {
+        "id": "l10.p06",
+        "de": "Paul wohnt bei seinen Eltern.",
+        "pt": "Paul mora com os pais.",
+        "gaps": [
+          "wohnt",
+          "bei"
+        ],
+        "tags": [
+          "wohnen-leben"
+        ]
+      },
+      {
+        "id": "l10.p07",
+        "de": "Wir leben in Hamburg.",
+        "pt": "Vivemos em Hamburgo.",
+        "gaps": [
+          "leben"
+        ],
+        "tags": [
+          "wohnen-leben"
+        ]
+      },
+      {
+        "id": "l10.p08",
+        "de": "Anna spricht gut Deutsch.",
+        "pt": "Anna fala alemão bem.",
+        "altPt": [
+          "Anna fala bem alemão."
+        ],
+        "gaps": [
+          "gut"
+        ],
+        "tags": [
+          "gut-schlecht"
+        ]
+      },
+      {
+        "id": "l10.p09",
+        "de": "Mir geht es gut.",
+        "pt": "Eu estou bem.",
+        "altPt": [
+          "Estou bem."
+        ],
+        "gaps": [
+          "gut"
+        ],
+        "tags": [
+          "wie-gehts"
+        ]
+      },
+      {
+        "id": "l10.p10",
+        "de": "Mir geht es schlecht.",
+        "pt": "Eu estou mal.",
+        "altPt": [
+          "Estou mal."
+        ],
+        "gaps": [
+          "schlecht"
+        ],
+        "tags": [
+          "wie-gehts"
+        ]
+      },
+      {
+        "id": "l10.p11",
+        "de": "Wie geht es Ihnen?",
+        "pt": "Como vai o senhor?",
+        "gaps": [
+          "Ihnen"
+        ],
+        "tags": [
+          "wie-gehts",
+          "du-sie"
+        ]
+      }
+    ]
+  }
+}

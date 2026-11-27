@@ -1,0 +1,1610 @@
+{
+  "id": "l03",
+  "number": 3,
+  "title": "Haben und sein",
+  "subtitle": "Os verbos ter e ser / estar",
+  "navLabel": "Ter e ser",
+  "goal": "Ao final desta lição você vai conjugar os dois verbos mais importantes do alemão, dizer quem você é, como está, quantos anos tem e o que tem.",
+  "pages": [
+    19,
+    26
+  ],
+  "lesetext": {
+    "intro": "Paul, Anna e Herr Weber de novo. Repare como o texto usa sempre os mesmos dois verbos, ist e hat, mudando de forma conforme a pessoa.",
+    "blocks": [
+      {
+        "id": "l03.b1",
+        "sentences": [
+          {
+            "id": "l03.s01",
+            "de": "Das ist Paul.",
+            "pt": "Este é Paul.",
+            "notes": [
+              {
+                "anchor": "Das ist",
+                "term": "das ist",
+                "text": "este é, esta é"
+              }
+            ],
+            "tags": []
+          },
+          {
+            "id": "l03.s02",
+            "de": "Paul ist ein Mann.",
+            "pt": "Paul é um homem.",
+            "notes": [
+              {
+                "anchor": "Mann",
+                "term": "der Mann",
+                "text": "homem"
+              }
+            ],
+            "tags": [
+              "sein"
+            ]
+          },
+          {
+            "id": "l03.s03",
+            "de": "Er ist jung: er ist zwanzig Jahre alt.",
+            "pt": "Ele é jovem: ele tem vinte anos.",
+            "notes": [
+              {
+                "anchor": "jung",
+                "term": "jung",
+                "text": "jovem"
+              },
+              {
+                "anchor": "Jahre alt",
+                "term": "Jahre alt",
+                "text": "anos de idade"
+              }
+            ],
+            "tags": [
+              "sein",
+              "idade"
+            ]
+          },
+          {
+            "id": "l03.s04",
+            "de": "Paul hat ein Buch.",
+            "pt": "Paul tem um livro.",
+            "notes": [],
+            "tags": [
+              "haben"
+            ]
+          },
+          {
+            "id": "l03.s05",
+            "de": "Das ist Anna.",
+            "pt": "Esta é Anna.",
+            "notes": [],
+            "tags": []
+          },
+          {
+            "id": "l03.s06",
+            "de": "Anna ist eine Frau.",
+            "pt": "Anna é uma mulher.",
+            "notes": [],
+            "tags": [
+              "sein"
+            ]
+          },
+          {
+            "id": "l03.s07",
+            "de": "Sie ist auch jung: sie ist zweiundzwanzig Jahre alt.",
+            "pt": "Ela também é jovem: ela tem vinte e dois anos.",
+            "notes": [
+              {
+                "anchor": "Sie",
+                "term": "sie",
+                "text": "ela"
+              }
+            ],
+            "tags": [
+              "sein",
+              "idade"
+            ]
+          },
+          {
+            "id": "l03.s08",
+            "de": "Anna hat zwei Bücher.",
+            "pt": "Anna tem dois livros.",
+            "notes": [],
+            "tags": [
+              "haben"
+            ]
+          },
+          {
+            "id": "l03.s09",
+            "de": "Und das ist Herr Weber.",
+            "pt": "E este é o senhor Weber.",
+            "notes": [],
+            "tags": []
+          },
+          {
+            "id": "l03.s10",
+            "de": "Herr Weber ist nicht jung, er ist alt: er ist sechzig Jahre alt.",
+            "pt": "O senhor Weber não é jovem, ele é velho: ele tem sessenta anos.",
+            "notes": [
+              {
+                "anchor": "alt",
+                "term": "alt",
+                "text": "velho, idoso (o contrário de jung)"
+              }
+            ],
+            "tags": [
+              "sein",
+              "idade"
+            ]
+          },
+          {
+            "id": "l03.s11",
+            "de": "Er ist Lehrer.",
+            "pt": "Ele é professor.",
+            "notes": [],
+            "tags": [
+              "sein"
+            ]
+          },
+          {
+            "id": "l03.s12",
+            "de": "Er hat viele Bücher.",
+            "pt": "Ele tem muitos livros.",
+            "notes": [],
+            "tags": [
+              "haben"
+            ]
+          },
+          {
+            "id": "l03.s13",
+            "de": "Er hat hundert Bücher!",
+            "pt": "Ele tem cem livros!",
+            "notes": [],
+            "tags": [
+              "haben"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "l03.b2",
+        "sentences": [
+          {
+            "id": "l03.s14",
+            "de": "Paul und Anna sind in der Schule.",
+            "pt": "Paul e Anna estão na escola.",
+            "notes": [],
+            "tags": [
+              "sein"
+            ]
+          },
+          {
+            "id": "l03.s15",
+            "de": "Sie sind Schüler.",
+            "pt": "Eles são alunos.",
+            "notes": [
+              {
+                "anchor": "Sie sind",
+                "term": "sie sind",
+                "text": "eles são, eles estão"
+              },
+              {
+                "anchor": "Schüler",
+                "term": "der Schüler",
+                "text": "aluno; plural: Schüler"
+              }
+            ],
+            "tags": [
+              "sein"
+            ]
+          },
+          {
+            "id": "l03.s16",
+            "de": "Herr Weber ist auch da.",
+            "pt": "O senhor Weber também está lá.",
+            "notes": [],
+            "tags": []
+          },
+          {
+            "id": "l03.s17",
+            "speaker": "Herr Weber",
+            "de": "Frau Schmidt, sind Sie neu hier?",
+            "pt": "Senhora Schmidt, a senhora é nova aqui?",
+            "notes": [],
+            "tags": [
+              "sein",
+              "du-sie"
+            ]
+          },
+          {
+            "id": "l03.s18",
+            "speaker": "Anna",
+            "de": "Ja, ich bin neu.",
+            "pt": "Sim, eu sou nova.",
+            "notes": [
+              {
+                "anchor": "ich bin",
+                "term": "ich bin / ich habe",
+                "text": "eu sou / eu tenho"
+              }
+            ],
+            "tags": [
+              "sein"
+            ]
+          },
+          {
+            "id": "l03.s19",
+            "speaker": "Herr Weber",
+            "de": "Haben Sie ein Buch?",
+            "pt": "A senhora tem um livro?",
+            "notes": [],
+            "tags": [
+              "haben",
+              "du-sie"
+            ]
+          },
+          {
+            "id": "l03.s20",
+            "speaker": "Anna",
+            "de": "Ja, ich habe zwei Bücher.",
+            "pt": "Sim, eu tenho dois livros.",
+            "notes": [],
+            "tags": [
+              "haben"
+            ]
+          },
+          {
+            "id": "l03.s21",
+            "speaker": "Herr Weber",
+            "de": "Und du, Paul? Hast du ein Buch?",
+            "pt": "E você, Paul? Você tem um livro?",
+            "notes": [
+              {
+                "anchor": "Hast du",
+                "term": "hast du?",
+                "text": "você tem?"
+              }
+            ],
+            "tags": [
+              "haben"
+            ]
+          },
+          {
+            "id": "l03.s22",
+            "speaker": "Paul",
+            "de": "Ja, ich habe ein Buch. Wir haben drei Bücher!",
+            "pt": "Sim, eu tenho um livro. Nós temos três livros!",
+            "notes": [
+              {
+                "anchor": "Wir",
+                "term": "wir",
+                "text": "nós"
+              }
+            ],
+            "tags": [
+              "haben"
+            ]
+          },
+          {
+            "id": "l03.s23",
+            "speaker": "Herr Weber",
+            "de": "Gut! Ihr seid gute Schüler. Habt ihr Fragen?",
+            "pt": "Bom! Vocês são bons alunos. Vocês têm perguntas?",
+            "notes": [
+              {
+                "anchor": "Ihr seid",
+                "term": "ihr seid / ihr habt",
+                "text": "vocês são / vocês têm (informal)"
+              },
+              {
+                "anchor": "Fragen",
+                "term": "die Frage",
+                "text": "pergunta"
+              }
+            ],
+            "tags": [
+              "sein",
+              "haben"
+            ]
+          },
+          {
+            "id": "l03.s24",
+            "speaker": "Paul und Anna",
+            "de": "Nein, Herr Weber. Alles ist klar!",
+            "pt": "Não, senhor Weber. Está tudo claro!",
+            "notes": [
+              {
+                "anchor": "klar",
+                "term": "klar",
+                "text": "claro"
+              }
+            ],
+            "tags": []
+          }
+        ]
+      },
+      {
+        "id": "l03.b3",
+        "sentences": [
+          {
+            "id": "l03.s25",
+            "de": "Es ist zwölf Uhr.",
+            "pt": "É meio-dia.",
+            "notes": [],
+            "tags": []
+          },
+          {
+            "id": "l03.s26",
+            "de": "Paul ist müde.",
+            "pt": "Paul está cansado.",
+            "notes": [
+              {
+                "anchor": "müde",
+                "term": "müde",
+                "text": "cansado, cansada"
+              }
+            ],
+            "tags": [
+              "sein"
+            ]
+          },
+          {
+            "id": "l03.s27",
+            "de": "Er fragt Anna:",
+            "pt": "Ele pergunta para Anna:",
+            "practice": false,
+            "notes": [
+              {
+                "anchor": "fragt",
+                "term": "fragt",
+                "text": "pergunta (do verbo fragen)"
+              }
+            ],
+            "tags": []
+          },
+          {
+            "id": "l03.s28",
+            "speaker": "Paul",
+            "de": "Bist du auch müde?",
+            "pt": "Você também está cansada?",
+            "altPt": [
+              "Você também está cansado?"
+            ],
+            "notes": [
+              {
+                "anchor": "Bist du",
+                "term": "bist du?",
+                "text": "você é? você está?"
+              }
+            ],
+            "tags": [
+              "sein"
+            ]
+          },
+          {
+            "id": "l03.s29",
+            "speaker": "Anna",
+            "de": "Nein, ich bin nicht müde. Aber ich habe Hunger! Hast du auch Hunger?",
+            "pt": "Não, eu não estou cansada. Mas estou com fome! Você também está com fome?",
+            "notes": [
+              {
+                "anchor": "Aber",
+                "term": "aber",
+                "text": "mas"
+              }
+            ],
+            "tags": [
+              "sein",
+              "haben",
+              "fome-sede"
+            ]
+          },
+          {
+            "id": "l03.s30",
+            "speaker": "Paul",
+            "de": "Ja! Ich habe Hunger und Durst.",
+            "pt": "Sim! Estou com fome e com sede.",
+            "notes": [
+              {
+                "anchor": "Hunger",
+                "term": "der Hunger / der Durst",
+                "text": "fome / sede"
+              }
+            ],
+            "tags": [
+              "haben",
+              "fome-sede"
+            ]
+          },
+          {
+            "id": "l03.s31",
+            "de": "Paul und Anna haben Hunger.",
+            "pt": "Paul e Anna estão com fome.",
+            "notes": [],
+            "tags": [
+              "haben",
+              "fome-sede"
+            ]
+          },
+          {
+            "id": "l03.s32",
+            "de": "Sie gehen essen.",
+            "pt": "Eles vão comer.",
+            "notes": [
+              {
+                "anchor": "essen",
+                "term": "essen",
+                "text": "comer"
+              }
+            ],
+            "tags": []
+          }
+        ]
+      }
+    ]
+  },
+  "vocabulary": {
+    "intro": "Em alemão em negrito, com a pronúncia aproximada logo abaixo.",
+    "groups": [
+      {
+        "id": "verbos-adjetivos",
+        "kind": "entries",
+        "title": "Os dois verbos e os adjetivos",
+        "subtitle": "como alguém é ou está",
+        "entries": [
+          {
+            "id": "v.sein",
+            "de": "sein",
+            "pos": "verb",
+            "pronunciation": "[záin]",
+            "pt": "ser, estar",
+            "lessons": [
+              "l03"
+            ]
+          },
+          {
+            "id": "v.haben",
+            "de": "haben",
+            "pos": "verb",
+            "pronunciation": "[háben]",
+            "pt": "ter",
+            "lessons": [
+              "l03"
+            ]
+          },
+          {
+            "id": "v.jung",
+            "de": "jung",
+            "pos": "adj",
+            "pronunciation": "[iung]",
+            "pt": "jovem",
+            "lessons": [
+              "l03"
+            ]
+          },
+          {
+            "id": "v.alt",
+            "de": "alt",
+            "pos": "adj",
+            "pronunciation": "[alt]",
+            "pt": "velho; idade",
+            "lessons": [
+              "l03"
+            ],
+            "examples": [
+              {
+                "de": "20 Jahre alt"
+              }
+            ]
+          },
+          {
+            "id": "v.neu",
+            "de": "neu",
+            "pos": "adj",
+            "pronunciation": "[nói]",
+            "pt": "novo",
+            "lessons": [
+              "l03"
+            ]
+          },
+          {
+            "id": "v.muede",
+            "de": "müde",
+            "pos": "adj",
+            "pronunciation": "[müde]",
+            "pt": "cansado",
+            "lessons": [
+              "l03"
+            ]
+          },
+          {
+            "id": "v.gut",
+            "de": "gut",
+            "pos": "adj",
+            "pronunciation": "[gut]",
+            "pt": "bom, bem",
+            "lessons": [
+              "l03"
+            ]
+          },
+          {
+            "id": "v.klar",
+            "de": "klar",
+            "pos": "adj",
+            "pronunciation": "[klá]",
+            "pt": "claro",
+            "lessons": [
+              "l03"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "frases-uteis",
+        "kind": "entries",
+        "title": "Frases úteis",
+        "subtitle": "para falar de si",
+        "entries": [
+          {
+            "id": "v.ich-bin-jahre-alt",
+            "de": "Ich bin ... Jahre alt.",
+            "pos": "phrase",
+            "pronunciation": "[ich bin ... iáre alt]",
+            "pt": "Eu tenho ... anos.",
+            "lessons": [
+              "l03"
+            ]
+          },
+          {
+            "id": "v.wie-alt-bist-du",
+            "de": "Wie alt bist du?",
+            "pos": "phrase",
+            "pronunciation": "[vi alt bist du]",
+            "pt": "Quantos anos você tem?",
+            "lessons": [
+              "l03"
+            ]
+          },
+          {
+            "id": "v.ich-habe-hunger-durst",
+            "de": "Ich habe Hunger / Durst.",
+            "pos": "phrase",
+            "pronunciation": "[ich hábe húnga / durst]",
+            "pt": "Estou com fome / sede.",
+            "lessons": [
+              "l03"
+            ]
+          },
+          {
+            "id": "v.ich-bin-muede",
+            "de": "Ich bin müde.",
+            "pos": "phrase",
+            "pronunciation": "[ich bin müde]",
+            "pt": "Estou cansado(a).",
+            "lessons": [
+              "l03"
+            ]
+          },
+          {
+            "id": "v.alles-ist-klar",
+            "de": "Alles ist klar.",
+            "pos": "phrase",
+            "pronunciation": "[áles ist klá]",
+            "pt": "Está tudo claro.",
+            "lessons": [
+              "l03"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "palavras-pequenas",
+        "kind": "entries",
+        "title": "Palavras pequenas",
+        "entries": [
+          {
+            "id": "v.das-ist",
+            "de": "das ist",
+            "pos": "phrase",
+            "pronunciation": "[das ist]",
+            "pt": "este é, isto é",
+            "lessons": [
+              "l03"
+            ]
+          },
+          {
+            "id": "v.aber",
+            "de": "aber",
+            "pos": "other",
+            "pronunciation": "[ába]",
+            "pt": "mas",
+            "lessons": [
+              "l03"
+            ]
+          },
+          {
+            "id": "v.auch",
+            "de": "auch",
+            "pos": "adv",
+            "pronunciation": "[aurr]",
+            "pt": "também",
+            "lessons": [
+              "l03"
+            ]
+          },
+          {
+            "id": "v.sehr",
+            "de": "sehr",
+            "pos": "adv",
+            "pronunciation": "[zêa]",
+            "pt": "muito",
+            "lessons": [
+              "l03"
+            ],
+            "examples": [
+              {
+                "de": "sehr gut",
+                "pt": "muito bom"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "substantivos",
+        "kind": "entries",
+        "title": "Substantivos",
+        "subtitle": "com artigo, pronúncia e plural",
+        "entries": [
+          {
+            "id": "v.mann",
+            "de": "Mann",
+            "article": "der",
+            "plural": "Männer",
+            "pos": "noun",
+            "pronunciation": "[man]",
+            "pt": "homem",
+            "lessons": [
+              "l03"
+            ]
+          },
+          {
+            "id": "v.frau",
+            "de": "Frau",
+            "article": "die",
+            "plural": "Frauen",
+            "pos": "noun",
+            "pronunciation": "[frau]",
+            "pt": "mulher; senhora",
+            "lessons": [
+              "l03"
+            ]
+          },
+          {
+            "id": "v.schueler",
+            "de": "Schüler",
+            "article": "der",
+            "plural": "Schüler",
+            "pos": "noun",
+            "pronunciation": "[chüla]",
+            "pt": "aluno",
+            "lessons": [
+              "l03"
+            ]
+          },
+          {
+            "id": "v.schuelerin",
+            "de": "Schülerin",
+            "article": "die",
+            "plural": "Schülerinnen",
+            "pos": "noun",
+            "pronunciation": "[chülerin]",
+            "pt": "aluna",
+            "lessons": [
+              "l03"
+            ]
+          },
+          {
+            "id": "v.jahr",
+            "de": "Jahr",
+            "article": "das",
+            "plural": "Jahre",
+            "pos": "noun",
+            "pronunciation": "[iá]",
+            "pt": "ano",
+            "lessons": [
+              "l03"
+            ]
+          },
+          {
+            "id": "v.frage",
+            "de": "Frage",
+            "article": "die",
+            "plural": "Fragen",
+            "pos": "noun",
+            "pronunciation": "[fráge]",
+            "pt": "pergunta",
+            "lessons": [
+              "l03"
+            ]
+          },
+          {
+            "id": "v.hunger",
+            "de": "Hunger",
+            "article": "der",
+            "pos": "noun",
+            "pronunciation": "[húnga]",
+            "pt": "fome",
+            "lessons": [
+              "l03"
+            ]
+          },
+          {
+            "id": "v.durst",
+            "de": "Durst",
+            "article": "der",
+            "pos": "noun",
+            "pronunciation": "[durst]",
+            "pt": "sede",
+            "lessons": [
+              "l03"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "sons",
+        "kind": "sounds",
+        "title": "Sons novos desta lição",
+        "sounds": [
+          {
+            "letters": "j",
+            "text": "soa [i], como em \"iogurte\": jung, Jahr"
+          },
+          {
+            "letters": "d / b finais",
+            "text": "no fim da sílaba soam [t] / [p]: sind [zint], habt [hapt]"
+          },
+          {
+            "letters": "ä",
+            "text": "soa [é]: Männer"
+          },
+          {
+            "letters": "ah, eh",
+            "text": "o h depois de vogal não se pronuncia, só alonga a vogal: Jahr, sehr"
+          }
+        ]
+      }
+    ]
+  },
+  "grammar": {
+    "intro": "sein e haben são irregulares, então vale decorar as duas colunas. Quase todas as frases das próximas lições vão usar um dos dois.",
+    "sections": [
+      {
+        "id": "pronomes",
+        "title": "Os pronomes",
+        "blocks": [
+          {
+            "type": "table",
+            "columns": [
+              "Singular",
+              "Português",
+              "Plural",
+              "Português",
+              "Formal",
+              "Português"
+            ],
+            "rows": [
+              [
+                "ich",
+                "eu",
+                "wir",
+                "nós",
+                "Sie",
+                "o senhor, a senhora"
+              ],
+              [
+                "du",
+                "você (informal)",
+                "ihr",
+                "vocês (informal)",
+                "Sie",
+                "os senhores, as senhoras"
+              ],
+              [
+                "er / sie / es",
+                "ele / ela / neutro (das)",
+                "sie",
+                "eles, elas",
+                "",
+                ""
+              ]
+            ],
+            "germanColumns": [
+              2,
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "id": "conjugacao",
+        "title": "A conjugação",
+        "blocks": [
+          {
+            "type": "table",
+            "columns": [
+              "Pessoa",
+              "sein",
+              "ser / estar",
+              "haben",
+              "ter"
+            ],
+            "rows": [
+              [
+                "ich",
+                "[[bin]]",
+                "sou, estou",
+                "hab[[e]]",
+                "tenho"
+              ],
+              [
+                "du",
+                "[[bist]]",
+                "é, está",
+                "[[hast]]",
+                "tem"
+              ],
+              [
+                "er / sie / es",
+                "[[ist]]",
+                "é, está",
+                "[[hat]]",
+                "tem"
+              ],
+              [
+                "wir",
+                "[[sind]]",
+                "somos, estamos",
+                "hab[[en]]",
+                "temos"
+              ],
+              [
+                "ihr",
+                "[[seid]]",
+                "são, estão",
+                "hab[[t]]",
+                "têm"
+              ],
+              [
+                "sie / Sie",
+                "[[sind]]",
+                "são, estão",
+                "hab[[en]]",
+                "têm"
+              ]
+            ],
+            "germanColumns": [
+              1,
+              3
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "important",
+            "paragraphs": [
+              "**Idade se diz com sein.** Em português \"eu tenho 20 anos\"; em alemão \"eu sou 20 anos velho\": Ich bin zwanzig Jahre alt. Nunca use haben para idade.",
+              "**sein vale por ser e estar.** Ich bin Lehrer (sou professor) e Ich bin müde (estou cansado) usam o mesmo verbo. Repare que a profissão vem sem artigo."
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "tip",
+            "paragraphs": [
+              "**Fome, sede e tempo com haben, igual ao português.** Ich habe Hunger, ich habe Durst, ich habe Zeit (tenho tempo).",
+              "**Perguntas de sim ou não começam pelo verbo.** Du bist müde vira Bist du müde?; Du hast ein Buch vira Hast du ein Buch?",
+              "**sie ou Sie?** As formas do verbo são iguais (sind, haben). Com minúscula é \"eles\"; com maiúscula, o tratamento formal."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "l03.A",
+      "letter": "A",
+      "title": "sein",
+      "instruction": "Complete com a forma certa",
+      "kind": "fill",
+      "tags": [
+        "sein"
+      ],
+      "items": [
+        {
+          "id": "l03.A.1",
+          "prompt": "Ich ___ Paul.",
+          "answers": [
+            [
+              "bin"
+            ]
+          ]
+        },
+        {
+          "id": "l03.A.2",
+          "prompt": "Du ___ jung.",
+          "answers": [
+            [
+              "bist"
+            ]
+          ]
+        },
+        {
+          "id": "l03.A.3",
+          "prompt": "Anna ___ müde.",
+          "answers": [
+            [
+              "ist"
+            ]
+          ]
+        },
+        {
+          "id": "l03.A.4",
+          "prompt": "Wir ___ Schüler.",
+          "answers": [
+            [
+              "sind"
+            ]
+          ]
+        },
+        {
+          "id": "l03.A.5",
+          "prompt": "Ihr ___ gute Schüler.",
+          "answers": [
+            [
+              "seid"
+            ]
+          ]
+        },
+        {
+          "id": "l03.A.6",
+          "prompt": "Herr Weber, ___ Sie Lehrer?",
+          "answers": [
+            [
+              "sind"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l03.B",
+      "letter": "B",
+      "title": "haben",
+      "instruction": "Complete com a forma certa",
+      "kind": "fill",
+      "tags": [
+        "haben"
+      ],
+      "items": [
+        {
+          "id": "l03.B.1",
+          "prompt": "Ich ___ Hunger.",
+          "answers": [
+            [
+              "habe"
+            ]
+          ]
+        },
+        {
+          "id": "l03.B.2",
+          "prompt": "___ du ein Buch?",
+          "answers": [
+            [
+              "Hast"
+            ]
+          ]
+        },
+        {
+          "id": "l03.B.3",
+          "prompt": "Paul ___ zwei Hände.",
+          "answers": [
+            [
+              "hat"
+            ]
+          ]
+        },
+        {
+          "id": "l03.B.4",
+          "prompt": "Wir ___ drei Bücher.",
+          "answers": [
+            [
+              "haben"
+            ]
+          ]
+        },
+        {
+          "id": "l03.B.5",
+          "prompt": "___ ihr Fragen?",
+          "answers": [
+            [
+              "Habt"
+            ]
+          ]
+        },
+        {
+          "id": "l03.B.6",
+          "prompt": "Anna und Paul ___ Durst.",
+          "answers": [
+            [
+              "haben"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l03.C",
+      "letter": "C",
+      "title": "sein / haben?",
+      "instruction": "Escolha e conjugue",
+      "kind": "fill",
+      "tags": [
+        "sein",
+        "haben"
+      ],
+      "items": [
+        {
+          "id": "l03.C.1",
+          "prompt": "Ich ___ zwanzig Jahre alt.",
+          "answers": [
+            [
+              "bin"
+            ]
+          ],
+          "tags": [
+            "sein",
+            "idade"
+          ]
+        },
+        {
+          "id": "l03.C.2",
+          "prompt": "Er ___ Durst.",
+          "answers": [
+            [
+              "hat"
+            ]
+          ],
+          "tags": [
+            "haben",
+            "fome-sede"
+          ]
+        },
+        {
+          "id": "l03.C.3",
+          "prompt": "Sie ___ Lehrerin.",
+          "answers": [
+            [
+              "ist"
+            ]
+          ],
+          "tags": [
+            "sein"
+          ]
+        },
+        {
+          "id": "l03.C.4",
+          "prompt": "Wir ___ müde.",
+          "answers": [
+            [
+              "sind"
+            ]
+          ],
+          "tags": [
+            "sein"
+          ]
+        },
+        {
+          "id": "l03.C.5",
+          "prompt": "Du ___ viele Bücher.",
+          "answers": [
+            [
+              "hast"
+            ]
+          ],
+          "tags": [
+            "haben"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l03.D",
+      "letter": "D",
+      "title": "Verbinden",
+      "instruction": "Ligue pronome e verbo",
+      "kind": "match",
+      "tags": [
+        "sein"
+      ],
+      "columns": [
+        "seid",
+        "ist",
+        "bin",
+        "sind",
+        "bist"
+      ],
+      "items": [
+        {
+          "id": "l03.D.1",
+          "prompt": "ich",
+          "answers": [
+            [
+              "bin"
+            ]
+          ]
+        },
+        {
+          "id": "l03.D.2",
+          "prompt": "du",
+          "answers": [
+            [
+              "bist"
+            ]
+          ]
+        },
+        {
+          "id": "l03.D.3",
+          "prompt": "er",
+          "answers": [
+            [
+              "ist"
+            ]
+          ]
+        },
+        {
+          "id": "l03.D.4",
+          "prompt": "wir",
+          "answers": [
+            [
+              "sind"
+            ]
+          ]
+        },
+        {
+          "id": "l03.D.5",
+          "prompt": "ihr",
+          "answers": [
+            [
+              "seid"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l03.E",
+      "letter": "E",
+      "title": "Übersetzen",
+      "instruction": "Escreva em alemão",
+      "kind": "translate",
+      "tags": [
+        "sein",
+        "haben"
+      ],
+      "items": [
+        {
+          "id": "l03.E.1",
+          "prompt": "Eu tenho trinta anos.",
+          "answers": [
+            [
+              "Ich bin dreißig Jahre alt."
+            ]
+          ],
+          "tags": [
+            "sein",
+            "idade"
+          ]
+        },
+        {
+          "id": "l03.E.2",
+          "prompt": "Você está com fome?",
+          "answers": [
+            [
+              "Hast du Hunger?"
+            ]
+          ],
+          "tags": [
+            "haben",
+            "fome-sede"
+          ]
+        },
+        {
+          "id": "l03.E.3",
+          "prompt": "Nós somos alunos.",
+          "answers": [
+            [
+              "Wir sind Schüler."
+            ]
+          ],
+          "tags": [
+            "sein"
+          ]
+        },
+        {
+          "id": "l03.E.4",
+          "prompt": "Ele é professor.",
+          "answers": [
+            [
+              "Er ist Lehrer."
+            ]
+          ],
+          "tags": [
+            "sein"
+          ]
+        },
+        {
+          "id": "l03.E.5",
+          "prompt": "Ela está cansada.",
+          "answers": [
+            [
+              "Sie ist müde."
+            ]
+          ],
+          "tags": [
+            "sein"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l03.F",
+      "letter": "F",
+      "title": "Richtig / falsch",
+      "instruction": "Sobre o texto",
+      "kind": "truefalse",
+      "tags": [],
+      "items": [
+        {
+          "id": "l03.F.1",
+          "prompt": "Paul ist zwanzig Jahre alt.",
+          "answers": [
+            [
+              "R"
+            ]
+          ],
+          "ref": "l03.s03"
+        },
+        {
+          "id": "l03.F.2",
+          "prompt": "Anna hat ein Buch.",
+          "answers": [
+            [
+              "F"
+            ]
+          ],
+          "ref": "l03.s08"
+        },
+        {
+          "id": "l03.F.3",
+          "prompt": "Herr Weber ist jung.",
+          "answers": [
+            [
+              "F"
+            ]
+          ],
+          "ref": "l03.s10"
+        },
+        {
+          "id": "l03.F.4",
+          "prompt": "Anna hat Hunger.",
+          "answers": [
+            [
+              "R"
+            ]
+          ],
+          "ref": "l03.s29"
+        },
+        {
+          "id": "l03.F.5",
+          "prompt": "Paul ist nicht müde.",
+          "answers": [
+            [
+              "F"
+            ]
+          ],
+          "ref": "l03.s30"
+        }
+      ]
+    }
+  ],
+  "verbs": {
+    "tables": [
+      {
+        "id": "l03.k.sein",
+        "infinitive": "sein",
+        "pt": "ser, estar",
+        "kind": "auxiliary",
+        "note": "**Idade se diz com sein:** Ich bin zwanzig Jahre alt. sein vale por ser e estar: Ich bin Lehrer, Ich bin müde.",
+        "tenses": [
+          {
+            "id": "praesens",
+            "label": "Präsens",
+            "forms": [
+              "[[bin]]",
+              "[[bist]]",
+              "[[ist]]",
+              "[[sind]]",
+              "[[seid]]",
+              "[[sind]]"
+            ]
+          }
+        ],
+        "examples": [
+          {
+            "de": "Ich bin zwanzig Jahre alt.",
+            "pt": "Eu tenho vinte anos."
+          },
+          {
+            "de": "Ich bin müde.",
+            "pt": "Estou cansado."
+          },
+          {
+            "de": "Ihr seid gute Schüler.",
+            "pt": "Vocês são bons alunos."
+          }
+        ],
+        "tags": [
+          "sein"
+        ]
+      },
+      {
+        "id": "l03.k.haben",
+        "infinitive": "haben",
+        "pt": "ter",
+        "kind": "auxiliary",
+        "note": "**Fome, sede e tempo com haben:** Ich habe Hunger, ich habe Durst, ich habe Zeit.",
+        "tenses": [
+          {
+            "id": "praesens",
+            "label": "Präsens",
+            "forms": [
+              "hab[[e]]",
+              "[[hast]]",
+              "[[hat]]",
+              "hab[[en]]",
+              "hab[[t]]",
+              "hab[[en]]"
+            ]
+          }
+        ],
+        "examples": [
+          {
+            "de": "Ich habe Hunger und Durst.",
+            "pt": "Estou com fome e com sede."
+          },
+          {
+            "de": "Hast du ein Buch?",
+            "pt": "Você tem um livro?"
+          },
+          {
+            "de": "Wir haben drei Bücher!",
+            "pt": "Nós temos três livros!"
+          }
+        ],
+        "tags": [
+          "haben"
+        ]
+      }
+    ],
+    "intro": "sein e haben são irregulares, então vale decorar as duas colunas."
+  },
+  "practice": {
+    "sentences": [
+      {
+        "id": "l03.p01",
+        "de": "Ich bin zwanzig Jahre alt.",
+        "pt": "Eu tenho vinte anos.",
+        "altPt": [
+          "Tenho vinte anos."
+        ],
+        "gaps": [
+          "bin",
+          "Jahre",
+          "alt"
+        ],
+        "tags": [
+          "sein",
+          "idade"
+        ]
+      },
+      {
+        "id": "l03.p02",
+        "de": "Ich bin Lehrer.",
+        "pt": "Sou professor.",
+        "altPt": [
+          "Eu sou professor."
+        ],
+        "gaps": [
+          "bin"
+        ],
+        "tags": [
+          "sein"
+        ]
+      },
+      {
+        "id": "l03.p03",
+        "de": "Ich bin müde.",
+        "pt": "Estou cansado.",
+        "altPt": [
+          "Eu estou cansado.",
+          "Estou cansada.",
+          "Eu estou cansada."
+        ],
+        "gaps": [
+          "bin"
+        ],
+        "tags": [
+          "sein"
+        ]
+      },
+      {
+        "id": "l03.p04",
+        "de": "Ich habe Hunger.",
+        "pt": "Estou com fome.",
+        "altPt": [
+          "Eu estou com fome.",
+          "Tenho fome."
+        ],
+        "gaps": [
+          "habe",
+          "Hunger"
+        ],
+        "tags": [
+          "haben",
+          "fome-sede"
+        ]
+      },
+      {
+        "id": "l03.p05",
+        "de": "Ich habe Durst.",
+        "pt": "Estou com sede.",
+        "altPt": [
+          "Eu estou com sede.",
+          "Tenho sede."
+        ],
+        "gaps": [
+          "habe",
+          "Durst"
+        ],
+        "tags": [
+          "haben",
+          "fome-sede"
+        ]
+      },
+      {
+        "id": "l03.p06",
+        "de": "Ich habe Zeit.",
+        "pt": "Tenho tempo.",
+        "altPt": [
+          "Eu tenho tempo."
+        ],
+        "gaps": [
+          "habe"
+        ],
+        "tags": [
+          "haben"
+        ]
+      },
+      {
+        "id": "l03.p07",
+        "de": "Bist du müde?",
+        "pt": "Você está cansado?",
+        "altPt": [
+          "Você está cansada?"
+        ],
+        "gaps": [
+          "Bist"
+        ],
+        "tags": [
+          "sein"
+        ]
+      },
+      {
+        "id": "l03.p08",
+        "de": "Du bist müde.",
+        "pt": "Você está cansado.",
+        "altPt": [
+          "Você está cansada."
+        ],
+        "gaps": [
+          "bist"
+        ],
+        "tags": [
+          "sein"
+        ]
+      },
+      {
+        "id": "l03.p09",
+        "de": "Hast du ein Buch?",
+        "pt": "Você tem um livro?",
+        "gaps": [
+          "Hast",
+          "Buch"
+        ],
+        "tags": [
+          "haben"
+        ]
+      },
+      {
+        "id": "l03.p10",
+        "de": "Du hast ein Buch.",
+        "pt": "Você tem um livro.",
+        "gaps": [
+          "hast"
+        ],
+        "tags": [
+          "haben"
+        ]
+      },
+      {
+        "id": "l03.p11",
+        "de": "Wie alt bist du?",
+        "pt": "Quantos anos você tem?",
+        "gaps": [
+          "alt",
+          "bist"
+        ],
+        "tags": [
+          "sein",
+          "idade"
+        ]
+      },
+      {
+        "id": "l03.p12",
+        "de": "Sehr gut!",
+        "pt": "Muito bom!",
+        "altPt": [
+          "Muito bem!"
+        ],
+        "tags": []
+      },
+      {
+        "id": "l03.p13",
+        "de": "Wir sind Schüler.",
+        "pt": "Nós somos alunos.",
+        "altPt": [
+          "Somos alunos."
+        ],
+        "gaps": [
+          "sind"
+        ],
+        "tags": [
+          "sein"
+        ]
+      },
+      {
+        "id": "l03.p14",
+        "de": "Er ist Lehrer.",
+        "pt": "Ele é professor.",
+        "gaps": [
+          "ist"
+        ],
+        "tags": [
+          "sein"
+        ]
+      },
+      {
+        "id": "l03.p15",
+        "de": "Sie ist müde.",
+        "pt": "Ela está cansada.",
+        "gaps": [
+          "ist"
+        ],
+        "tags": [
+          "sein"
+        ]
+      }
+    ]
+  }
+}

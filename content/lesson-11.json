@@ -1,0 +1,1585 @@
+{
+  "id": "l11",
+  "number": 11,
+  "title": "In der Bäckerei",
+  "subtitle": "Pedir, perguntar o preço e pagar",
+  "navLabel": "Pedir e pagar",
+  "goal": "Ao final desta lição você vai pedir numa padaria ou café com Ich hätte gern, responder ao Sonst noch etwas?, perguntar quanto custa e quanto deu (Was kostet ...? Was macht das?), ler preços em euro e cent e escolher entre levar ou comer ali, dinheiro ou cartão.",
+  "pages": [
+    94,
+    102
+  ],
+  "lesetext": {
+    "intro": "Na Alemanha, a Bäckerei (padaria) costuma ser também um café. Antes de ler, olhe a vitrine e o quadro de bebidas: todos os preços do texto estão ali, e a conta final você pode conferir sozinho. Bäckerei Schulz · Café. Gebäck und Kuchen: die Brezel 1,20 €, das Brötchen 0,60 €, das Croissant 1,80 €, der Berliner 1,50 €, der Käsekuchen 3,40 €, der Apfelkuchen 3,20 € (Kuchen: Preis pro Stück). Getränke: Kaffee 2,40 €, Milchkaffee 3,50 €, Cappuccino 3,20 €, Tee 2,20 €, Kakao 3,00 €. Auch zum Mitnehmen.",
+    "blocks": [
+      {
+        "id": "l11.b1",
+        "sentences": [
+          {
+            "id": "l11.s01",
+            "de": "Es ist Samstag.",
+            "pt": "É sábado.",
+            "notes": [],
+            "tags": []
+          },
+          {
+            "id": "l11.s02",
+            "de": "Anna und Paul sind in der Bäckerei Schulz.",
+            "pt": "Anna e Paul estão na padaria Schulz.",
+            "notes": [
+              {
+                "anchor": "Bäckerei",
+                "term": "die Bäckerei",
+                "text": "padaria"
+              }
+            ],
+            "tags": []
+          },
+          {
+            "id": "l11.s03",
+            "de": "Die Bäckerei hat viel Gebäck: Brezeln, Brötchen, Croissants und Berliner.",
+            "pt": "A padaria tem muitos pães e doces: pretzels, pãezinhos, croissants e sonhos.",
+            "notes": [
+              {
+                "anchor": "Gebäck",
+                "term": "das Gebäck",
+                "text": "pães, doces e salgados de padaria"
+              }
+            ],
+            "tags": [
+              "plural"
+            ]
+          },
+          {
+            "id": "l11.s04",
+            "de": "Sie hat auch Kuchen und Kaffee.",
+            "pt": "Ela também tem bolo e café.",
+            "notes": [],
+            "tags": []
+          },
+          {
+            "id": "l11.s05",
+            "de": "Anna sagt: „Heute bezahle ich. Im Café Sonne hast du bezahlt.“",
+            "pt": "Anna diz: \"Hoje eu pago. No Café Sonne você pagou.\"",
+            "notes": [
+              {
+                "anchor": "bezahle",
+                "term": "bezahlen",
+                "text": "pagar"
+              }
+            ],
+            "tags": []
+          },
+          {
+            "id": "l11.s06",
+            "speaker": "Verkäuferin",
+            "de": "Guten Morgen! Was darf es sein?",
+            "pt": "Bom dia! O que vai ser?",
+            "notes": [
+              {
+                "anchor": "Was darf es sein",
+                "term": "Was darf es sein?",
+                "text": "o que vai ser? (atendente)"
+              }
+            ],
+            "tags": [
+              "atendente"
+            ]
+          },
+          {
+            "id": "l11.s07",
+            "speaker": "Anna",
+            "de": "Guten Morgen! Ich hätte gern zwei Brezeln und ein Croissant.",
+            "pt": "Bom dia! Eu queria dois pretzels e um croissant.",
+            "notes": [
+              {
+                "anchor": "Ich hätte gern",
+                "term": "Ich hätte gern ...",
+                "text": "eu queria ..., eu gostaria de ..."
+              }
+            ],
+            "tags": [
+              "haette-gern",
+              "artigo-pedido"
+            ]
+          },
+          {
+            "id": "l11.s08",
+            "speaker": "Verkäuferin",
+            "de": "Gern. Sonst noch etwas?",
+            "pt": "Claro. Mais alguma coisa?",
+            "notes": [
+              {
+                "anchor": "Sonst noch etwas",
+                "term": "Sonst noch etwas?",
+                "text": "mais alguma coisa?"
+              }
+            ],
+            "tags": [
+              "atendente"
+            ]
+          },
+          {
+            "id": "l11.s09",
+            "speaker": "Anna",
+            "de": "Ja. Was kostet der Käsekuchen?",
+            "pt": "Sim. Quanto custa a torta de queijo?",
+            "notes": [
+              {
+                "anchor": "Was kostet",
+                "term": "Was kostet ...?",
+                "text": "quanto custa ...?"
+              }
+            ],
+            "tags": [
+              "preco"
+            ]
+          },
+          {
+            "id": "l11.s10",
+            "speaker": "Verkäuferin",
+            "de": "Ein Stück kostet drei Euro vierzig.",
+            "pt": "Uma fatia custa três euros e quarenta.",
+            "notes": [],
+            "tags": [
+              "precos-ler"
+            ]
+          },
+          {
+            "id": "l11.s11",
+            "speaker": "Anna",
+            "de": "Dann hätte ich gern ein Stück Käsekuchen. Und einen Milchkaffee, bitte.",
+            "pt": "Então eu queria uma fatia de torta de queijo. E um café com leite, por favor.",
+            "notes": [],
+            "tags": [
+              "haette-gern",
+              "artigo-pedido"
+            ]
+          },
+          {
+            "id": "l11.s12",
+            "speaker": "Verkäuferin",
+            "de": "Zum Mitnehmen oder zum Hieressen?",
+            "pt": "Para levar ou para comer aqui?",
+            "notes": [
+              {
+                "anchor": "Mitnehmen",
+                "term": "zum Mitnehmen",
+                "text": "para levar"
+              },
+              {
+                "anchor": "Hieressen",
+                "term": "zum Hieressen",
+                "text": "para comer aqui"
+              }
+            ],
+            "tags": [
+              "atendente"
+            ]
+          },
+          {
+            "id": "l11.s13",
+            "speaker": "Anna",
+            "de": "Zum Hieressen.",
+            "pt": "Para comer aqui.",
+            "notes": [],
+            "tags": []
+          },
+          {
+            "id": "l11.s14",
+            "speaker": "Verkäuferin",
+            "de": "Möchten Sie Zucker?",
+            "pt": "A senhora quer açúcar?",
+            "notes": [],
+            "tags": [
+              "moechten"
+            ]
+          },
+          {
+            "id": "l11.s15",
+            "speaker": "Anna",
+            "de": "Nein, ohne Zucker, aber mit viel Milch.",
+            "pt": "Não, sem açúcar, mas com bastante leite.",
+            "notes": [
+              {
+                "anchor": "ohne",
+                "term": "ohne / mit",
+                "text": "sem / com"
+              }
+            ],
+            "tags": []
+          },
+          {
+            "id": "l11.s16",
+            "speaker": "Paul",
+            "de": "Und ich hätte gern einen Kaffee, schwarz. Und einen Berliner!",
+            "pt": "E eu queria um café puro. E um sonho!",
+            "notes": [
+              {
+                "anchor": "schwarz",
+                "term": "schwarz",
+                "text": "aqui: café puro, sem leite"
+              }
+            ],
+            "tags": [
+              "haette-gern",
+              "artigo-pedido"
+            ]
+          },
+          {
+            "id": "l11.s17",
+            "speaker": "Verkäuferin",
+            "de": "Ist das alles?",
+            "pt": "É só isso?",
+            "notes": [
+              {
+                "anchor": "Ist das alles",
+                "term": "Ist das alles?",
+                "text": "é só isso?"
+              }
+            ],
+            "tags": [
+              "atendente"
+            ]
+          },
+          {
+            "id": "l11.s18",
+            "speaker": "Anna",
+            "de": "Ja, das ist alles. Was macht das?",
+            "pt": "Sim, é só isso. Quanto deu?",
+            "notes": [
+              {
+                "anchor": "Was macht das",
+                "term": "Was macht das?",
+                "text": "quanto deu? (o total)"
+              }
+            ],
+            "tags": [
+              "preco"
+            ]
+          },
+          {
+            "id": "l11.s19",
+            "speaker": "Verkäuferin",
+            "de": "Das macht zusammen fünfzehn Euro. Bar oder mit Karte?",
+            "pt": "Deu quinze euros no total. Dinheiro ou cartão?",
+            "notes": [
+              {
+                "anchor": "zusammen",
+                "term": "zusammen",
+                "text": "no total, junto"
+              },
+              {
+                "anchor": "Bar",
+                "term": "bar",
+                "text": "em dinheiro"
+              }
+            ],
+            "tags": [
+              "preco",
+              "atendente"
+            ]
+          },
+          {
+            "id": "l11.s20",
+            "speaker": "Anna",
+            "de": "Mit Karte, bitte.",
+            "pt": "No cartão, por favor.",
+            "notes": [
+              {
+                "anchor": "Mit Karte",
+                "term": "mit Karte",
+                "text": "no cartão"
+              }
+            ],
+            "tags": []
+          },
+          {
+            "id": "l11.s21",
+            "speaker": "Verkäuferin",
+            "de": "Danke schön! Guten Appetit!",
+            "pt": "Muito obrigada! Bom apetite!",
+            "notes": [
+              {
+                "anchor": "Guten Appetit",
+                "term": "Guten Appetit!",
+                "text": "bom apetite!"
+              }
+            ],
+            "tags": []
+          }
+        ],
+        "heading": "9 Uhr · Samstagmorgen"
+      },
+      {
+        "id": "l11.b2",
+        "sentences": [
+          {
+            "id": "l11.s22",
+            "de": "Paul isst den Berliner.",
+            "pt": "Paul come o sonho.",
+            "notes": [
+              {
+                "anchor": "isst",
+                "term": "essen",
+                "text": "comer: er isst"
+              }
+            ],
+            "tags": []
+          },
+          {
+            "id": "l11.s23",
+            "de": "„Der Berliner ist sehr gut!“, sagt er.",
+            "pt": "\"O sonho está muito bom!\", ele diz.",
+            "notes": [],
+            "tags": []
+          },
+          {
+            "id": "l11.s24",
+            "de": "Anna lacht: „Hier in Berlin sagt man nicht Berliner, man sagt Pfannkuchen!“",
+            "pt": "Anna ri: \"Aqui em Berlim não se diz Berliner, se diz Pfannkuchen!\"",
+            "practice": false,
+            "notes": [
+              {
+                "anchor": "Pfannkuchen",
+                "term": "der Pfannkuchen",
+                "text": "nome do sonho (Berliner) em Berlim"
+              }
+            ],
+            "tags": []
+          },
+          {
+            "id": "l11.s25",
+            "de": "Der Käsekuchen ist auch gut, und der Milchkaffee ist heiß.",
+            "pt": "A torta de queijo também está boa, e o café com leite está quente.",
+            "notes": [
+              {
+                "anchor": "heiß",
+                "term": "heiß",
+                "text": "quente"
+              }
+            ],
+            "tags": []
+          },
+          {
+            "id": "l11.s26",
+            "de": "Anna und Paul essen und trinken.",
+            "pt": "Anna e Paul comem e bebem.",
+            "notes": [],
+            "tags": []
+          },
+          {
+            "id": "l11.s27",
+            "de": "Das Frühstück ist perfekt.",
+            "pt": "O café da manhã está perfeito.",
+            "notes": [
+              {
+                "anchor": "Frühstück",
+                "term": "das Frühstück",
+                "text": "café da manhã"
+              }
+            ],
+            "tags": []
+          }
+        ],
+        "heading": "9 Uhr 15 · Am Tisch"
+      }
+    ]
+  },
+  "vocabulary": {
+    "intro": "Na padaria, quase tudo que você aponta é um substantivo com artigo: é o artigo que decide se você diz einen, eine ou ein.",
+    "groups": [
+      {
+        "id": "substantivos",
+        "kind": "entries",
+        "title": "Substantivos",
+        "subtitle": "com artigo, pronúncia e plural",
+        "entries": [
+          {
+            "id": "v.kaffee-l11",
+            "de": "Kaffee",
+            "article": "der",
+            "plural": "Kaffees",
+            "pos": "noun",
+            "pronunciation": "[káfe]",
+            "pt": "café (bebida)",
+            "lessons": [
+              "l11"
+            ]
+          },
+          {
+            "id": "v.milchkaffee",
+            "de": "Milchkaffee",
+            "article": "der",
+            "plural": "Milchkaffees",
+            "pos": "noun",
+            "pronunciation": "[mílchkafe]",
+            "pt": "café com leite",
+            "lessons": [
+              "l11"
+            ]
+          },
+          {
+            "id": "v.milch-l11",
+            "de": "Milch",
+            "article": "die",
+            "pos": "noun",
+            "pronunciation": "[milch]",
+            "pt": "leite",
+            "lessons": [
+              "l11"
+            ]
+          },
+          {
+            "id": "v.zucker-l11",
+            "de": "Zucker",
+            "article": "der",
+            "pos": "noun",
+            "pronunciation": "[tsúka]",
+            "pt": "açúcar",
+            "lessons": [
+              "l11"
+            ]
+          },
+          {
+            "id": "v.kakao",
+            "de": "Kakao",
+            "article": "der",
+            "plural": "Kakaos",
+            "pos": "noun",
+            "pronunciation": "[kakáu]",
+            "pt": "chocolate quente",
+            "lessons": [
+              "l11"
+            ]
+          },
+          {
+            "id": "v.gebaeck",
+            "de": "Gebäck",
+            "article": "das",
+            "pos": "noun",
+            "pronunciation": "[guebék]",
+            "pt": "pães e doces de padaria",
+            "lessons": [
+              "l11"
+            ]
+          },
+          {
+            "id": "v.brezel",
+            "de": "Brezel",
+            "article": "die",
+            "plural": "Brezeln",
+            "pos": "noun",
+            "pronunciation": "[brêtsel]",
+            "pt": "pretzel",
+            "lessons": [
+              "l11"
+            ]
+          },
+          {
+            "id": "v.broetchen",
+            "de": "Brötchen",
+            "article": "das",
+            "plural": "Brötchen",
+            "pos": "noun",
+            "pronunciation": "[brötchen]",
+            "pt": "pãozinho",
+            "lessons": [
+              "l11"
+            ]
+          },
+          {
+            "id": "v.croissant",
+            "de": "Croissant",
+            "article": "das",
+            "pos": "noun",
+            "pronunciation": "[kroassã]",
+            "pt": "croissant",
+            "lessons": [
+              "l11"
+            ]
+          },
+          {
+            "id": "v.berliner",
+            "de": "Berliner",
+            "article": "der",
+            "pos": "noun",
+            "pronunciation": "[berlína]",
+            "pt": "sonho",
+            "lessons": [
+              "l11"
+            ]
+          },
+          {
+            "id": "v.kuchen-l11",
+            "de": "Kuchen",
+            "article": "der",
+            "plural": "Kuchen",
+            "pos": "noun",
+            "pronunciation": "[kúrren]",
+            "pt": "bolo, torta",
+            "lessons": [
+              "l11"
+            ]
+          },
+          {
+            "id": "v.stueck-l11",
+            "de": "Stück",
+            "article": "das",
+            "plural": "Stücke",
+            "pos": "noun",
+            "pronunciation": "[chtük]",
+            "pt": "pedaço, fatia",
+            "lessons": [
+              "l11"
+            ]
+          },
+          {
+            "id": "v.baeckerei",
+            "de": "Bäckerei",
+            "article": "die",
+            "plural": "Bäckereien",
+            "pos": "noun",
+            "pronunciation": "[bekerái]",
+            "pt": "padaria",
+            "lessons": [
+              "l11"
+            ]
+          },
+          {
+            "id": "v.verkaeuferin",
+            "de": "Verkäuferin",
+            "article": "die",
+            "plural": "Verkäuferinnen",
+            "pos": "noun",
+            "pronunciation": "[ferkóiferin]",
+            "pt": "vendedora",
+            "lessons": [
+              "l11"
+            ]
+          },
+          {
+            "id": "v.euro-l11",
+            "de": "Euro",
+            "article": "der",
+            "plural": "Euros",
+            "pos": "noun",
+            "pronunciation": "[óiro]",
+            "pt": "euro",
+            "lessons": [
+              "l11"
+            ]
+          },
+          {
+            "id": "v.cent",
+            "de": "Cent",
+            "article": "der",
+            "plural": "Cent",
+            "pos": "noun",
+            "pronunciation": "[sent]",
+            "pt": "centavo",
+            "lessons": [
+              "l11"
+            ]
+          },
+          {
+            "id": "v.karte",
+            "de": "Karte",
+            "article": "die",
+            "plural": "Karten",
+            "pos": "noun",
+            "pronunciation": "[kárte]",
+            "pt": "cartão",
+            "lessons": [
+              "l11"
+            ]
+          },
+          {
+            "id": "v.fruehstueck",
+            "de": "Frühstück",
+            "article": "das",
+            "plural": "Frühstücke",
+            "pos": "noun",
+            "pronunciation": "[frühchtük]",
+            "pt": "café da manhã",
+            "lessons": [
+              "l11"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "o-atendente-diz",
+        "kind": "entries",
+        "title": "O atendente diz",
+        "entries": [
+          {
+            "id": "v.was-darf-es-sein-was-bekommen-sie",
+            "de": "Was darf es sein? / Was bekommen Sie?",
+            "pos": "phrase",
+            "pronunciation": "[vas darf es záin / vas bekómen zi]",
+            "pt": "O que vai ser? / O que o senhor vai querer?",
+            "lessons": [
+              "l11"
+            ]
+          },
+          {
+            "id": "v.sonst-noch-etwas-l11",
+            "de": "Sonst noch etwas?",
+            "pos": "phrase",
+            "pronunciation": "[zonst norr étvas]",
+            "pt": "Mais alguma coisa?",
+            "lessons": [
+              "l11"
+            ]
+          },
+          {
+            "id": "v.ist-das-alles",
+            "de": "Ist das alles?",
+            "pos": "phrase",
+            "pronunciation": "[ist das áles]",
+            "pt": "É só isso?",
+            "lessons": [
+              "l11"
+            ]
+          },
+          {
+            "id": "v.zum-mitnehmen-oder-zum-hieressen",
+            "de": "Zum Mitnehmen oder zum Hieressen?",
+            "pos": "phrase",
+            "pronunciation": "[tsum mítnêmen ôda tsum híaessen]",
+            "pt": "Para levar ou para comer aqui?",
+            "lessons": [
+              "l11"
+            ]
+          },
+          {
+            "id": "v.bar-oder-mit-karte",
+            "de": "Bar oder mit Karte?",
+            "pos": "phrase",
+            "pronunciation": "[bar ôda mit kárte]",
+            "pt": "Dinheiro ou cartão?",
+            "lessons": [
+              "l11"
+            ]
+          },
+          {
+            "id": "v.das-macht-euro",
+            "de": "Das macht ... Euro.",
+            "pos": "phrase",
+            "pronunciation": "[das marrt ... óiro]",
+            "pt": "Deu ... euros.",
+            "lessons": [
+              "l11"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "voce-diz",
+        "kind": "entries",
+        "title": "Você diz",
+        "entries": [
+          {
+            "id": "v.ich-haette-gern-l11",
+            "de": "Ich hätte gern ...",
+            "pos": "phrase",
+            "pronunciation": "[ich héte guérn]",
+            "pt": "Eu queria ...",
+            "lessons": [
+              "l11"
+            ]
+          },
+          {
+            "id": "v.ich-nehme",
+            "de": "Ich nehme ...",
+            "pos": "phrase",
+            "pronunciation": "[ich nême]",
+            "pt": "Vou querer ... / Vou levar ...",
+            "lessons": [
+              "l11"
+            ]
+          },
+          {
+            "id": "v.was-kostet-was-kosten",
+            "de": "Was kostet ...? / Was kosten ...?",
+            "pos": "phrase",
+            "pronunciation": "[vas kóstet / vas kósten]",
+            "pt": "Quanto custa ...? / Quanto custam ...?",
+            "lessons": [
+              "l11"
+            ]
+          },
+          {
+            "id": "v.was-macht-das",
+            "de": "Was macht das?",
+            "pos": "phrase",
+            "pronunciation": "[vas marrt das]",
+            "pt": "Quanto deu?",
+            "lessons": [
+              "l11"
+            ]
+          },
+          {
+            "id": "v.ja-bitte-nein-danke-das-ist-alles",
+            "de": "Ja, bitte. / Nein, danke, das ist alles.",
+            "pos": "phrase",
+            "pronunciation": "[iá bíte / náin dánke das ist áles]",
+            "pt": "Sim, por favor. / Não, obrigado, é só isso.",
+            "lessons": [
+              "l11"
+            ]
+          },
+          {
+            "id": "v.mit-milch-ohne-zucker",
+            "de": "mit Milch / ohne Zucker",
+            "pos": "phrase",
+            "pronunciation": "[mit milch / ône tsúka]",
+            "pt": "com leite / sem açúcar",
+            "lessons": [
+              "l11"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "sons",
+        "kind": "sounds",
+        "title": "Sons novos desta lição",
+        "sounds": [
+          {
+            "letters": "ä",
+            "text": "soa [é]: hätte [héte], Gebäck [guebék], Bäckerei"
+          },
+          {
+            "letters": "ck",
+            "text": "soa [k] e deixa a vogal curta: Gebäck, Bäckerei"
+          },
+          {
+            "letters": "Kaffee",
+            "text": "acento no começo: [KÁ-fe]; o Café, lugar, é [ka-FÊ]"
+          },
+          {
+            "letters": "Croissant",
+            "text": "pronúncia francesa: [kroa-SSÃ]"
+          }
+        ]
+      }
+    ]
+  },
+  "grammar": {
+    "intro": "Quatro peças para sair da padaria com o que queria: como pedir, o artigo depois do pedido, como perguntar o preço e como ler o preço que ouvir.",
+    "sections": [
+      {
+        "id": "tres-jeitos-de-pedir",
+        "title": "Três jeitos de pedir",
+        "blocks": [
+          {
+            "type": "table",
+            "columns": [
+              "Forma",
+              "Tom",
+              "Exemplo"
+            ],
+            "rows": [
+              [
+                "Ich hätte gern ...",
+                "o mais comum no balcão; educado e natural",
+                "Ich hätte gern zwei Brezeln."
+              ],
+              [
+                "Ich möchte ...",
+                "educado, serve em qualquer lugar (lição 9)",
+                "Ich möchte einen Kaffee."
+              ],
+              [
+                "Ich nehme ...",
+                "depois de escolher: \"vou querer\"",
+                "Ich nehme den Käsekuchen."
+              ]
+            ],
+            "germanColumns": [
+              2
+            ]
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Pessoa",
+              "hätte gern",
+              "Português"
+            ],
+            "rows": [
+              [
+                "ich",
+                "hätte gern",
+                "eu queria"
+              ],
+              [
+                "du",
+                "hätt[[est]] gern",
+                "você queria"
+              ],
+              [
+                "er · sie · es",
+                "hätte gern",
+                "ele / ela queria"
+              ],
+              [
+                "wir",
+                "hätt[[en]] gern",
+                "nós queríamos"
+              ],
+              [
+                "ihr",
+                "hätt[[et]] gern",
+                "vocês queriam"
+              ],
+              [
+                "sie · Sie",
+                "hätt[[en]] gern",
+                "eles queriam / o senhor queria"
+              ]
+            ],
+            "germanColumns": [
+              1
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "important",
+            "paragraphs": [
+              "**hätte vem de haben.** É o \"teria\" de \"ter\": Ich hätte gern é literalmente \"eu teria com gosto\". Não precisa analisar, use como bloco. Na pergunta, o verbo vai para a frente: Was hätten Sie gern?"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "artigo-depois-do-pedido",
+        "title": "O artigo depois do pedido",
+        "blocks": [
+          {
+            "type": "table",
+            "columns": [
+              "Artigo",
+              "Ich hätte gern ...",
+              "Repare"
+            ],
+            "rows": [
+              [
+                "der Kaffee, Berliner",
+                "ein[[en]] Kaffee, ein[[en]] Berliner",
+                "só o masculino muda: einen"
+              ],
+              [
+                "die Brezel",
+                "eine Brezel",
+                "igual"
+              ],
+              [
+                "das Croissant, Stück",
+                "ein Croissant, ein Stück Kuchen",
+                "igual; ein Stück + o bolo, sem \"de\""
+              ],
+              [
+                "die Brezeln (pl.)",
+                "zwei Brezeln, drei Brötchen",
+                "plural: número + palavra, sem artigo"
+              ]
+            ],
+            "germanColumns": [
+              1
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "tip",
+            "paragraphs": [
+              "É a mesma regra do haben, do möchte e do kein (lições 5, 8 e 9): depois de pedir, ter ou querer, o masculino ganha -en. Por isso Paul pede einen Kaffee e einen Berliner."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "quanto-custa",
+        "title": "Quanto custa? Quanto deu?",
+        "blocks": [
+          {
+            "type": "table",
+            "columns": [
+              "Pergunta",
+              "Para"
+            ],
+            "rows": [
+              [
+                "Was kostet der Kuchen?",
+                "o preço de uma coisa (kostet)"
+              ],
+              [
+                "Was kosten die Brezeln?",
+                "o preço de várias (kosten)"
+              ],
+              [
+                "Wie viel kostet das?",
+                "o mesmo, outro jeito"
+              ],
+              [
+                "Was macht das?",
+                "o total da conta"
+              ]
+            ],
+            "germanColumns": [
+              0
+            ]
+          },
+          {
+            "type": "text",
+            "rich": "**A resposta:** Das kostet ... para o preço, Das macht ... para o total. A conta (Kassenbon) é a da Anna: 2 Brezeln 2,40; 1 Croissant 1,80; 1 Stück Käsekuchen 3,40; 1 Milchkaffee 3,50; 1 Kaffee 2,40; 1 Berliner 1,50. Das macht 15,00 €: Das macht fünfzehn Euro."
+          }
+        ]
+      },
+      {
+        "id": "ler-precos",
+        "title": "Ler preços: a vírgula separa euro de cent",
+        "blocks": [
+          {
+            "type": "table",
+            "columns": [
+              "Preço",
+              "Diz-se"
+            ],
+            "rows": [
+              [
+                "0,60 €",
+                "sechzig Cent"
+              ],
+              [
+                "1,00 €",
+                "ein Euro"
+              ],
+              [
+                "1,20 €",
+                "ein Euro zwanzig"
+              ],
+              [
+                "2,05 €",
+                "zwei Euro fünf"
+              ],
+              [
+                "3,40 €",
+                "drei Euro vierzig"
+              ],
+              [
+                "3,50 €",
+                "drei Euro fünfzig"
+              ],
+              [
+                "12,95 €",
+                "zwölf Euro fünfundneunzig"
+              ],
+              [
+                "15,00 €",
+                "fünfzehn Euro"
+              ]
+            ],
+            "germanColumns": [
+              1
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "important",
+            "paragraphs": [
+              "**A palavra Cent some.** Diz-se drei Euro vierzig, sem \"e\" e sem \"centavos\". Só abaixo de um euro aparece: sechzig Cent. E Euro não vai para o plural depois de número: fünfzehn Euro."
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "tip",
+            "paragraphs": [
+              "**Kaffee und Kuchen.** Na Alemanha, café com bolo à tarde, por volta das 15h, é quase uma refeição. Se alguém convidar zu Kaffee und Kuchen, é esse lanche."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "l11.A",
+      "letter": "A",
+      "title": "Preise lesen",
+      "instruction": "Escreva o preço por extenso",
+      "kind": "write",
+      "tags": [
+        "precos-ler"
+      ],
+      "items": [
+        {
+          "id": "l11.A.1",
+          "prompt": "1,50 €",
+          "answers": [
+            [
+              "ein Euro fünfzig"
+            ]
+          ]
+        },
+        {
+          "id": "l11.A.2",
+          "prompt": "0,90 €",
+          "answers": [
+            [
+              "neunzig Cent"
+            ]
+          ]
+        },
+        {
+          "id": "l11.A.3",
+          "prompt": "3,20 €",
+          "answers": [
+            [
+              "drei Euro zwanzig"
+            ]
+          ]
+        },
+        {
+          "id": "l11.A.4",
+          "prompt": "2,40 €",
+          "answers": [
+            [
+              "zwei Euro vierzig"
+            ]
+          ]
+        },
+        {
+          "id": "l11.A.5",
+          "prompt": "10,75 €",
+          "answers": [
+            [
+              "zehn Euro fünfundsiebzig"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l11.B",
+      "letter": "B",
+      "title": "Ordnen",
+      "instruction": "Numere o diálogo de 1 a 6",
+      "kind": "order",
+      "tags": [
+        "atendente"
+      ],
+      "items": [
+        {
+          "id": "l11.B.1",
+          "prompt": "Ja, das ist alles. Was macht das?",
+          "answers": [
+            [
+              "4"
+            ]
+          ]
+        },
+        {
+          "id": "l11.B.2",
+          "prompt": "Guten Morgen! Was darf es sein?",
+          "answers": [
+            [
+              "1"
+            ]
+          ]
+        },
+        {
+          "id": "l11.B.3",
+          "prompt": "Mit Karte, bitte.",
+          "answers": [
+            [
+              "6"
+            ]
+          ]
+        },
+        {
+          "id": "l11.B.4",
+          "prompt": "Ich hätte gern ein Brötchen.",
+          "answers": [
+            [
+              "2"
+            ]
+          ]
+        },
+        {
+          "id": "l11.B.5",
+          "prompt": "Das macht sechzig Cent. Bar oder mit Karte?",
+          "answers": [
+            [
+              "5"
+            ]
+          ]
+        },
+        {
+          "id": "l11.B.6",
+          "prompt": "Sonst noch etwas?",
+          "answers": [
+            [
+              "3"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l11.C",
+      "letter": "C",
+      "title": "hätte gern",
+      "instruction": "Complete",
+      "kind": "fill",
+      "tags": [
+        "haette-gern"
+      ],
+      "items": [
+        {
+          "id": "l11.C.1",
+          "prompt": "Ich ___ gern einen Tee.",
+          "answers": [
+            [
+              "hätte"
+            ]
+          ]
+        },
+        {
+          "id": "l11.C.2",
+          "prompt": "Was ___ du gern?",
+          "answers": [
+            [
+              "hättest"
+            ]
+          ]
+        },
+        {
+          "id": "l11.C.3",
+          "prompt": "Paul ___ gern einen Berliner.",
+          "answers": [
+            [
+              "hätte"
+            ]
+          ]
+        },
+        {
+          "id": "l11.C.4",
+          "prompt": "Wir ___ gern zwei Stück Kuchen.",
+          "answers": [
+            [
+              "hätten"
+            ]
+          ]
+        },
+        {
+          "id": "l11.C.5",
+          "prompt": "Was ___ Sie gern?",
+          "answers": [
+            [
+              "hätten"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l11.D",
+      "letter": "D",
+      "title": "einen, eine, ein",
+      "instruction": "Ich hätte gern ...",
+      "kind": "fill",
+      "tags": [
+        "artigo-pedido"
+      ],
+      "items": [
+        {
+          "id": "l11.D.1",
+          "prompt": "... ___ Milchkaffee. (der)",
+          "answers": [
+            [
+              "einen"
+            ]
+          ]
+        },
+        {
+          "id": "l11.D.2",
+          "prompt": "... ___ Brezel. (die)",
+          "answers": [
+            [
+              "eine"
+            ]
+          ]
+        },
+        {
+          "id": "l11.D.3",
+          "prompt": "... ___ Croissant. (das)",
+          "answers": [
+            [
+              "ein"
+            ]
+          ]
+        },
+        {
+          "id": "l11.D.4",
+          "prompt": "... ___ Kakao. (der)",
+          "answers": [
+            [
+              "einen"
+            ]
+          ]
+        },
+        {
+          "id": "l11.D.5",
+          "prompt": "... ___ Stück Apfelkuchen. (das)",
+          "answers": [
+            [
+              "ein"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l11.E",
+      "letter": "E",
+      "title": "Was macht das?",
+      "instruction": "Use os preços da vitrine",
+      "kind": "write",
+      "tags": [
+        "preco",
+        "precos-ler"
+      ],
+      "items": [
+        {
+          "id": "l11.E.1",
+          "prompt": "Ein Kaffee und eine Brezel:",
+          "answers": [
+            [
+              "3,60 €",
+              "3,60",
+              "drei Euro sechzig"
+            ]
+          ]
+        },
+        {
+          "id": "l11.E.2",
+          "prompt": "Zwei Brötchen und ein Tee:",
+          "answers": [
+            [
+              "3,40 €",
+              "3,40",
+              "drei Euro vierzig"
+            ]
+          ]
+        },
+        {
+          "id": "l11.E.3",
+          "prompt": "Ein Cappuccino und ein Croissant:",
+          "answers": [
+            [
+              "5,00 €",
+              "5,00",
+              "5 €",
+              "fünf Euro"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l11.F",
+      "letter": "F",
+      "title": "Richtig / falsch",
+      "instruction": "Sobre o texto",
+      "kind": "truefalse",
+      "tags": [],
+      "items": [
+        {
+          "id": "l11.F.1",
+          "prompt": "Heute bezahlt Paul.",
+          "answers": [
+            [
+              "F"
+            ]
+          ],
+          "ref": "l11.s05"
+        },
+        {
+          "id": "l11.F.2",
+          "prompt": "Anna möchte Zucker.",
+          "answers": [
+            [
+              "F"
+            ]
+          ],
+          "ref": "l11.s15"
+        },
+        {
+          "id": "l11.F.3",
+          "prompt": "Ein Stück Käsekuchen kostet 3,40 €.",
+          "answers": [
+            [
+              "R"
+            ]
+          ],
+          "ref": "l11.s10"
+        },
+        {
+          "id": "l11.F.4",
+          "prompt": "Anna und Paul essen in der Bäckerei.",
+          "answers": [
+            [
+              "R"
+            ]
+          ],
+          "ref": "l11.s13"
+        },
+        {
+          "id": "l11.F.5",
+          "prompt": "Anna bezahlt bar.",
+          "answers": [
+            [
+              "F"
+            ]
+          ],
+          "ref": "l11.s20"
+        }
+      ]
+    }
+  ],
+  "verbs": {
+    "tables": [
+      {
+        "id": "l11.k.haette-gern",
+        "infinitive": "hätte gern",
+        "pt": "eu queria, eu gostaria de (de haben)",
+        "kind": "irregular",
+        "note": "**hätte vem de haben.** É o \"teria\" de \"ter\". Na pergunta, o verbo vai para a frente: Was hätten Sie gern?",
+        "tenses": [
+          {
+            "id": "konjunktiv-ii",
+            "label": "Konjunktiv II",
+            "forms": [
+              "hätte gern",
+              "hätt[[est]] gern",
+              "hätte gern",
+              "hätt[[en]] gern",
+              "hätt[[et]] gern",
+              "hätt[[en]] gern"
+            ]
+          }
+        ],
+        "examples": [
+          {
+            "de": "Ich hätte gern zwei Brezeln.",
+            "pt": "Eu queria dois pretzels."
+          },
+          {
+            "de": "Was hätten Sie gern?"
+          }
+        ],
+        "tags": [
+          "haette-gern"
+        ]
+      },
+      {
+        "id": "l11.k.kosten",
+        "infinitive": "kosten",
+        "pt": "custa / custam",
+        "kind": "regular",
+        "note": "**Was kostet** der Kuchen? o preço de uma coisa. **Was kosten** die Brezeln? o preço de várias.",
+        "tenses": [
+          {
+            "id": "praesens",
+            "label": "Präsens",
+            "forms": [
+              "",
+              "",
+              "kost[[et]]",
+              "",
+              "",
+              "kost[[en]]"
+            ]
+          }
+        ],
+        "examples": [
+          {
+            "de": "Was kostet der Käsekuchen?",
+            "pt": "Quanto custa a torta de queijo?"
+          },
+          {
+            "de": "Ein Stück kostet drei Euro vierzig.",
+            "pt": "Uma fatia custa três euros e quarenta."
+          }
+        ],
+        "tags": [
+          "preco"
+        ]
+      }
+    ]
+  },
+  "practice": {
+    "sentences": [
+      {
+        "id": "l11.p01",
+        "de": "Ich hätte gern zwei Brezeln.",
+        "pt": "Eu queria dois pretzels.",
+        "gaps": [
+          "hätte",
+          "gern"
+        ],
+        "tags": [
+          "haette-gern"
+        ]
+      },
+      {
+        "id": "l11.p02",
+        "de": "Ich möchte einen Kaffee.",
+        "pt": "Eu queria um café.",
+        "gaps": [
+          "einen"
+        ],
+        "tags": [
+          "moechten",
+          "artigo-pedido"
+        ]
+      },
+      {
+        "id": "l11.p03",
+        "de": "Ich nehme den Käsekuchen.",
+        "pt": "Vou querer a torta de queijo.",
+        "gaps": [
+          "nehme"
+        ],
+        "tags": [
+          "haette-gern"
+        ]
+      },
+      {
+        "id": "l11.p04",
+        "de": "Ich hätte gern einen Berliner.",
+        "pt": "Eu queria um sonho.",
+        "gaps": [
+          "einen"
+        ],
+        "tags": [
+          "haette-gern",
+          "artigo-pedido"
+        ]
+      },
+      {
+        "id": "l11.p05",
+        "de": "Ich hätte gern eine Brezel.",
+        "pt": "Eu queria um pretzel.",
+        "gaps": [
+          "eine"
+        ],
+        "tags": [
+          "haette-gern",
+          "artigo-pedido"
+        ]
+      },
+      {
+        "id": "l11.p06",
+        "de": "Ich hätte gern ein Croissant.",
+        "pt": "Eu queria um croissant.",
+        "gaps": [
+          "ein"
+        ],
+        "tags": [
+          "haette-gern",
+          "artigo-pedido"
+        ]
+      },
+      {
+        "id": "l11.p07",
+        "de": "Ich hätte gern ein Stück Kuchen.",
+        "pt": "Eu queria uma fatia de bolo.",
+        "gaps": [
+          "Stück"
+        ],
+        "tags": [
+          "haette-gern",
+          "artigo-pedido"
+        ]
+      },
+      {
+        "id": "l11.p08",
+        "de": "Was kostet der Kuchen?",
+        "pt": "Quanto custa o bolo?",
+        "gaps": [
+          "kostet"
+        ],
+        "tags": [
+          "preco"
+        ]
+      },
+      {
+        "id": "l11.p09",
+        "de": "Was kosten die Brezeln?",
+        "pt": "Quanto custam os pretzels?",
+        "gaps": [
+          "kosten"
+        ],
+        "tags": [
+          "preco"
+        ]
+      },
+      {
+        "id": "l11.p10",
+        "de": "Wie viel kostet das?",
+        "pt": "Quanto custa?",
+        "gaps": [
+          "kostet"
+        ],
+        "tags": [
+          "preco"
+        ]
+      },
+      {
+        "id": "l11.p11",
+        "de": "Das macht fünfzehn Euro.",
+        "pt": "Deu quinze euros.",
+        "gaps": [
+          "macht"
+        ],
+        "tags": [
+          "preco",
+          "precos-ler"
+        ]
+      },
+      {
+        "id": "l11.p12",
+        "de": "Was hätten Sie gern?",
+        "pt": "O que o senhor vai querer?",
+        "gaps": [
+          "hätten"
+        ],
+        "tags": [
+          "haette-gern"
+        ]
+      },
+      {
+        "id": "l11.p13",
+        "de": "mit Milch, ohne Zucker",
+        "pt": "com leite, sem açúcar",
+        "gaps": [
+          "mit",
+          "ohne"
+        ],
+        "tags": []
+      },
+      {
+        "id": "l11.p14",
+        "de": "Zum Mitnehmen, bitte.",
+        "pt": "Para levar, por favor.",
+        "tags": [
+          "atendente"
+        ]
+      }
+    ]
+  }
+}

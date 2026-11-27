@@ -1,0 +1,1696 @@
+{
+  "id": "l09",
+  "number": 9,
+  "title": "Mögen und möchten",
+  "subtitle": "Gostar, querer e pedir",
+  "navLabel": "Gostar e querer",
+  "goal": "Ao final desta lição você vai dizer do que gosta e do que não gosta, pedir educadamente num café, entender a diferença entre mögen, möchten, wollen e gern, e pagar a conta.",
+  "pages": [
+    74,
+    83
+  ],
+  "lesetext": {
+    "intro": "Atenção: mögen quer dizer gostar. O \"querer\" educado é möchte, que vem do próprio mögen; o querer direto é wollen. O texto mostra os três em ação, primeiro numa tabela de gostos, depois num café e no fim em casa, com o Max. Na tabela: Paul mag Kaffee und Kuchen; Anna mag Tee, Eis und Kuchen; Lena und Max mögen Eis und Kuchen.",
+    "blocks": [
+      {
+        "id": "l09.b1",
+        "sentences": [
+          {
+            "id": "l09.s01",
+            "de": "Paul mag Kaffee, aber er mag keinen Tee und kein Eis.",
+            "pt": "Paul gosta de café, mas não gosta de chá nem de sorvete.",
+            "notes": [
+              {
+                "anchor": "mag",
+                "term": "mag / mögen",
+                "text": "gosta / gostam"
+              },
+              {
+                "anchor": "keinen Tee",
+                "term": "keinen Tee",
+                "text": "nenhum chá: não gosta de chá"
+              }
+            ],
+            "tags": [
+              "moegen",
+              "kein-depois-moegen"
+            ]
+          },
+          {
+            "id": "l09.s02",
+            "de": "Anna mag keinen Kaffee, aber sie mag Tee und Eis.",
+            "pt": "Anna não gosta de café, mas gosta de chá e de sorvete.",
+            "notes": [],
+            "tags": [
+              "moegen",
+              "kein-depois-moegen"
+            ]
+          },
+          {
+            "id": "l09.s03",
+            "de": "Lena und Max mögen Eis.",
+            "pt": "Lena e Max gostam de sorvete.",
+            "notes": [
+              {
+                "anchor": "mögen",
+                "term": "mag / mögen",
+                "text": "gosta / gostam"
+              }
+            ],
+            "tags": [
+              "moegen"
+            ]
+          },
+          {
+            "id": "l09.s04",
+            "de": "Und Kuchen? Alle mögen Kuchen!",
+            "pt": "E bolo? Todos gostam de bolo!",
+            "notes": [
+              {
+                "anchor": "Alle",
+                "term": "alle",
+                "text": "todos"
+              }
+            ],
+            "tags": [
+              "moegen"
+            ]
+          },
+          {
+            "id": "l09.s05",
+            "de": "Das Herz heißt: Ich mag das.",
+            "pt": "O coração significa: eu gosto disso.",
+            "notes": [
+              {
+                "anchor": "Herz",
+                "term": "das Herz",
+                "text": "coração"
+              }
+            ],
+            "tags": [
+              "moegen"
+            ]
+          },
+          {
+            "id": "l09.s06",
+            "de": "Das Kreuz heißt: Ich mag das nicht.",
+            "pt": "O X significa: eu não gosto disso.",
+            "notes": [
+              {
+                "anchor": "Kreuz",
+                "term": "das Kreuz",
+                "text": "cruz, X"
+              }
+            ],
+            "tags": [
+              "moegen"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "l09.b2",
+        "sentences": [
+          {
+            "id": "l09.s07",
+            "de": "Am Montag sind Paul und Anna im Café Sonne.",
+            "pt": "Na segunda-feira, Paul e Anna estão no Café Sonne.",
+            "notes": [],
+            "tags": [
+              "am-im-um"
+            ]
+          },
+          {
+            "id": "l09.s08",
+            "de": "Die Kellnerin kommt.",
+            "pt": "A garçonete chega.",
+            "notes": [
+              {
+                "anchor": "Kellnerin",
+                "term": "die Kellnerin",
+                "text": "garçonete"
+              }
+            ],
+            "tags": []
+          },
+          {
+            "id": "l09.s09",
+            "speaker": "Kellnerin",
+            "de": "Guten Tag! Was möchten Sie?",
+            "pt": "Boa tarde! O que vocês desejam?",
+            "notes": [
+              {
+                "anchor": "möchten",
+                "term": "möchten",
+                "text": "gostariam, querem (educado)"
+              }
+            ],
+            "tags": [
+              "moechten",
+              "pedir-pagar"
+            ]
+          },
+          {
+            "id": "l09.s10",
+            "speaker": "Anna",
+            "de": "Ich möchte einen Tee, bitte.",
+            "pt": "Eu queria um chá, por favor.",
+            "notes": [
+              {
+                "anchor": "möchte",
+                "term": "möchte",
+                "text": "gostaria, quero (educado)"
+              }
+            ],
+            "tags": [
+              "moechten",
+              "kein-depois-moegen"
+            ]
+          },
+          {
+            "id": "l09.s11",
+            "speaker": "Paul",
+            "de": "Und ich möchte einen Kaffee und ein Stück Apfelkuchen.",
+            "pt": "E eu queria um café e uma fatia de torta de maçã.",
+            "notes": [
+              {
+                "anchor": "Stück",
+                "term": "das Stück",
+                "text": "pedaço, fatia"
+              }
+            ],
+            "tags": [
+              "moechten",
+              "kein-depois-moegen"
+            ]
+          },
+          {
+            "id": "l09.s12",
+            "speaker": "Kellnerin",
+            "de": "Möchten Sie Milch und Zucker?",
+            "pt": "O senhor quer leite e açúcar?",
+            "notes": [
+              {
+                "anchor": "Milch",
+                "term": "die Milch / der Zucker",
+                "text": "leite / açúcar"
+              }
+            ],
+            "tags": [
+              "moechten"
+            ]
+          },
+          {
+            "id": "l09.s13",
+            "speaker": "Paul",
+            "de": "Nur Milch, bitte. Ich mag keinen Zucker.",
+            "pt": "Só leite, por favor. Eu não gosto de açúcar.",
+            "notes": [],
+            "tags": [
+              "moegen",
+              "kein-depois-moegen"
+            ]
+          },
+          {
+            "id": "l09.s14",
+            "speaker": "Anna",
+            "de": "Magst du Apfelkuchen, Paul?",
+            "pt": "Você gosta de torta de maçã, Paul?",
+            "notes": [
+              {
+                "anchor": "Magst du",
+                "term": "magst du?",
+                "text": "você gosta?"
+              }
+            ],
+            "tags": [
+              "moegen"
+            ]
+          },
+          {
+            "id": "l09.s15",
+            "speaker": "Paul",
+            "de": "Ja, sehr! Apfelkuchen ist mein Lieblingskuchen.",
+            "pt": "Sim, muito! Torta de maçã é meu bolo favorito.",
+            "notes": [],
+            "tags": []
+          },
+          {
+            "id": "l09.s16",
+            "speaker": "Kellnerin",
+            "de": "Sonst noch etwas?",
+            "pt": "Mais alguma coisa?",
+            "notes": [
+              {
+                "anchor": "Sonst noch etwas",
+                "term": "Sonst noch etwas?",
+                "text": "mais alguma coisa?"
+              }
+            ],
+            "tags": [
+              "pedir-pagar"
+            ]
+          },
+          {
+            "id": "l09.s17",
+            "speaker": "Anna",
+            "de": "Nein, danke.",
+            "pt": "Não, obrigada.",
+            "notes": [],
+            "tags": []
+          },
+          {
+            "id": "l09.s18",
+            "speaker": "Paul",
+            "de": "Zahlen, bitte!",
+            "pt": "A conta, por favor!",
+            "notes": [
+              {
+                "anchor": "Zahlen",
+                "term": "zahlen",
+                "text": "pagar (a conta)"
+              }
+            ],
+            "tags": [
+              "pedir-pagar"
+            ]
+          },
+          {
+            "id": "l09.s19",
+            "speaker": "Kellnerin",
+            "de": "Zusammen oder getrennt?",
+            "pt": "Junto ou separado?",
+            "notes": [
+              {
+                "anchor": "Zusammen",
+                "term": "zusammen / getrennt",
+                "text": "junto / separado"
+              }
+            ],
+            "tags": [
+              "pedir-pagar"
+            ]
+          },
+          {
+            "id": "l09.s20",
+            "speaker": "Paul",
+            "de": "Zusammen. Ich bezahle!",
+            "pt": "Junto. Eu pago!",
+            "notes": [],
+            "tags": [
+              "pedir-pagar"
+            ]
+          },
+          {
+            "id": "l09.s21",
+            "speaker": "Kellnerin",
+            "de": "Ein Tee, ein Kaffee, ein Apfelkuchen ... Das macht neun Euro.",
+            "pt": "Um chá, um café, uma torta de maçã ... Dá nove euros.",
+            "notes": [
+              {
+                "anchor": "Das macht",
+                "term": "das macht ...",
+                "text": "dá ..., fica ..."
+              }
+            ],
+            "tags": [
+              "pedir-pagar"
+            ]
+          },
+          {
+            "id": "l09.s22",
+            "speaker": "Paul",
+            "de": "Zehn Euro. Stimmt so.",
+            "pt": "Dez euros. Pode ficar com o troco.",
+            "notes": [
+              {
+                "anchor": "Stimmt so",
+                "term": "Stimmt so.",
+                "text": "pode ficar com o troco"
+              }
+            ],
+            "tags": [
+              "pedir-pagar"
+            ]
+          },
+          {
+            "id": "l09.s23",
+            "speaker": "Kellnerin",
+            "de": "Danke schön! Schönen Tag noch!",
+            "pt": "Muito obrigada! Tenham um bom dia!",
+            "notes": [],
+            "tags": []
+          }
+        ],
+        "heading": "Montag, 16 Uhr · Im Café"
+      },
+      {
+        "id": "l09.b3",
+        "sentences": [
+          {
+            "id": "l09.s24",
+            "speaker": "Max",
+            "de": "Mama, ich will Eis!",
+            "pt": "Mãe, eu quero sorvete!",
+            "notes": [
+              {
+                "anchor": "ich will",
+                "term": "ich will",
+                "text": "eu quero (direto, de criança)"
+              }
+            ],
+            "tags": [
+              "wollen",
+              "gostar-querer"
+            ]
+          },
+          {
+            "id": "l09.s25",
+            "speaker": "Maria",
+            "de": "Max, wie sagt man?",
+            "pt": "Max, como é que se diz?",
+            "notes": [
+              {
+                "anchor": "wie sagt man",
+                "term": "Wie sagt man?",
+                "text": "como é que se diz?"
+              }
+            ],
+            "tags": []
+          },
+          {
+            "id": "l09.s26",
+            "speaker": "Max",
+            "de": "Mama, ich möchte bitte ein Eis.",
+            "pt": "Mãe, eu queria um sorvete, por favor.",
+            "notes": [],
+            "tags": [
+              "moechten",
+              "gostar-querer"
+            ]
+          },
+          {
+            "id": "l09.s27",
+            "speaker": "Maria",
+            "de": "So ist es gut! Möchtest du Erdbeereis oder Schokoladeneis?",
+            "pt": "Assim está bom! Você quer sorvete de morango ou de chocolate?",
+            "notes": [
+              {
+                "anchor": "Erdbeereis",
+                "term": "Erdbeere",
+                "text": "morango"
+              }
+            ],
+            "tags": [
+              "moechten"
+            ]
+          },
+          {
+            "id": "l09.s28",
+            "speaker": "Max",
+            "de": "Ich mag beide! Ich möchte Erdbeereis und Schokoladeneis!",
+            "pt": "Eu gosto dos dois! Eu quero de morango e de chocolate!",
+            "notes": [
+              {
+                "anchor": "beide",
+                "term": "beide",
+                "text": "os dois, ambos"
+              }
+            ],
+            "tags": [
+              "moegen",
+              "moechten"
+            ]
+          },
+          {
+            "id": "l09.s29",
+            "speaker": "Maria",
+            "de": "Nein, Max. Nur ein Eis!",
+            "pt": "Não, Max. Só um sorvete!",
+            "notes": [],
+            "tags": []
+          }
+        ],
+        "heading": "18 Uhr · Zu Hause"
+      }
+    ]
+  },
+  "vocabulary": {
+    "intro": "Comidas e bebidas com artigo: depois de möchte e mag, o masculino vira einen ou keinen.",
+    "groups": [
+      {
+        "id": "essen-und-trinken",
+        "kind": "entries",
+        "title": "Essen und Trinken",
+        "subtitle": "comer e beber",
+        "entries": [
+          {
+            "id": "v.kaffee",
+            "de": "Kaffee",
+            "article": "der",
+            "plural": "Kaffees",
+            "pos": "noun",
+            "pronunciation": "[káfe]",
+            "pt": "café",
+            "lessons": [
+              "l09"
+            ]
+          },
+          {
+            "id": "v.tee",
+            "de": "Tee",
+            "article": "der",
+            "plural": "Tees",
+            "pos": "noun",
+            "pronunciation": "[tê]",
+            "pt": "chá",
+            "lessons": [
+              "l09"
+            ]
+          },
+          {
+            "id": "v.wasser",
+            "de": "Wasser",
+            "article": "das",
+            "pos": "noun",
+            "pronunciation": "[vássa]",
+            "pt": "água",
+            "lessons": [
+              "l09"
+            ]
+          },
+          {
+            "id": "v.milch",
+            "de": "Milch",
+            "article": "die",
+            "pos": "noun",
+            "pronunciation": "[milch]",
+            "pt": "leite",
+            "lessons": [
+              "l09"
+            ]
+          },
+          {
+            "id": "v.zucker",
+            "de": "Zucker",
+            "article": "der",
+            "pos": "noun",
+            "pronunciation": "[tsúka]",
+            "pt": "açúcar",
+            "lessons": [
+              "l09"
+            ]
+          },
+          {
+            "id": "v.saft",
+            "de": "Saft",
+            "article": "der",
+            "plural": "Säfte",
+            "pos": "noun",
+            "pronunciation": "[zaft]",
+            "pt": "suco",
+            "lessons": [
+              "l09"
+            ]
+          },
+          {
+            "id": "v.kuchen-l09",
+            "de": "Kuchen",
+            "article": "der",
+            "plural": "Kuchen",
+            "pos": "noun",
+            "pronunciation": "[kúrren]",
+            "pt": "bolo",
+            "lessons": [
+              "l09"
+            ]
+          },
+          {
+            "id": "v.stueck",
+            "de": "Stück",
+            "article": "das",
+            "plural": "Stücke",
+            "pos": "noun",
+            "pronunciation": "[chtük]",
+            "pt": "pedaço",
+            "lessons": [
+              "l09"
+            ]
+          },
+          {
+            "id": "v.eis",
+            "de": "Eis",
+            "article": "das",
+            "pos": "noun",
+            "pronunciation": "[áis]",
+            "pt": "sorvete; gelo",
+            "lessons": [
+              "l09"
+            ]
+          },
+          {
+            "id": "v.schokolade",
+            "de": "Schokolade",
+            "article": "die",
+            "plural": "Schokoladen",
+            "pos": "noun",
+            "pronunciation": "[chokoláde]",
+            "pt": "chocolate",
+            "lessons": [
+              "l09"
+            ]
+          },
+          {
+            "id": "v.brot",
+            "de": "Brot",
+            "article": "das",
+            "plural": "Brote",
+            "pos": "noun",
+            "pronunciation": "[brôt]",
+            "pt": "pão",
+            "lessons": [
+              "l09"
+            ]
+          },
+          {
+            "id": "v.kaese",
+            "de": "Käse",
+            "article": "der",
+            "pos": "noun",
+            "pronunciation": "[kéze]",
+            "pt": "queijo",
+            "lessons": [
+              "l09"
+            ]
+          },
+          {
+            "id": "v.apfel",
+            "de": "Apfel",
+            "article": "der",
+            "plural": "Äpfel",
+            "pos": "noun",
+            "pronunciation": "[ápfel]",
+            "pt": "maçã",
+            "lessons": [
+              "l09"
+            ]
+          },
+          {
+            "id": "v.erdbeere",
+            "de": "Erdbeere",
+            "article": "die",
+            "plural": "Erdbeeren",
+            "pos": "noun",
+            "pronunciation": "[értbere]",
+            "pt": "morango",
+            "lessons": [
+              "l09"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "no-cafe",
+        "kind": "entries",
+        "title": "No café",
+        "entries": [
+          {
+            "id": "v.cafe",
+            "de": "Café",
+            "article": "das",
+            "plural": "Cafés",
+            "pos": "noun",
+            "pronunciation": "[kafê]",
+            "pt": "café (o lugar)",
+            "lessons": [
+              "l09"
+            ]
+          },
+          {
+            "id": "v.speisekarte",
+            "de": "Speisekarte",
+            "article": "die",
+            "plural": "Speisekarten",
+            "pos": "noun",
+            "pronunciation": "[chpáizekarte]",
+            "pt": "cardápio",
+            "lessons": [
+              "l09"
+            ]
+          },
+          {
+            "id": "v.kellner",
+            "de": "Kellner",
+            "article": "der",
+            "plural": "Kellner",
+            "pos": "noun",
+            "pronunciation": "[kéla]",
+            "pt": "garçom",
+            "lessons": [
+              "l09"
+            ]
+          },
+          {
+            "id": "v.kellnerin",
+            "de": "Kellnerin",
+            "article": "die",
+            "plural": "Kellnerinnen",
+            "pos": "noun",
+            "pronunciation": "[kélerin]",
+            "pt": "garçonete",
+            "lessons": [
+              "l09"
+            ]
+          },
+          {
+            "id": "v.euro",
+            "de": "Euro",
+            "article": "der",
+            "plural": "Euros",
+            "pos": "noun",
+            "pronunciation": "[óiro]",
+            "pt": "euro",
+            "lessons": [
+              "l09"
+            ]
+          },
+          {
+            "id": "v.rechnung",
+            "de": "Rechnung",
+            "article": "die",
+            "plural": "Rechnungen",
+            "pos": "noun",
+            "pronunciation": "[réchnung]",
+            "pt": "conta",
+            "lessons": [
+              "l09"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "pedir-e-pagar",
+        "kind": "entries",
+        "title": "Pedir e pagar",
+        "subtitle": "frases prontas",
+        "entries": [
+          {
+            "id": "v.was-moechten-sie",
+            "de": "Was möchten Sie?",
+            "pos": "phrase",
+            "pronunciation": "[vas möchten zi]",
+            "pt": "O que o senhor deseja? (o garçom pergunta)",
+            "lessons": [
+              "l09"
+            ]
+          },
+          {
+            "id": "v.ich-moechte-bitte",
+            "de": "Ich möchte ..., bitte.",
+            "pos": "phrase",
+            "pronunciation": "[ich möchte ... bíte]",
+            "pt": "Eu queria ..., por favor.",
+            "lessons": [
+              "l09"
+            ]
+          },
+          {
+            "id": "v.ich-haette-gern",
+            "de": "Ich hätte gern ...",
+            "pos": "phrase",
+            "pronunciation": "[ich héte guérn]",
+            "pt": "Eu gostaria de ... (outra forma educada, muito comum)",
+            "lessons": [
+              "l09"
+            ]
+          },
+          {
+            "id": "v.sonst-noch-etwas",
+            "de": "Sonst noch etwas?",
+            "pos": "phrase",
+            "pronunciation": "[zonst norr étvas]",
+            "pt": "Mais alguma coisa?",
+            "lessons": [
+              "l09"
+            ]
+          },
+          {
+            "id": "v.zahlen-bitte-die-rechnung-bitte",
+            "de": "Zahlen, bitte! / Die Rechnung, bitte!",
+            "pos": "phrase",
+            "pronunciation": "[tsálen bíte]",
+            "pt": "A conta, por favor!",
+            "lessons": [
+              "l09"
+            ]
+          },
+          {
+            "id": "v.zusammen-oder-getrennt",
+            "de": "Zusammen oder getrennt?",
+            "pos": "phrase",
+            "pronunciation": "[tsuzámen ôda guetrént]",
+            "pt": "Junto ou separado?",
+            "lessons": [
+              "l09"
+            ]
+          },
+          {
+            "id": "v.das-macht-neun-euro",
+            "de": "Das macht neun Euro.",
+            "pos": "phrase",
+            "pronunciation": "[das macht nóin óiro]",
+            "pt": "Dá nove euros.",
+            "lessons": [
+              "l09"
+            ]
+          },
+          {
+            "id": "v.stimmt-so",
+            "de": "Stimmt so.",
+            "pos": "phrase",
+            "pronunciation": "[chtimt zô]",
+            "pt": "Pode ficar com o troco. (gorjeta: arredonde uns 5 a 10%)",
+            "lessons": [
+              "l09"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "falar-de-gostos",
+        "kind": "entries",
+        "title": "Falar de gostos",
+        "entries": [
+          {
+            "id": "v.ich-mag-ich-mag-kein-en",
+            "de": "Ich mag ... / Ich mag kein(en) ...",
+            "pos": "phrase",
+            "pronunciation": "[ich mak]",
+            "pt": "Eu gosto de ... / Eu não gosto de ...",
+            "lessons": [
+              "l09"
+            ]
+          },
+          {
+            "id": "v.magst-du",
+            "de": "Magst du ...?",
+            "pos": "phrase",
+            "pronunciation": "[makst du]",
+            "pt": "Você gosta de ...?",
+            "lessons": [
+              "l09"
+            ]
+          },
+          {
+            "id": "v.ich-trinke-gern-kaffee",
+            "de": "Ich trinke gern Kaffee.",
+            "pos": "phrase",
+            "pronunciation": "[ich trínke guérn káfe]",
+            "pt": "Eu gosto de tomar café. (gern = com prazer, com verbo)",
+            "lessons": [
+              "l09"
+            ]
+          },
+          {
+            "id": "v.mein-lieblingskuchen-ist",
+            "de": "Mein Lieblingskuchen ist ...",
+            "pos": "phrase",
+            "pronunciation": "[main líblingskurren ist]",
+            "pt": "Meu bolo favorito é ...",
+            "lessons": [
+              "l09"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "verbos-e-palavras",
+        "kind": "entries",
+        "title": "Verbos e palavras",
+        "entries": [
+          {
+            "id": "v.moegen",
+            "de": "mögen",
+            "pos": "verb",
+            "pronunciation": "[mögen]",
+            "pt": "gostar",
+            "lessons": [
+              "l09"
+            ]
+          },
+          {
+            "id": "v.moechten",
+            "de": "möchten",
+            "pos": "verb",
+            "pronunciation": "[möchten]",
+            "pt": "gostaria, querer (educado)",
+            "lessons": [
+              "l09"
+            ]
+          },
+          {
+            "id": "v.wollen",
+            "de": "wollen",
+            "pos": "verb",
+            "pronunciation": "[vólen]",
+            "pt": "querer (direto)",
+            "lessons": [
+              "l09"
+            ]
+          },
+          {
+            "id": "v.trinken",
+            "de": "trinken",
+            "pos": "verb",
+            "pronunciation": "[trínken]",
+            "pt": "beber",
+            "lessons": [
+              "l09"
+            ]
+          },
+          {
+            "id": "v.essen",
+            "de": "essen",
+            "pos": "verb",
+            "pronunciation": "[éssen]",
+            "pt": "comer",
+            "lessons": [
+              "l09"
+            ]
+          },
+          {
+            "id": "v.zahlen",
+            "de": "zahlen",
+            "pos": "verb",
+            "pronunciation": "[tsálen]",
+            "pt": "pagar",
+            "lessons": [
+              "l09"
+            ]
+          },
+          {
+            "id": "v.gern",
+            "de": "gern",
+            "pos": "adv",
+            "pronunciation": "[guérn]",
+            "pt": "com gosto",
+            "lessons": [
+              "l09"
+            ]
+          },
+          {
+            "id": "v.alle",
+            "de": "alle",
+            "pos": "other",
+            "pronunciation": "[ále]",
+            "pt": "todos",
+            "lessons": [
+              "l09"
+            ]
+          },
+          {
+            "id": "v.beide",
+            "de": "beide",
+            "pos": "other",
+            "pronunciation": "[báide]",
+            "pt": "os dois",
+            "lessons": [
+              "l09"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "sons",
+        "kind": "sounds",
+        "title": "Sons novos desta lição",
+        "sounds": [
+          {
+            "letters": "ö",
+            "text": "mögen, möchte: \"ê\" com lábios de \"o\""
+          },
+          {
+            "letters": "ch",
+            "text": "möchte, Milch, Rechnung: o chiado suave da lição 2"
+          },
+          {
+            "letters": "Eu-",
+            "text": "Euro: [óiro]"
+          },
+          {
+            "letters": "Café",
+            "text": "emprestado do francês: [kafê]; Kaffee (a bebida) é [káfe]"
+          }
+        ]
+      }
+    ]
+  },
+  "grammar": {
+    "intro": "mögen e möchten são parentes: möchte é o \"gostaria\" de mögen. Os dois são irregulares, e ich e er/sie/es têm a mesma forma, sem -t.",
+    "sections": [
+      {
+        "id": "conjugacao",
+        "title": "A conjugação",
+        "blocks": [
+          {
+            "type": "table",
+            "columns": [
+              "Pessoa",
+              "mögen",
+              "gostar",
+              "möchten",
+              "gostaria, querer",
+              "wollen"
+            ],
+            "rows": [
+              [
+                "ich",
+                "[[mag]]",
+                "gosto",
+                "möcht[[e]]",
+                "gostaria",
+                "[[will]]"
+              ],
+              [
+                "du",
+                "[[magst]]",
+                "gosta",
+                "möcht[[est]]",
+                "gostaria",
+                "[[willst]]"
+              ],
+              [
+                "er · sie · es",
+                "[[mag]]",
+                "gosta",
+                "möcht[[e]]",
+                "gostaria",
+                "[[will]]"
+              ],
+              [
+                "wir",
+                "mög[[en]]",
+                "gostamos",
+                "möcht[[en]]",
+                "gostaríamos",
+                "wollen"
+              ],
+              [
+                "ihr",
+                "mög[[t]]",
+                "gostam",
+                "möcht[[et]]",
+                "gostariam",
+                "wollt"
+              ],
+              [
+                "sie · Sie",
+                "mög[[en]]",
+                "gostam",
+                "möcht[[en]]",
+                "gostariam",
+                "wollen"
+              ]
+            ],
+            "germanColumns": [
+              1,
+              3,
+              5
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "important",
+            "paragraphs": [
+              "**ich e er iguais, sem -t:** ich mag, er mag; ich möchte, sie möchte; ich will, er will. É o padrão dos verbos modais, que vão aparecer de novo (können, müssen)."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "gostar-ou-querer",
+        "title": "Gostar ou querer? Quatro jeitos, quatro sentidos",
+        "blocks": [
+          {
+            "type": "table",
+            "columns": [
+              "Alemão",
+              "Sentido",
+              "Quando usar"
+            ],
+            "rows": [
+              [
+                "Ich **mag** Kaffee.",
+                "Eu gosto de café.",
+                "gosto em geral, de coisas e pessoas"
+              ],
+              [
+                "Ich trinke **gern** Kaffee.",
+                "Eu gosto de tomar café.",
+                "gostar de fazer algo: verbo + gern"
+              ],
+              [
+                "Ich **möchte** einen Kaffee.",
+                "Eu queria um café.",
+                "pedido educado, agora: café, loja, restaurante"
+              ],
+              [
+                "Ich **will** einen Kaffee!",
+                "Eu quero um café!",
+                "vontade direta; pedindo a alguém soa rude"
+              ]
+            ],
+            "germanColumns": [
+              0
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "tip",
+            "paragraphs": [
+              "**Pedindo algo, use sempre möchte** (ou ich hätte gern). O Max aprendeu na marra: Ich will Eis! virou Ich möchte bitte ein Eis.",
+              "**Depois de mögen e möchten, o masculino muda, como depois de haben:** Ich möchte einen Tee, Ich mag keinen Zucker. Feminino e neutro ficam iguais: eine Schokolade, ein Eis.",
+              "**möchte + outro verbo:** o segundo verbo vai para o fim, no infinitivo: Ich möchte zahlen; Wir möchten Kuchen essen.",
+              "**Negar o gosto:** Ich mag keinen Kaffee (com kein, lição 8) ou Ich mag Kaffee nicht. Os dois estão certos."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "l09.A",
+      "letter": "A",
+      "title": "mögen",
+      "instruction": "Conjugue",
+      "kind": "fill",
+      "tags": [
+        "moegen"
+      ],
+      "items": [
+        {
+          "id": "l09.A.1",
+          "prompt": "Ich ___ Kaffee.",
+          "answers": [
+            [
+              "mag"
+            ]
+          ]
+        },
+        {
+          "id": "l09.A.2",
+          "prompt": "___ du Tee?",
+          "answers": [
+            [
+              "Magst"
+            ]
+          ]
+        },
+        {
+          "id": "l09.A.3",
+          "prompt": "Anna ___ Kuchen.",
+          "answers": [
+            [
+              "mag"
+            ]
+          ]
+        },
+        {
+          "id": "l09.A.4",
+          "prompt": "Wir ___ Eis.",
+          "answers": [
+            [
+              "mögen"
+            ]
+          ]
+        },
+        {
+          "id": "l09.A.5",
+          "prompt": "Ihr ___ Schokolade.",
+          "answers": [
+            [
+              "mögt"
+            ]
+          ]
+        },
+        {
+          "id": "l09.A.6",
+          "prompt": "Paul und Lena ___ Käse.",
+          "answers": [
+            [
+              "mögen"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l09.B",
+      "letter": "B",
+      "title": "möchten",
+      "instruction": "Conjugue",
+      "kind": "fill",
+      "tags": [
+        "moechten"
+      ],
+      "items": [
+        {
+          "id": "l09.B.1",
+          "prompt": "Ich ___ einen Tee.",
+          "answers": [
+            [
+              "möchte"
+            ]
+          ]
+        },
+        {
+          "id": "l09.B.2",
+          "prompt": "___ du Wasser?",
+          "answers": [
+            [
+              "Möchtest"
+            ]
+          ]
+        },
+        {
+          "id": "l09.B.3",
+          "prompt": "Max ___ ein Eis.",
+          "answers": [
+            [
+              "möchte"
+            ]
+          ]
+        },
+        {
+          "id": "l09.B.4",
+          "prompt": "Wir ___ zahlen.",
+          "answers": [
+            [
+              "möchten"
+            ]
+          ]
+        },
+        {
+          "id": "l09.B.5",
+          "prompt": "___ Sie Milch?",
+          "answers": [
+            [
+              "Möchten"
+            ]
+          ]
+        },
+        {
+          "id": "l09.B.6",
+          "prompt": "Ihr ___ Kuchen.",
+          "answers": [
+            [
+              "möchtet"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l09.C",
+      "letter": "C",
+      "title": "mag oder möchte?",
+      "instruction": "Gosto ou pedido?",
+      "kind": "fill",
+      "tags": [
+        "gostar-querer"
+      ],
+      "items": [
+        {
+          "id": "l09.C.1",
+          "prompt": "(pedido) Ich ___ einen Kaffee, bitte.",
+          "answers": [
+            [
+              "möchte"
+            ]
+          ]
+        },
+        {
+          "id": "l09.C.2",
+          "prompt": "(gosto) Ich ___ Schokolade.",
+          "answers": [
+            [
+              "mag"
+            ]
+          ]
+        },
+        {
+          "id": "l09.C.3",
+          "prompt": "(gosto) Ich ___ keinen Zucker.",
+          "answers": [
+            [
+              "mag"
+            ]
+          ]
+        },
+        {
+          "id": "l09.C.4",
+          "prompt": "(pedido) Was ___ Sie?",
+          "answers": [
+            [
+              "möchten"
+            ]
+          ]
+        },
+        {
+          "id": "l09.C.5",
+          "prompt": "(gosto) ___ du Kuchen?",
+          "answers": [
+            [
+              "Magst"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l09.D",
+      "letter": "D",
+      "title": "einen, eine, ein",
+      "instruction": "Ich möchte ...",
+      "kind": "fill",
+      "tags": [
+        "kein-depois-moegen"
+      ],
+      "items": [
+        {
+          "id": "l09.D.1",
+          "prompt": "... ___ Kaffee. (der)",
+          "answers": [
+            [
+              "einen"
+            ]
+          ]
+        },
+        {
+          "id": "l09.D.2",
+          "prompt": "... ___ Wasser. (das)",
+          "answers": [
+            [
+              "ein"
+            ]
+          ]
+        },
+        {
+          "id": "l09.D.3",
+          "prompt": "... ___ Schokolade. (die)",
+          "answers": [
+            [
+              "eine"
+            ]
+          ]
+        },
+        {
+          "id": "l09.D.4",
+          "prompt": "... ___ Tee. (der)",
+          "answers": [
+            [
+              "einen"
+            ]
+          ]
+        },
+        {
+          "id": "l09.D.5",
+          "prompt": "... ___ Stück Kuchen. (das)",
+          "answers": [
+            [
+              "ein"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l09.E",
+      "letter": "E",
+      "title": "Richtig / falsch",
+      "instruction": "Sobre o texto",
+      "kind": "truefalse",
+      "tags": [],
+      "items": [
+        {
+          "id": "l09.E.1",
+          "prompt": "Anna mag keinen Kaffee.",
+          "answers": [
+            [
+              "R"
+            ]
+          ],
+          "ref": "l09.s02"
+        },
+        {
+          "id": "l09.E.2",
+          "prompt": "Paul möchte einen Tee.",
+          "answers": [
+            [
+              "F"
+            ]
+          ],
+          "ref": "l09.s11"
+        },
+        {
+          "id": "l09.E.3",
+          "prompt": "Paul mag keinen Zucker.",
+          "answers": [
+            [
+              "R"
+            ]
+          ],
+          "ref": "l09.s13"
+        },
+        {
+          "id": "l09.E.4",
+          "prompt": "Das macht neun Euro.",
+          "answers": [
+            [
+              "R"
+            ]
+          ],
+          "ref": "l09.s21"
+        },
+        {
+          "id": "l09.E.5",
+          "prompt": "Max sagt zuerst: Ich möchte ein Eis.",
+          "answers": [
+            [
+              "F"
+            ]
+          ],
+          "ref": "l09.s24"
+        }
+      ]
+    },
+    {
+      "id": "l09.F",
+      "letter": "F",
+      "title": "Und du?",
+      "instruction": "Responda em alemão",
+      "kind": "open",
+      "tags": [],
+      "items": [
+        {
+          "id": "l09.F.1",
+          "prompt": "Was magst du?",
+          "answers": []
+        },
+        {
+          "id": "l09.F.2",
+          "prompt": "Was magst du nicht?",
+          "answers": []
+        },
+        {
+          "id": "l09.F.3",
+          "prompt": "Im Café: Was möchtest du?",
+          "answers": []
+        }
+      ]
+    }
+  ],
+  "verbs": {
+    "tables": [
+      {
+        "id": "l09.k.moegen",
+        "infinitive": "mögen",
+        "pt": "gostar",
+        "kind": "modal",
+        "note": "**ich e er iguais, sem -t:** ich mag, er mag. Depois de mögen, o masculino vira einen / keinen: Ich mag keinen Zucker.",
+        "tenses": [
+          {
+            "id": "praesens",
+            "label": "Präsens",
+            "forms": [
+              "[[mag]]",
+              "[[magst]]",
+              "[[mag]]",
+              "mög[[en]]",
+              "mög[[t]]",
+              "mög[[en]]"
+            ]
+          }
+        ],
+        "examples": [
+          {
+            "de": "Ich mag Kaffee.",
+            "pt": "Eu gosto de café."
+          },
+          {
+            "de": "Magst du Apfelkuchen?",
+            "pt": "Você gosta de torta de maçã?"
+          },
+          {
+            "de": "Alle mögen Kuchen!",
+            "pt": "Todos gostam de bolo!"
+          }
+        ],
+        "tags": [
+          "moegen"
+        ]
+      },
+      {
+        "id": "l09.k.moechten",
+        "infinitive": "möchten",
+        "pt": "gostaria, querer (educado)",
+        "kind": "modal",
+        "note": "**möchte + outro verbo:** o segundo verbo vai para o fim, no infinitivo: Ich möchte zahlen.",
+        "tenses": [
+          {
+            "id": "praesens",
+            "label": "Präsens",
+            "forms": [
+              "möcht[[e]]",
+              "möcht[[est]]",
+              "möcht[[e]]",
+              "möcht[[en]]",
+              "möcht[[et]]",
+              "möcht[[en]]"
+            ]
+          }
+        ],
+        "examples": [
+          {
+            "de": "Ich möchte einen Tee, bitte.",
+            "pt": "Eu queria um chá, por favor."
+          },
+          {
+            "de": "Was möchten Sie?",
+            "pt": "O que o senhor deseja?"
+          },
+          {
+            "de": "Ich möchte zahlen."
+          }
+        ],
+        "tags": [
+          "moechten"
+        ]
+      },
+      {
+        "id": "l09.k.wollen",
+        "infinitive": "wollen",
+        "pt": "querer (direto)",
+        "kind": "modal",
+        "note": "Vontade direta; pedindo a alguém soa rude. **Pedindo algo, use sempre möchte.**",
+        "tenses": [
+          {
+            "id": "praesens",
+            "label": "Präsens",
+            "forms": [
+              "[[will]]",
+              "[[willst]]",
+              "[[will]]",
+              "wollen",
+              "wollt",
+              "wollen"
+            ]
+          }
+        ],
+        "examples": [
+          {
+            "de": "Mama, ich will Eis!",
+            "pt": "Mãe, eu quero sorvete!"
+          }
+        ],
+        "tags": [
+          "wollen"
+        ]
+      }
+    ],
+    "intro": "mögen e möchten são parentes: möchte é o \"gostaria\" de mögen. Os dois são irregulares, e ich e er/sie/es têm a mesma forma, sem -t."
+  },
+  "practice": {
+    "sentences": [
+      {
+        "id": "l09.p01",
+        "de": "Ich mag Kaffee.",
+        "pt": "Eu gosto de café.",
+        "gaps": [
+          "mag"
+        ],
+        "tags": [
+          "gostar-querer"
+        ]
+      },
+      {
+        "id": "l09.p02",
+        "de": "Ich trinke gern Kaffee.",
+        "pt": "Eu gosto de tomar café.",
+        "gaps": [
+          "gern"
+        ],
+        "tags": [
+          "gostar-querer"
+        ]
+      },
+      {
+        "id": "l09.p03",
+        "de": "Ich möchte einen Kaffee.",
+        "pt": "Eu queria um café.",
+        "gaps": [
+          "möchte",
+          "einen"
+        ],
+        "tags": [
+          "gostar-querer"
+        ]
+      },
+      {
+        "id": "l09.p04",
+        "de": "Ich will einen Kaffee!",
+        "pt": "Eu quero um café!",
+        "gaps": [
+          "will",
+          "einen"
+        ],
+        "tags": [
+          "gostar-querer"
+        ]
+      },
+      {
+        "id": "l09.p05",
+        "de": "Ich möchte zahlen.",
+        "pt": "Eu queria pagar.",
+        "gaps": [
+          "möchte",
+          "zahlen"
+        ],
+        "tags": [
+          "moechten",
+          "pedir-pagar"
+        ]
+      },
+      {
+        "id": "l09.p06",
+        "de": "Ich mag keinen Kaffee.",
+        "pt": "Eu não gosto de café.",
+        "altPt": [
+          "Não gosto de café."
+        ],
+        "gaps": [
+          "keinen",
+          "mag"
+        ],
+        "tags": [
+          "moegen",
+          "kein-depois-moegen"
+        ]
+      },
+      {
+        "id": "l09.p07",
+        "de": "Ich mag Kaffee nicht.",
+        "pt": "Eu não gosto de café.",
+        "altPt": [
+          "Não gosto de café."
+        ],
+        "gaps": [
+          "nicht"
+        ],
+        "tags": [
+          "moegen"
+        ]
+      },
+      {
+        "id": "l09.p08",
+        "de": "Ich möchte einen Tee.",
+        "pt": "Eu queria um chá.",
+        "gaps": [
+          "einen"
+        ],
+        "tags": [
+          "moechten",
+          "kein-depois-moegen"
+        ]
+      },
+      {
+        "id": "l09.p09",
+        "de": "Ich möchte eine Schokolade.",
+        "pt": "Eu queria um chocolate.",
+        "gaps": [
+          "eine"
+        ],
+        "tags": [
+          "moechten"
+        ]
+      },
+      {
+        "id": "l09.p10",
+        "de": "Ich möchte ein Eis.",
+        "pt": "Eu queria um sorvete.",
+        "gaps": [
+          "ein"
+        ],
+        "tags": [
+          "moechten"
+        ]
+      },
+      {
+        "id": "l09.p11",
+        "de": "Ich mag keinen Zucker.",
+        "pt": "Eu não gosto de açúcar.",
+        "altPt": [
+          "Não gosto de açúcar."
+        ],
+        "gaps": [
+          "keinen"
+        ],
+        "tags": [
+          "moegen",
+          "kein-depois-moegen"
+        ]
+      },
+      {
+        "id": "l09.p12",
+        "de": "Ich hätte gern einen Kaffee.",
+        "pt": "Eu gostaria de um café.",
+        "gaps": [
+          "gern"
+        ],
+        "tags": [
+          "pedir-pagar"
+        ]
+      },
+      {
+        "id": "l09.p13",
+        "de": "Die Rechnung, bitte!",
+        "pt": "A conta, por favor!",
+        "tags": [
+          "pedir-pagar"
+        ]
+      },
+      {
+        "id": "l09.p14",
+        "de": "Das macht neun Euro.",
+        "pt": "Dá nove euros.",
+        "gaps": [
+          "macht"
+        ],
+        "tags": [
+          "pedir-pagar"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,1830 @@
+{
+  "id": "l06",
+  "number": 6,
+  "title": "Die Zeit",
+  "subtitle": "Dias, meses, datas e horas",
+  "navLabel": "Datas e horas",
+  "goal": "Ao final desta lição você vai dizer os dias da semana e os meses, falar das estações, ler e escrever datas, dizer quando faz aniversário e dizer as horas do jeito oficial e do jeito do dia a dia.",
+  "pages": [
+    44,
+    53
+  ],
+  "lesetext": {
+    "intro": "O calendário e os relógios explicam quase tudo. Repare como os números da lição 1 voltam aqui o tempo inteiro: em datas, anos e horas.",
+    "blocks": [
+      {
+        "id": "l06.b1",
+        "sentences": [
+          {
+            "id": "l06.s01",
+            "de": "Eine Woche hat sieben Tage: Montag, Dienstag, Mittwoch, Donnerstag, Freitag, Samstag und Sonntag.",
+            "pt": "Uma semana tem sete dias: segunda, terça, quarta, quinta, sexta, sábado e domingo.",
+            "practice": false,
+            "notes": [
+              {
+                "anchor": "Woche",
+                "term": "die Woche",
+                "text": "semana"
+              }
+            ],
+            "tags": [
+              "wochentage"
+            ]
+          },
+          {
+            "id": "l06.s02",
+            "de": "Von Montag bis Freitag ist Paul in der Schule.",
+            "pt": "De segunda a sexta Paul está na escola.",
+            "notes": [
+              {
+                "anchor": "Von",
+                "term": "von ... bis",
+                "text": "de ... até"
+              }
+            ],
+            "tags": [
+              "wochentage"
+            ]
+          },
+          {
+            "id": "l06.s03",
+            "de": "Samstag und Sonntag sind das Wochenende.",
+            "pt": "Sábado e domingo são o fim de semana.",
+            "notes": [
+              {
+                "anchor": "Wochenende",
+                "term": "das Wochenende",
+                "text": "fim de semana"
+              }
+            ],
+            "tags": [
+              "wochentage"
+            ]
+          },
+          {
+            "id": "l06.s04",
+            "de": "Am Wochenende ist Paul zu Hause.",
+            "pt": "No fim de semana Paul está em casa.",
+            "notes": [
+              {
+                "anchor": "Am",
+                "term": "am",
+                "text": "no, na (am Montag: na segunda)"
+              }
+            ],
+            "tags": [
+              "am-im-um"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "l06.b2",
+        "sentences": [
+          {
+            "id": "l06.s05",
+            "de": "Heute ist Donnerstag, der erste Oktober.",
+            "pt": "Hoje é quinta-feira, primeiro de outubro.",
+            "notes": [
+              {
+                "anchor": "Heute",
+                "term": "heute",
+                "text": "hoje"
+              },
+              {
+                "anchor": "erste",
+                "term": "der erste / zweite",
+                "text": "o primeiro / o segundo"
+              }
+            ],
+            "tags": [
+              "ordinais"
+            ]
+          },
+          {
+            "id": "l06.s06",
+            "de": "Morgen ist Freitag, der zweite Oktober.",
+            "pt": "Amanhã é sexta-feira, dois de outubro.",
+            "notes": [],
+            "tags": [
+              "ordinais"
+            ]
+          },
+          {
+            "id": "l06.s07",
+            "de": "Das Datum schreibt man so: 01.10.2026.",
+            "pt": "A data se escreve assim: 01.10.2026.",
+            "practice": false,
+            "notes": [
+              {
+                "anchor": "Datum",
+                "term": "das Datum",
+                "text": "data"
+              },
+              {
+                "anchor": "schreibt man",
+                "term": "schreibt man",
+                "text": "escreve-se"
+              }
+            ],
+            "tags": []
+          },
+          {
+            "id": "l06.s08",
+            "de": "Zuerst der Tag, dann der Monat, dann das Jahr, wie in Brasilien.",
+            "pt": "Primeiro o dia, depois o mês, depois o ano, como no Brasil.",
+            "notes": [
+              {
+                "anchor": "Zuerst",
+                "term": "zuerst ... dann",
+                "text": "primeiro ... depois"
+              },
+              {
+                "anchor": "wie",
+                "term": "wie",
+                "text": "como"
+              }
+            ],
+            "tags": []
+          }
+        ]
+      },
+      {
+        "id": "l06.b3",
+        "sentences": [
+          {
+            "id": "l06.s09",
+            "de": "Ein Jahr hat zwölf Monate: Januar, Februar, März, April, Mai, Juni, Juli, August, September, Oktober, November und Dezember.",
+            "pt": "Um ano tem doze meses: janeiro, fevereiro, março, abril, maio, junho, julho, agosto, setembro, outubro, novembro e dezembro.",
+            "practice": false,
+            "notes": [
+              {
+                "anchor": "Monate",
+                "term": "der Monat",
+                "text": "mês; plural Monate"
+              }
+            ],
+            "tags": [
+              "monate"
+            ]
+          },
+          {
+            "id": "l06.s10",
+            "de": "Ein Jahr hat auch vier Jahreszeiten: Frühling, Sommer, Herbst und Winter.",
+            "pt": "Um ano também tem quatro estações: primavera, verão, outono e inverno.",
+            "notes": [
+              {
+                "anchor": "Jahreszeiten",
+                "term": "die Jahreszeit",
+                "text": "estação do ano"
+              },
+              {
+                "anchor": "Frühling",
+                "term": "Frühling / Sommer",
+                "text": "primavera / verão"
+              },
+              {
+                "anchor": "Herbst",
+                "term": "Herbst / Winter",
+                "text": "outono / inverno"
+              }
+            ],
+            "tags": [
+              "monate"
+            ]
+          },
+          {
+            "id": "l06.s11",
+            "de": "In Deutschland ist der Sommer im Juni, Juli und August.",
+            "pt": "Na Alemanha o verão é em junho, julho e agosto.",
+            "notes": [
+              {
+                "anchor": "im",
+                "term": "im",
+                "text": "em, no (im Juni: em junho)"
+              }
+            ],
+            "tags": [
+              "am-im-um"
+            ]
+          },
+          {
+            "id": "l06.s12",
+            "de": "Im Sommer ist es warm.",
+            "pt": "No verão faz calor.",
+            "notes": [
+              {
+                "anchor": "warm",
+                "term": "warm / kalt",
+                "text": "quente / frio"
+              }
+            ],
+            "tags": [
+              "am-im-um"
+            ]
+          },
+          {
+            "id": "l06.s13",
+            "de": "Der Winter ist im Dezember, Januar und Februar.",
+            "pt": "O inverno é em dezembro, janeiro e fevereiro.",
+            "notes": [],
+            "tags": [
+              "am-im-um"
+            ]
+          },
+          {
+            "id": "l06.s14",
+            "de": "Im Winter ist es kalt, und der Schnee ist weiß.",
+            "pt": "No inverno faz frio, e a neve é branca.",
+            "notes": [
+              {
+                "anchor": "Schnee",
+                "term": "der Schnee",
+                "text": "neve"
+              }
+            ],
+            "tags": [
+              "am-im-um"
+            ]
+          },
+          {
+            "id": "l06.s15",
+            "de": "In Brasilien ist es anders: Im Dezember ist Sommer!",
+            "pt": "No Brasil é diferente: em dezembro é verão!",
+            "notes": [
+              {
+                "anchor": "anders",
+                "term": "anders",
+                "text": "diferente"
+              }
+            ],
+            "tags": [
+              "am-im-um"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "l06.b4",
+        "sentences": [
+          {
+            "id": "l06.s16",
+            "de": "Wie spät ist es?",
+            "pt": "Que horas são?",
+            "notes": [
+              {
+                "anchor": "Wie spät ist es",
+                "term": "Wie spät ist es?",
+                "text": "que horas são?"
+              }
+            ],
+            "tags": [
+              "horas"
+            ]
+          },
+          {
+            "id": "l06.s17",
+            "de": "Die Uhr sagt: Es ist acht Uhr.",
+            "pt": "O relógio diz: são oito horas.",
+            "notes": [],
+            "tags": [
+              "horas"
+            ]
+          },
+          {
+            "id": "l06.s18",
+            "de": "Eine Stunde hat sechzig Minuten.",
+            "pt": "Uma hora tem sessenta minutos.",
+            "notes": [
+              {
+                "anchor": "Stunde",
+                "term": "die Stunde",
+                "text": "hora (duração)"
+              },
+              {
+                "anchor": "Minuten",
+                "term": "die Minute",
+                "text": "minuto"
+              }
+            ],
+            "tags": []
+          },
+          {
+            "id": "l06.s19",
+            "de": "Eine halbe Stunde hat dreißig Minuten, eine Viertelstunde hat fünfzehn Minuten.",
+            "pt": "Meia hora tem trinta minutos, um quarto de hora tem quinze minutos.",
+            "notes": [
+              {
+                "anchor": "halbe",
+                "term": "halb",
+                "text": "meio, meia"
+              },
+              {
+                "anchor": "Viertelstunde",
+                "term": "das Viertel",
+                "text": "quarto (1/4)"
+              }
+            ],
+            "tags": []
+          },
+          {
+            "id": "l06.s20",
+            "de": "Es ist acht Uhr fünfzehn, oder: Es ist Viertel nach acht.",
+            "pt": "São oito e quinze, ou: é um quarto depois das oito.",
+            "notes": [
+              {
+                "anchor": "oder",
+                "term": "oder",
+                "text": "ou"
+              },
+              {
+                "anchor": "nach",
+                "term": "nach",
+                "text": "depois de"
+              }
+            ],
+            "tags": [
+              "horas"
+            ]
+          },
+          {
+            "id": "l06.s21",
+            "de": "Es ist acht Uhr dreißig, oder: Es ist halb neun.",
+            "pt": "São oito e trinta, ou: é meia rumo às nove.",
+            "notes": [
+              {
+                "anchor": "halb neun",
+                "term": "halb neun",
+                "text": "8:30, meia hora antes das nove"
+              }
+            ],
+            "tags": [
+              "horas"
+            ]
+          },
+          {
+            "id": "l06.s22",
+            "de": "Es ist acht Uhr fünfundvierzig, oder: Es ist Viertel vor neun.",
+            "pt": "São oito e quarenta e cinco, ou: é um quarto para as nove.",
+            "notes": [
+              {
+                "anchor": "vor",
+                "term": "vor",
+                "text": "antes de"
+              }
+            ],
+            "tags": [
+              "horas"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "l06.b5",
+        "sentences": [
+          {
+            "id": "l06.s23",
+            "speaker": "Anna",
+            "de": "Paul, wann hast du Geburtstag?",
+            "pt": "Paul, quando é o seu aniversário?",
+            "notes": [
+              {
+                "anchor": "wann",
+                "term": "wann?",
+                "text": "quando?"
+              },
+              {
+                "anchor": "Geburtstag",
+                "term": "der Geburtstag",
+                "text": "aniversário"
+              }
+            ],
+            "tags": []
+          },
+          {
+            "id": "l06.s24",
+            "speaker": "Paul",
+            "de": "Ich habe am dritten März Geburtstag. Und du?",
+            "pt": "Meu aniversário é no dia três de março. E o seu?",
+            "notes": [
+              {
+                "anchor": "am dritten",
+                "term": "am dritten",
+                "text": "no dia três"
+              }
+            ],
+            "tags": [
+              "ordinais",
+              "am-im-um"
+            ]
+          },
+          {
+            "id": "l06.s25",
+            "speaker": "Anna",
+            "de": "Am siebzehnten Oktober. Das ist bald! Es ist ein Samstag.",
+            "pt": "Dia dezessete de outubro. Está chegando! É um sábado.",
+            "notes": [
+              {
+                "anchor": "bald",
+                "term": "bald",
+                "text": "logo, em breve"
+              }
+            ],
+            "tags": [
+              "ordinais"
+            ]
+          },
+          {
+            "id": "l06.s26",
+            "speaker": "Paul",
+            "de": "Super! Wir machen eine Party! Um wie viel Uhr?",
+            "pt": "Ótimo! Vamos fazer uma festa! A que horas?",
+            "notes": [
+              {
+                "anchor": "machen",
+                "term": "machen",
+                "text": "fazer"
+              },
+              {
+                "anchor": "Party",
+                "term": "die Party",
+                "text": "festa"
+              }
+            ],
+            "tags": []
+          },
+          {
+            "id": "l06.s27",
+            "speaker": "Anna",
+            "de": "Am Abend, um zwanzig Uhr.",
+            "pt": "À noite, às vinte horas.",
+            "notes": [
+              {
+                "anchor": "um zwanzig Uhr",
+                "term": "um ... Uhr",
+                "text": "às ... horas"
+              }
+            ],
+            "tags": [
+              "am-im-um"
+            ]
+          },
+          {
+            "id": "l06.s28",
+            "speaker": "Paul",
+            "de": "Gut! Dann bis Samstag. Am Samstag sage ich: Alles Gute zum Geburtstag!",
+            "pt": "Certo! Então até sábado. No sábado eu digo: feliz aniversário!",
+            "notes": [
+              {
+                "anchor": "sage ich",
+                "term": "sage ich",
+                "text": "eu digo"
+              },
+              {
+                "anchor": "Alles Gute zum Geburtstag",
+                "term": "Alles Gute zum Geburtstag!",
+                "text": "feliz aniversário!"
+              }
+            ],
+            "tags": [
+              "am-im-um"
+            ]
+          }
+        ],
+        "heading": "In der Schule · Der Geburtstag"
+      }
+    ]
+  },
+  "vocabulary": {
+    "intro": "Dias, meses e estações são todos masculinos: der Montag, der Mai, der Sommer.",
+    "groups": [
+      {
+        "id": "wochentage",
+        "kind": "entries",
+        "title": "Die Wochentage",
+        "subtitle": "os dias da semana, com a abreviação usada nos calendários",
+        "entries": [
+          {
+            "id": "v.montag",
+            "de": "Montag",
+            "article": "der",
+            "pos": "noun",
+            "pronunciation": "[môntak]",
+            "pt": "segunda-feira (Mo)",
+            "lessons": [
+              "l06"
+            ]
+          },
+          {
+            "id": "v.dienstag",
+            "de": "Dienstag",
+            "article": "der",
+            "pos": "noun",
+            "pronunciation": "[dínstak]",
+            "pt": "terça-feira (Di)",
+            "lessons": [
+              "l06"
+            ]
+          },
+          {
+            "id": "v.mittwoch",
+            "de": "Mittwoch",
+            "article": "der",
+            "pos": "noun",
+            "pronunciation": "[mítvorr]",
+            "pt": "quarta-feira (Mi)",
+            "lessons": [
+              "l06"
+            ]
+          },
+          {
+            "id": "v.donnerstag",
+            "de": "Donnerstag",
+            "article": "der",
+            "pos": "noun",
+            "pronunciation": "[dónerstak]",
+            "pt": "quinta-feira (Do)",
+            "lessons": [
+              "l06"
+            ]
+          },
+          {
+            "id": "v.freitag",
+            "de": "Freitag",
+            "article": "der",
+            "pos": "noun",
+            "pronunciation": "[fráitak]",
+            "pt": "sexta-feira (Fr)",
+            "lessons": [
+              "l06"
+            ]
+          },
+          {
+            "id": "v.samstag",
+            "de": "Samstag",
+            "article": "der",
+            "pos": "noun",
+            "pronunciation": "[zámstak]",
+            "pt": "sábado (Sa)",
+            "lessons": [
+              "l06"
+            ]
+          },
+          {
+            "id": "v.sonntag",
+            "de": "Sonntag",
+            "article": "der",
+            "pos": "noun",
+            "pronunciation": "[zóntak]",
+            "pt": "domingo (So)",
+            "lessons": [
+              "l06"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "monate",
+        "kind": "entries",
+        "title": "Die Monate",
+        "subtitle": "os meses",
+        "entries": [
+          {
+            "id": "v.januar",
+            "de": "Januar",
+            "article": "der",
+            "pos": "noun",
+            "pronunciation": "[iánuar]",
+            "pt": "janeiro",
+            "lessons": [
+              "l06"
+            ]
+          },
+          {
+            "id": "v.februar",
+            "de": "Februar",
+            "article": "der",
+            "pos": "noun",
+            "pronunciation": "[fébruar]",
+            "pt": "fevereiro",
+            "lessons": [
+              "l06"
+            ]
+          },
+          {
+            "id": "v.maerz",
+            "de": "März",
+            "article": "der",
+            "pos": "noun",
+            "pronunciation": "[mérts]",
+            "pt": "março",
+            "lessons": [
+              "l06"
+            ]
+          },
+          {
+            "id": "v.april",
+            "de": "April",
+            "article": "der",
+            "pos": "noun",
+            "pronunciation": "[aprîl]",
+            "pt": "abril",
+            "lessons": [
+              "l06"
+            ]
+          },
+          {
+            "id": "v.mai",
+            "de": "Mai",
+            "article": "der",
+            "pos": "noun",
+            "pronunciation": "[mái]",
+            "pt": "maio",
+            "lessons": [
+              "l06"
+            ]
+          },
+          {
+            "id": "v.juni",
+            "de": "Juni",
+            "article": "der",
+            "pos": "noun",
+            "pronunciation": "[iúni]",
+            "pt": "junho",
+            "lessons": [
+              "l06"
+            ]
+          },
+          {
+            "id": "v.juli",
+            "de": "Juli",
+            "article": "der",
+            "pos": "noun",
+            "pronunciation": "[iúli]",
+            "pt": "julho",
+            "lessons": [
+              "l06"
+            ]
+          },
+          {
+            "id": "v.august",
+            "de": "August",
+            "article": "der",
+            "pos": "noun",
+            "pronunciation": "[augúst]",
+            "pt": "agosto",
+            "lessons": [
+              "l06"
+            ]
+          },
+          {
+            "id": "v.september",
+            "de": "September",
+            "article": "der",
+            "pos": "noun",
+            "pronunciation": "[zeptémba]",
+            "pt": "setembro",
+            "lessons": [
+              "l06"
+            ]
+          },
+          {
+            "id": "v.oktober",
+            "de": "Oktober",
+            "article": "der",
+            "pos": "noun",
+            "pronunciation": "[októba]",
+            "pt": "outubro",
+            "lessons": [
+              "l06"
+            ]
+          },
+          {
+            "id": "v.november",
+            "de": "November",
+            "article": "der",
+            "pos": "noun",
+            "pronunciation": "[novémba]",
+            "pt": "novembro",
+            "lessons": [
+              "l06"
+            ]
+          },
+          {
+            "id": "v.dezember",
+            "de": "Dezember",
+            "article": "der",
+            "pos": "noun",
+            "pronunciation": "[detsémba]",
+            "pt": "dezembro",
+            "lessons": [
+              "l06"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "jahreszeiten",
+        "kind": "entries",
+        "title": "Die Jahreszeiten",
+        "subtitle": "as estações",
+        "entries": [
+          {
+            "id": "v.fruehling",
+            "de": "Frühling",
+            "article": "der",
+            "pos": "noun",
+            "pronunciation": "[frúling]",
+            "pt": "primavera",
+            "lessons": [
+              "l06"
+            ]
+          },
+          {
+            "id": "v.sommer",
+            "de": "Sommer",
+            "article": "der",
+            "pos": "noun",
+            "pronunciation": "[zóma]",
+            "pt": "verão",
+            "lessons": [
+              "l06"
+            ]
+          },
+          {
+            "id": "v.herbst",
+            "de": "Herbst",
+            "article": "der",
+            "pos": "noun",
+            "pronunciation": "[hérpst]",
+            "pt": "outono",
+            "lessons": [
+              "l06"
+            ]
+          },
+          {
+            "id": "v.winter",
+            "de": "Winter",
+            "article": "der",
+            "pos": "noun",
+            "pronunciation": "[vínta]",
+            "pt": "inverno",
+            "lessons": [
+              "l06"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "perguntar-responder",
+        "kind": "entries",
+        "title": "Perguntar e responder",
+        "entries": [
+          {
+            "id": "v.wie-spaet-ist-es-wie-viel-uhr-ist-es",
+            "de": "Wie spät ist es? / Wie viel Uhr ist es?",
+            "pos": "phrase",
+            "pronunciation": "[vi chpét ist es / vi fíl úa ist es]",
+            "pt": "Que horas são?",
+            "lessons": [
+              "l06"
+            ]
+          },
+          {
+            "id": "v.es-ist-acht-uhr",
+            "de": "Es ist acht Uhr.",
+            "pos": "phrase",
+            "pronunciation": "[es ist arrt úa]",
+            "pt": "São oito horas.",
+            "lessons": [
+              "l06"
+            ]
+          },
+          {
+            "id": "v.um-wie-viel-uhr",
+            "de": "Um wie viel Uhr?",
+            "pos": "phrase",
+            "pronunciation": "[um vi fíl úa]",
+            "pt": "A que horas?",
+            "lessons": [
+              "l06"
+            ]
+          },
+          {
+            "id": "v.welcher-tag-ist-heute",
+            "de": "Welcher Tag ist heute?",
+            "pos": "phrase",
+            "pronunciation": "[vélcha tak ist hóite]",
+            "pt": "Que dia (da semana) é hoje?",
+            "lessons": [
+              "l06"
+            ]
+          },
+          {
+            "id": "v.der-wievielte-ist-heute",
+            "de": "Der Wievielte ist heute?",
+            "pos": "phrase",
+            "pronunciation": "[dêa vífilte ist hóite]",
+            "pt": "Que dia (do mês) é hoje?",
+            "lessons": [
+              "l06"
+            ]
+          },
+          {
+            "id": "v.heute-ist-der-erste-oktober",
+            "de": "Heute ist der erste Oktober.",
+            "pos": "phrase",
+            "pronunciation": "[hóite ist dêa érste októba]",
+            "pt": "Hoje é primeiro de outubro.",
+            "lessons": [
+              "l06"
+            ]
+          },
+          {
+            "id": "v.wann-hast-du-geburtstag",
+            "de": "Wann hast du Geburtstag?",
+            "pos": "phrase",
+            "pronunciation": "[van hast du guebúrtstak]",
+            "pt": "Quando é seu aniversário?",
+            "lessons": [
+              "l06"
+            ]
+          },
+          {
+            "id": "v.ich-habe-am-geburtstag",
+            "de": "Ich habe am ... Geburtstag.",
+            "pos": "phrase",
+            "pronunciation": "[ich hábe am ... guebúrtstak]",
+            "pt": "Meu aniversário é no dia ...",
+            "lessons": [
+              "l06"
+            ]
+          },
+          {
+            "id": "v.alles-gute-zum-geburtstag",
+            "de": "Alles Gute zum Geburtstag!",
+            "pos": "phrase",
+            "pronunciation": "[áles gúte tsum guebúrtstak]",
+            "pt": "Feliz aniversário! (só no dia ou depois: antes dá azar)",
+            "lessons": [
+              "l06"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "substantivos",
+        "kind": "entries",
+        "title": "Substantivos",
+        "subtitle": "com artigo, pronúncia e plural",
+        "entries": [
+          {
+            "id": "v.woche",
+            "de": "Woche",
+            "article": "die",
+            "plural": "Wochen",
+            "pos": "noun",
+            "pronunciation": "[vórre]",
+            "pt": "semana",
+            "lessons": [
+              "l06"
+            ]
+          },
+          {
+            "id": "v.wochenende",
+            "de": "Wochenende",
+            "article": "das",
+            "plural": "Wochenenden",
+            "pos": "noun",
+            "pronunciation": "[vórrenende]",
+            "pt": "fim de semana",
+            "lessons": [
+              "l06"
+            ]
+          },
+          {
+            "id": "v.monat",
+            "de": "Monat",
+            "article": "der",
+            "plural": "Monate",
+            "pos": "noun",
+            "pronunciation": "[mônat]",
+            "pt": "mês",
+            "lessons": [
+              "l06"
+            ]
+          },
+          {
+            "id": "v.jahreszeit",
+            "de": "Jahreszeit",
+            "article": "die",
+            "plural": "Jahreszeiten",
+            "pos": "noun",
+            "pronunciation": "[iárestsait]",
+            "pt": "estação",
+            "lessons": [
+              "l06"
+            ]
+          },
+          {
+            "id": "v.datum",
+            "de": "Datum",
+            "article": "das",
+            "plural": "Daten",
+            "pos": "noun",
+            "pronunciation": "[dátum]",
+            "pt": "data",
+            "lessons": [
+              "l06"
+            ]
+          },
+          {
+            "id": "v.geburtstag",
+            "de": "Geburtstag",
+            "article": "der",
+            "plural": "Geburtstage",
+            "pos": "noun",
+            "pronunciation": "[guebúrtstak]",
+            "pt": "aniversário",
+            "lessons": [
+              "l06"
+            ]
+          },
+          {
+            "id": "v.stunde",
+            "de": "Stunde",
+            "article": "die",
+            "plural": "Stunden",
+            "pos": "noun",
+            "pronunciation": "[chtúnde]",
+            "pt": "hora (duração)",
+            "lessons": [
+              "l06"
+            ]
+          },
+          {
+            "id": "v.minute",
+            "de": "Minute",
+            "article": "die",
+            "plural": "Minuten",
+            "pos": "noun",
+            "pronunciation": "[minúte]",
+            "pt": "minuto",
+            "lessons": [
+              "l06"
+            ]
+          },
+          {
+            "id": "v.viertel",
+            "de": "Viertel",
+            "article": "das",
+            "plural": "Viertel",
+            "pos": "noun",
+            "pronunciation": "[fírtel]",
+            "pt": "quarto",
+            "lessons": [
+              "l06"
+            ]
+          },
+          {
+            "id": "v.schnee",
+            "de": "Schnee",
+            "article": "der",
+            "pos": "noun",
+            "pronunciation": "[chnê]",
+            "pt": "neve",
+            "lessons": [
+              "l06"
+            ]
+          },
+          {
+            "id": "v.party",
+            "de": "Party",
+            "article": "die",
+            "plural": "Partys",
+            "pos": "noun",
+            "pronunciation": "[pári]",
+            "pt": "festa",
+            "lessons": [
+              "l06"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "palavras-pequenas",
+        "kind": "entries",
+        "title": "Palavras pequenas",
+        "entries": [
+          {
+            "id": "v.heute",
+            "de": "heute",
+            "pos": "adv",
+            "pronunciation": "[hóite]",
+            "pt": "hoje",
+            "lessons": [
+              "l06"
+            ]
+          },
+          {
+            "id": "v.morgen-l06",
+            "de": "morgen",
+            "pos": "adv",
+            "pronunciation": "[mórgen]",
+            "pt": "amanhã",
+            "lessons": [
+              "l06"
+            ]
+          },
+          {
+            "id": "v.gestern",
+            "de": "gestern",
+            "pos": "adv",
+            "pronunciation": "[guéstern]",
+            "pt": "ontem",
+            "lessons": [
+              "l06"
+            ]
+          },
+          {
+            "id": "v.wann",
+            "de": "wann?",
+            "pos": "other",
+            "pronunciation": "[van]",
+            "pt": "quando?",
+            "lessons": [
+              "l06"
+            ]
+          },
+          {
+            "id": "v.bald",
+            "de": "bald",
+            "pos": "adv",
+            "pronunciation": "[balt]",
+            "pt": "logo, em breve",
+            "lessons": [
+              "l06"
+            ]
+          },
+          {
+            "id": "v.warm-kalt",
+            "de": "warm / kalt",
+            "pos": "adj",
+            "pronunciation": "[varm / kalt]",
+            "pt": "quente / frio",
+            "lessons": [
+              "l06"
+            ]
+          },
+          {
+            "id": "v.anders",
+            "de": "anders",
+            "pos": "adj",
+            "pronunciation": "[ánders]",
+            "pt": "diferente",
+            "lessons": [
+              "l06"
+            ]
+          },
+          {
+            "id": "v.oder",
+            "de": "oder",
+            "pos": "other",
+            "pronunciation": "[ôda]",
+            "pt": "ou",
+            "lessons": [
+              "l06"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "sons",
+        "kind": "sounds",
+        "title": "Sons novos desta lição",
+        "sounds": [
+          {
+            "letters": "äu",
+            "text": "soa [ói], como eu: heute [hóite]"
+          },
+          {
+            "letters": "Ju-",
+            "text": "j soa [i]: Juni [iúni], Juli [iúli]"
+          },
+          {
+            "letters": "ig final",
+            "text": "soa [ich]: der Wievielte, zwanzig [tsvántsich]"
+          },
+          {
+            "letters": "st",
+            "text": "no início soa [cht]: Stunde [chtúnde]"
+          }
+        ]
+      }
+    ]
+  },
+  "grammar": {
+    "intro": "Três peças: as preposições de tempo, os números ordinais para as datas e os dois jeitos de dizer as horas.",
+    "sections": [
+      {
+        "id": "am-im-um",
+        "title": "am, im, um: quando?",
+        "blocks": [
+          {
+            "type": "table",
+            "columns": [
+              "Preposição",
+              "Usa-se com",
+              "Exemplos"
+            ],
+            "rows": [
+              [
+                "am",
+                "dias da semana, partes do dia, datas, fim de semana",
+                "am Montag, am Abend, am 3. März, am Wochenende"
+              ],
+              [
+                "im",
+                "meses e estações",
+                "im Mai, im Sommer, im Winter"
+              ],
+              [
+                "um",
+                "horas exatas",
+                "um acht Uhr, um halb neun"
+              ]
+            ],
+            "germanColumns": [
+              2
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "tip",
+            "paragraphs": [
+              "**Exceção que você já conhece:** \"de noite, na hora de dormir\" é in der Nacht, não am.",
+              "**Anos** aparecem sozinhos ou com im Jahr: im Jahr 2026."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ordinais",
+        "title": "Os ordinais para as datas",
+        "blocks": [
+          {
+            "type": "table",
+            "columns": [
+              "Data",
+              "der ...",
+              "am ...",
+              "Regra"
+            ],
+            "rows": [
+              [
+                "1.",
+                "der [[erste]]",
+                "am ersten",
+                "irregular"
+              ],
+              [
+                "2.",
+                "der zwei[[te]]",
+                "am zweiten",
+                "número + te"
+              ],
+              [
+                "3.",
+                "der [[dritte]]",
+                "am dritten",
+                "irregular"
+              ],
+              [
+                "7.",
+                "der [[siebte]]",
+                "am siebten",
+                "sieben perde o en"
+              ],
+              [
+                "8.",
+                "der ach[[te]]",
+                "am achten",
+                "só um t"
+              ],
+              [
+                "4. a 19.",
+                "der vier[[te]], zwölf[[te]]",
+                "am vierten",
+                "número + te"
+              ],
+              [
+                "20. a 31.",
+                "der zwanzig[[ste]]",
+                "am einunddreißigsten",
+                "número + ste"
+              ]
+            ],
+            "germanColumns": [
+              1,
+              2
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "tip",
+            "paragraphs": [
+              "**O ponto é o ordinal.** Em alemão, \"3.\" se lê dritte: der 3. März é \"o terceiro de março\". Depois de am, o ordinal ganha um -n: am dritten März."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "as-horas",
+        "title": "As horas: oficial e do dia a dia",
+        "blocks": [
+          {
+            "type": "table",
+            "columns": [
+              "Hora",
+              "Oficial (rádio, trem, horários)",
+              "No dia a dia"
+            ],
+            "rows": [
+              [
+                "8:00",
+                "acht Uhr",
+                "acht (Uhr)"
+              ],
+              [
+                "8:05",
+                "acht Uhr fünf",
+                "fünf nach acht"
+              ],
+              [
+                "8:15",
+                "acht Uhr fünfzehn",
+                "Viertel nach acht"
+              ],
+              [
+                "8:30",
+                "acht Uhr dreißig",
+                "==halb neun=="
+              ],
+              [
+                "8:45",
+                "acht Uhr fünfundvierzig",
+                "Viertel vor neun"
+              ],
+              [
+                "20:30",
+                "zwanzig Uhr dreißig",
+                "halb neun (abends)"
+              ],
+              [
+                "1:00",
+                "ein Uhr",
+                "eins"
+              ]
+            ],
+            "germanColumns": [
+              1,
+              2
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "important",
+            "paragraphs": [
+              "**A armadilha do halb.** halb neun não é 9:30, é 8:30: \"meia hora rumo às nove\". Pense sempre na próxima hora.",
+              "**ein Uhr, não eins Uhr.** Antes de Uhr, eins vira ein, como em einundzwanzig. Sem Uhr, volta a ser eins: Es ist eins."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "l06.A",
+      "letter": "A",
+      "title": "Wie spät ist es?",
+      "instruction": "Escreva do jeito do dia a dia",
+      "kind": "write",
+      "tags": [
+        "horas"
+      ],
+      "items": [
+        {
+          "id": "l06.A.1",
+          "prompt": "3:30",
+          "answers": [
+            [
+              "halb vier"
+            ]
+          ]
+        },
+        {
+          "id": "l06.A.2",
+          "prompt": "6:15",
+          "answers": [
+            [
+              "Viertel nach sechs"
+            ]
+          ]
+        },
+        {
+          "id": "l06.A.3",
+          "prompt": "10:45",
+          "answers": [
+            [
+              "Viertel vor elf"
+            ]
+          ]
+        },
+        {
+          "id": "l06.A.4",
+          "prompt": "1:00",
+          "answers": [
+            [
+              "eins",
+              "ein Uhr"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l06.B",
+      "letter": "B",
+      "title": "Was fehlt?",
+      "instruction": "Complete a sequência",
+      "kind": "fill",
+      "tags": [],
+      "items": [
+        {
+          "id": "l06.B.1",
+          "prompt": "Montag, ___, Mittwoch",
+          "answers": [
+            [
+              "Dienstag"
+            ]
+          ],
+          "tags": [
+            "wochentage"
+          ]
+        },
+        {
+          "id": "l06.B.2",
+          "prompt": "Donnerstag, ___, Samstag",
+          "answers": [
+            [
+              "Freitag"
+            ]
+          ],
+          "tags": [
+            "wochentage"
+          ]
+        },
+        {
+          "id": "l06.B.3",
+          "prompt": "Januar, ___, März",
+          "answers": [
+            [
+              "Februar"
+            ]
+          ],
+          "tags": [
+            "monate"
+          ]
+        },
+        {
+          "id": "l06.B.4",
+          "prompt": "Mai, ___, Juli",
+          "answers": [
+            [
+              "Juni"
+            ]
+          ],
+          "tags": [
+            "monate"
+          ]
+        },
+        {
+          "id": "l06.B.5",
+          "prompt": "Oktober, ___, Dezember",
+          "answers": [
+            [
+              "November"
+            ]
+          ],
+          "tags": [
+            "monate"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l06.C",
+      "letter": "C",
+      "title": "am, im oder um?",
+      "instruction": "Complete",
+      "kind": "fill",
+      "tags": [
+        "am-im-um"
+      ],
+      "items": [
+        {
+          "id": "l06.C.1",
+          "prompt": "___ Montag",
+          "answers": [
+            [
+              "am"
+            ]
+          ]
+        },
+        {
+          "id": "l06.C.2",
+          "prompt": "___ Juli",
+          "answers": [
+            [
+              "im"
+            ]
+          ]
+        },
+        {
+          "id": "l06.C.3",
+          "prompt": "___ acht Uhr",
+          "answers": [
+            [
+              "um"
+            ]
+          ]
+        },
+        {
+          "id": "l06.C.4",
+          "prompt": "___ Winter",
+          "answers": [
+            [
+              "im"
+            ]
+          ]
+        },
+        {
+          "id": "l06.C.5",
+          "prompt": "___ Wochenende",
+          "answers": [
+            [
+              "am"
+            ]
+          ]
+        },
+        {
+          "id": "l06.C.6",
+          "prompt": "___ halb drei",
+          "answers": [
+            [
+              "um"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l06.D",
+      "letter": "D",
+      "title": "Das Datum",
+      "instruction": "Escreva por extenso (ex.: 2.6. = der zweite Juni)",
+      "kind": "write",
+      "tags": [
+        "ordinais"
+      ],
+      "items": [
+        {
+          "id": "l06.D.1",
+          "prompt": "3.5.",
+          "answers": [
+            [
+              "der dritte Mai"
+            ]
+          ]
+        },
+        {
+          "id": "l06.D.2",
+          "prompt": "1.1.",
+          "answers": [
+            [
+              "der erste Januar"
+            ]
+          ]
+        },
+        {
+          "id": "l06.D.3",
+          "prompt": "7.8.",
+          "answers": [
+            [
+              "der siebte August"
+            ]
+          ]
+        },
+        {
+          "id": "l06.D.4",
+          "prompt": "20.12.",
+          "answers": [
+            [
+              "der zwanzigste Dezember"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l06.E",
+      "letter": "E",
+      "title": "Richtig / falsch",
+      "instruction": "Sobre o texto",
+      "kind": "truefalse",
+      "tags": [],
+      "items": [
+        {
+          "id": "l06.E.1",
+          "prompt": "Eine Woche hat sieben Tage.",
+          "answers": [
+            [
+              "R"
+            ]
+          ],
+          "ref": "l06.s01"
+        },
+        {
+          "id": "l06.E.2",
+          "prompt": "Das Wochenende ist Samstag und Sonntag.",
+          "answers": [
+            [
+              "R"
+            ]
+          ],
+          "ref": "l06.s03"
+        },
+        {
+          "id": "l06.E.3",
+          "prompt": "In Deutschland ist im Dezember Sommer.",
+          "answers": [
+            [
+              "F"
+            ]
+          ],
+          "ref": "l06.s13"
+        },
+        {
+          "id": "l06.E.4",
+          "prompt": "Paul hat im Oktober Geburtstag.",
+          "answers": [
+            [
+              "F"
+            ]
+          ],
+          "ref": "l06.s25"
+        },
+        {
+          "id": "l06.E.5",
+          "prompt": "Halb neun ist 8:30.",
+          "answers": [
+            [
+              "R"
+            ]
+          ],
+          "ref": "l06.s21"
+        }
+      ]
+    },
+    {
+      "id": "l06.F",
+      "letter": "F",
+      "title": "Und du?",
+      "instruction": "Responda sobre você",
+      "kind": "open",
+      "tags": [],
+      "items": [
+        {
+          "id": "l06.F.1",
+          "prompt": "Heute ist ___, der ___.",
+          "answers": []
+        },
+        {
+          "id": "l06.F.2",
+          "prompt": "Ich habe am ___ Geburtstag.",
+          "answers": []
+        },
+        {
+          "id": "l06.F.3",
+          "prompt": "Meine Lieblingsjahreszeit ist der ___.",
+          "answers": []
+        }
+      ]
+    }
+  ],
+  "practice": {
+    "sentences": [
+      {
+        "id": "l06.p01",
+        "de": "am Montag",
+        "pt": "na segunda",
+        "altPt": [
+          "na segunda-feira"
+        ],
+        "gaps": [
+          "am"
+        ],
+        "tags": [
+          "am-im-um"
+        ]
+      },
+      {
+        "id": "l06.p02",
+        "de": "am Abend",
+        "pt": "à noite",
+        "gaps": [
+          "am"
+        ],
+        "tags": [
+          "am-im-um"
+        ]
+      },
+      {
+        "id": "l06.p03",
+        "de": "am Wochenende",
+        "pt": "no fim de semana",
+        "gaps": [
+          "am"
+        ],
+        "tags": [
+          "am-im-um"
+        ]
+      },
+      {
+        "id": "l06.p04",
+        "de": "im Mai",
+        "pt": "em maio",
+        "gaps": [
+          "im"
+        ],
+        "tags": [
+          "am-im-um"
+        ]
+      },
+      {
+        "id": "l06.p05",
+        "de": "im Sommer",
+        "pt": "no verão",
+        "gaps": [
+          "im"
+        ],
+        "tags": [
+          "am-im-um"
+        ]
+      },
+      {
+        "id": "l06.p06",
+        "de": "im Winter",
+        "pt": "no inverno",
+        "gaps": [
+          "im"
+        ],
+        "tags": [
+          "am-im-um"
+        ]
+      },
+      {
+        "id": "l06.p07",
+        "de": "um acht Uhr",
+        "pt": "às oito horas",
+        "gaps": [
+          "um"
+        ],
+        "tags": [
+          "am-im-um",
+          "horas"
+        ]
+      },
+      {
+        "id": "l06.p08",
+        "de": "in der Nacht",
+        "pt": "de noite",
+        "gaps": [
+          "in"
+        ],
+        "tags": [
+          "am-im-um"
+        ]
+      },
+      {
+        "id": "l06.p09",
+        "de": "Heute ist der erste Oktober.",
+        "pt": "Hoje é primeiro de outubro.",
+        "gaps": [
+          "erste",
+          "Heute"
+        ],
+        "tags": [
+          "ordinais"
+        ]
+      },
+      {
+        "id": "l06.p10",
+        "de": "Der Wievielte ist heute?",
+        "pt": "Que dia é hoje?",
+        "altPt": [
+          "Que dia do mês é hoje?"
+        ],
+        "tags": [
+          "ordinais"
+        ]
+      },
+      {
+        "id": "l06.p11",
+        "de": "Welcher Tag ist heute?",
+        "pt": "Que dia é hoje?",
+        "altPt": [
+          "Que dia da semana é hoje?"
+        ],
+        "tags": [
+          "wochentage"
+        ]
+      },
+      {
+        "id": "l06.p12",
+        "de": "Ich habe am dritten März Geburtstag.",
+        "pt": "Meu aniversário é no dia três de março.",
+        "gaps": [
+          "am",
+          "dritten",
+          "Geburtstag"
+        ],
+        "tags": [
+          "ordinais",
+          "am-im-um"
+        ]
+      },
+      {
+        "id": "l06.p13",
+        "de": "Es ist halb neun.",
+        "pt": "São oito e trinta.",
+        "altPt": [
+          "São oito e meia."
+        ],
+        "gaps": [
+          "halb"
+        ],
+        "tags": [
+          "horas"
+        ]
+      },
+      {
+        "id": "l06.p14",
+        "de": "Es ist Viertel nach acht.",
+        "pt": "São oito e quinze.",
+        "gaps": [
+          "Viertel",
+          "nach"
+        ],
+        "tags": [
+          "horas"
+        ]
+      },
+      {
+        "id": "l06.p15",
+        "de": "Es ist Viertel vor neun.",
+        "pt": "São oito e quarenta e cinco.",
+        "altPt": [
+          "É um quarto para as nove."
+        ],
+        "gaps": [
+          "Viertel",
+          "vor"
+        ],
+        "tags": [
+          "horas"
+        ]
+      },
+      {
+        "id": "l06.p16",
+        "de": "Es ist ein Uhr.",
+        "pt": "É uma hora.",
+        "gaps": [
+          "ein"
+        ],
+        "tags": [
+          "horas"
+        ]
+      },
+      {
+        "id": "l06.p17",
+        "de": "Es ist eins.",
+        "pt": "É uma hora.",
+        "tags": [
+          "horas"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,2076 @@
+{
+  "id": "l12",
+  "number": 12,
+  "title": "Die Wohnung",
+  "subtitle": "Cômodos, móveis e as coisas da casa",
+  "navLabel": "Casa e móveis",
+  "goal": "Ao final desta lição você vai nomear os cômodos e os móveis, dizer o que tem em cada lugar (es gibt), onde as coisas estão (im, in der), dar sua opinião (Ich finde ... schön) e usar três verbos novos: besuchen, kaufen e finden.",
+  "pages": [
+    103,
+    113
+  ],
+  "lesetext": {
+    "intro": "A planta mostra o apartamento da Anna visto de cima, com a entrada embaixo. Siga o texto com o dedo no desenho: esquerda, direita, em frente. O lugar marcado com ? é importante para a história.",
+    "blocks": [
+      {
+        "id": "l12.b1",
+        "sentences": [
+          {
+            "id": "l12.s01",
+            "de": "Heute besucht Paul Anna.",
+            "pt": "Hoje Paul visita Anna.",
+            "notes": [
+              {
+                "anchor": "besucht",
+                "term": "besuchen",
+                "text": "visitar"
+              }
+            ],
+            "tags": [
+              "besuchen"
+            ]
+          },
+          {
+            "id": "l12.s02",
+            "de": "Er kennt ihre Wohnung noch nicht.",
+            "pt": "Ele ainda não conhece o apartamento dela.",
+            "notes": [
+              {
+                "anchor": "kennt",
+                "term": "kennt ... noch nicht",
+                "text": "ainda não conhece"
+              }
+            ],
+            "tags": [
+              "palavras-curtas"
+            ]
+          },
+          {
+            "id": "l12.s03",
+            "de": "Anna zeigt Paul die Wohnung.",
+            "pt": "Anna mostra o apartamento para Paul.",
+            "notes": [
+              {
+                "anchor": "zeigt",
+                "term": "zeigen",
+                "text": "mostrar"
+              }
+            ],
+            "tags": []
+          },
+          {
+            "id": "l12.s04",
+            "speaker": "Anna",
+            "de": "Komm rein! Hier ist der Flur.",
+            "pt": "Entra! Aqui é o corredor.",
+            "notes": [
+              {
+                "anchor": "Flur",
+                "term": "der Flur",
+                "text": "corredor, hall"
+              }
+            ],
+            "tags": []
+          },
+          {
+            "id": "l12.s05",
+            "speaker": "Anna",
+            "de": "Links ist das Bad, rechts ist die Küche.",
+            "pt": "À esquerda é o banheiro, à direita é a cozinha.",
+            "notes": [
+              {
+                "anchor": "Links",
+                "term": "links / rechts",
+                "text": "à esquerda / à direita"
+              }
+            ],
+            "tags": [
+              "onde"
+            ]
+          },
+          {
+            "id": "l12.s06",
+            "speaker": "Paul",
+            "de": "Und geradeaus?",
+            "pt": "E em frente?",
+            "practice": false,
+            "notes": [
+              {
+                "anchor": "geradeaus",
+                "term": "geradeaus",
+                "text": "em frente"
+              }
+            ],
+            "tags": [
+              "onde"
+            ]
+          },
+          {
+            "id": "l12.s07",
+            "speaker": "Anna",
+            "de": "Geradeaus ist das Wohnzimmer, und hinten rechts ist das Schlafzimmer.",
+            "pt": "Em frente é a sala, e no fundo, à direita, é o quarto.",
+            "notes": [
+              {
+                "anchor": "hinten",
+                "term": "hinten",
+                "text": "no fundo, atrás"
+              },
+              {
+                "anchor": "Wohnzimmer",
+                "term": "das Zimmer",
+                "text": "cômodo, quarto"
+              }
+            ],
+            "tags": [
+              "onde",
+              "compostas"
+            ]
+          }
+        ],
+        "heading": "Samstag, 15 Uhr · Der Besuch"
+      },
+      {
+        "id": "l12.b2",
+        "sentences": [
+          {
+            "id": "l12.s08",
+            "de": "Das Wohnzimmer ist groß und hell: es hat zwei Fenster.",
+            "pt": "A sala é grande e clara: tem duas janelas.",
+            "notes": [
+              {
+                "anchor": "hell",
+                "term": "hell",
+                "text": "claro, iluminado"
+              },
+              {
+                "anchor": "Fenster",
+                "term": "das Fenster",
+                "text": "janela"
+              }
+            ],
+            "tags": []
+          },
+          {
+            "id": "l12.s09",
+            "de": "Im Wohnzimmer gibt es ein Sofa, einen Tisch und ein Regal mit vielen Büchern.",
+            "pt": "Na sala há um sofá, uma mesa e uma estante com muitos livros.",
+            "notes": [
+              {
+                "anchor": "Im",
+                "term": "im",
+                "text": "no, na (in + dem)"
+              },
+              {
+                "anchor": "gibt es",
+                "term": "es gibt",
+                "text": "há, tem"
+              },
+              {
+                "anchor": "Regal",
+                "term": "das Regal",
+                "text": "estante"
+              }
+            ],
+            "tags": [
+              "es-gibt",
+              "im-in-der"
+            ]
+          },
+          {
+            "id": "l12.s10",
+            "de": "Das Schlafzimmer ist klein.",
+            "pt": "O quarto é pequeno.",
+            "notes": [],
+            "tags": [
+              "compostas"
+            ]
+          },
+          {
+            "id": "l12.s11",
+            "de": "Da gibt es ein Bett, einen Schrank und eine Lampe.",
+            "pt": "Lá há uma cama, um armário e uma luminária.",
+            "notes": [
+              {
+                "anchor": "Bett",
+                "term": "das Bett / der Schrank",
+                "text": "cama / armário"
+              }
+            ],
+            "tags": [
+              "es-gibt"
+            ]
+          },
+          {
+            "id": "l12.s12",
+            "de": "In der Küche gibt es einen Kühlschrank, einen Herd und einen Tisch mit zwei Stühlen.",
+            "pt": "Na cozinha há uma geladeira, um fogão e uma mesa com duas cadeiras.",
+            "notes": [
+              {
+                "anchor": "In der",
+                "term": "in der",
+                "text": "na, no (com die)"
+              },
+              {
+                "anchor": "Kühlschrank",
+                "term": "der Kühlschrank",
+                "text": "geladeira"
+              },
+              {
+                "anchor": "Herd",
+                "term": "der Herd",
+                "text": "fogão"
+              },
+              {
+                "anchor": "Stühlen",
+                "term": "der Stuhl",
+                "text": "cadeira; pl. Stühle"
+              }
+            ],
+            "tags": [
+              "es-gibt",
+              "im-in-der"
+            ]
+          },
+          {
+            "id": "l12.s13",
+            "de": "Das Bad ist sehr klein: es gibt eine Dusche, aber keine Badewanne.",
+            "pt": "O banheiro é muito pequeno: tem chuveiro, mas não tem banheira.",
+            "notes": [
+              {
+                "anchor": "Dusche",
+                "term": "die Dusche",
+                "text": "chuveiro, box"
+              },
+              {
+                "anchor": "Badewanne",
+                "term": "die Badewanne",
+                "text": "banheira"
+              }
+            ],
+            "tags": [
+              "es-gibt"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "l12.b3",
+        "sentences": [
+          {
+            "id": "l12.s14",
+            "speaker": "Anna",
+            "de": "Wie findest du meine Wohnung?",
+            "pt": "O que você acha do meu apartamento?",
+            "notes": [
+              {
+                "anchor": "Wie findest du",
+                "term": "Wie findest du ...?",
+                "text": "o que você acha de ...?"
+              }
+            ],
+            "tags": [
+              "finden"
+            ]
+          },
+          {
+            "id": "l12.s15",
+            "speaker": "Paul",
+            "de": "Ich finde sie sehr schön! Und gemütlich.",
+            "pt": "Acho muito bonito! E aconchegante.",
+            "notes": [
+              {
+                "anchor": "Ich finde sie",
+                "term": "Ich finde sie ...",
+                "text": "eu acho ela (a casa) ..."
+              },
+              {
+                "anchor": "gemütlich",
+                "term": "gemütlich",
+                "text": "aconchegante"
+              }
+            ],
+            "tags": [
+              "finden",
+              "ihn-sie-es"
+            ]
+          },
+          {
+            "id": "l12.s16",
+            "speaker": "Anna",
+            "de": "Danke! Aber im Wohnzimmer fehlt noch etwas. Ich brauche einen Sessel.",
+            "pt": "Obrigada! Mas ainda falta uma coisa na sala. Preciso de uma poltrona.",
+            "notes": [
+              {
+                "anchor": "fehlt noch etwas",
+                "term": "fehlt noch etwas",
+                "text": "ainda falta algo"
+              },
+              {
+                "anchor": "brauche",
+                "term": "brauchen",
+                "text": "precisar"
+              },
+              {
+                "anchor": "Sessel",
+                "term": "der Sessel",
+                "text": "poltrona"
+              }
+            ],
+            "tags": [
+              "im-in-der"
+            ]
+          },
+          {
+            "id": "l12.s17",
+            "speaker": "Paul",
+            "de": "Dann kaufen wir heute einen Sessel! Ich kenne ein Möbelhaus.",
+            "pt": "Então vamos comprar uma poltrona hoje! Conheço uma loja de móveis.",
+            "notes": [
+              {
+                "anchor": "kaufen",
+                "term": "kaufen",
+                "text": "comprar"
+              },
+              {
+                "anchor": "Möbelhaus",
+                "term": "das Möbelhaus",
+                "text": "loja de móveis"
+              }
+            ],
+            "tags": [
+              "kaufen"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "l12.b4",
+        "sentences": [
+          {
+            "id": "l12.s18",
+            "speaker": "Anna",
+            "de": "Was kostet der graue Sessel?",
+            "pt": "Quanto custa a poltrona cinza?",
+            "notes": [
+              {
+                "anchor": "graue",
+                "term": "grau",
+                "text": "cinza (o graue Sessel: a poltrona cinza)"
+              }
+            ],
+            "tags": [
+              "preco"
+            ]
+          },
+          {
+            "id": "l12.s19",
+            "speaker": "Verkäufer",
+            "de": "Hundertneunundneunzig Euro.",
+            "pt": "Cento e noventa e nove euros.",
+            "notes": [],
+            "tags": []
+          },
+          {
+            "id": "l12.s20",
+            "speaker": "Anna",
+            "de": "Das ist zu teuer!",
+            "pt": "É caro demais!",
+            "notes": [
+              {
+                "anchor": "teuer",
+                "term": "teuer",
+                "text": "caro"
+              }
+            ],
+            "tags": []
+          },
+          {
+            "id": "l12.s21",
+            "speaker": "Paul",
+            "de": "Hier ist noch ein Sessel. Er ist rot und kostet nur neunundachtzig Euro. Wie findest du ihn?",
+            "pt": "Aqui tem outra poltrona. Ela é vermelha e custa só oitenta e nove euros. O que você acha dela?",
+            "notes": [
+              {
+                "anchor": "ihn",
+                "term": "ihn",
+                "text": "ele, o (der Sessel como objeto)"
+              }
+            ],
+            "tags": [
+              "ihn-sie-es"
+            ]
+          },
+          {
+            "id": "l12.s22",
+            "speaker": "Anna",
+            "de": "Ich finde ihn super! Und er ist billig. Den kaufe ich!",
+            "pt": "Acho ótima! E é barata. Essa eu levo!",
+            "notes": [
+              {
+                "anchor": "billig",
+                "term": "billig",
+                "text": "barato"
+              },
+              {
+                "anchor": "Den kaufe ich",
+                "term": "Den kaufe ich!",
+                "text": "esse eu levo!"
+              }
+            ],
+            "tags": [
+              "ihn-sie-es",
+              "kaufen"
+            ]
+          },
+          {
+            "id": "l12.s23",
+            "speaker": "Paul",
+            "de": "Und brauchst du auch einen Teppich?",
+            "pt": "E você também precisa de um tapete?",
+            "notes": [
+              {
+                "anchor": "Teppich",
+                "term": "der Teppich",
+                "text": "tapete"
+              }
+            ],
+            "tags": []
+          },
+          {
+            "id": "l12.s24",
+            "speaker": "Anna",
+            "de": "Ja, aber heute nicht. Der Teppich kostet hundertzwanzig Euro. Das ist zu viel.",
+            "pt": "Sim, mas hoje não. O tapete custa cento e vinte euros. É demais.",
+            "notes": [],
+            "tags": [
+              "preco"
+            ]
+          }
+        ],
+        "heading": "17 Uhr · Im Möbelhaus"
+      },
+      {
+        "id": "l12.b5",
+        "sentences": [
+          {
+            "id": "l12.s25",
+            "speaker": "Anna",
+            "de": "Paul, ich finde meinen Schlüssel nicht! Ist er im Wohnzimmer?",
+            "pt": "Paul, não acho a minha chave! Está na sala?",
+            "notes": [
+              {
+                "anchor": "finde",
+                "term": "finden",
+                "text": "aqui: encontrar, achar algo perdido"
+              }
+            ],
+            "tags": [
+              "finden",
+              "im-in-der"
+            ]
+          },
+          {
+            "id": "l12.s26",
+            "speaker": "Paul",
+            "de": "Nein, im Wohnzimmer ist er nicht. Und in der Küche auch nicht.",
+            "pt": "Não, na sala não está. E na cozinha também não.",
+            "notes": [],
+            "tags": [
+              "im-in-der"
+            ]
+          },
+          {
+            "id": "l12.s27",
+            "speaker": "Anna",
+            "de": "Ist er im Schlafzimmer? Im Schrank?",
+            "pt": "Está no quarto? No armário?",
+            "notes": [],
+            "tags": [
+              "im-in-der"
+            ]
+          },
+          {
+            "id": "l12.s28",
+            "speaker": "Paul",
+            "de": "Moment ... Hier ist er! Im Bad!",
+            "pt": "Um momento ... Aqui está! No banheiro!",
+            "notes": [
+              {
+                "anchor": "Moment",
+                "term": "Moment!",
+                "text": "um momento!"
+              }
+            ],
+            "tags": [
+              "im-in-der"
+            ]
+          },
+          {
+            "id": "l12.s29",
+            "speaker": "Anna",
+            "de": "Du findest immer alles!",
+            "pt": "Você sempre acha tudo!",
+            "notes": [
+              {
+                "anchor": "immer",
+                "term": "immer / nie",
+                "text": "sempre / nunca"
+              }
+            ],
+            "tags": [
+              "finden",
+              "frequencia"
+            ]
+          },
+          {
+            "id": "l12.s30",
+            "speaker": "Paul",
+            "de": "Und du findest nie deinen Schlüssel!",
+            "pt": "E você nunca acha a sua chave!",
+            "notes": [],
+            "tags": [
+              "finden",
+              "frequencia"
+            ]
+          }
+        ],
+        "heading": "20 Uhr · Wo ist der Schlüssel?"
+      }
+    ]
+  },
+  "vocabulary": {
+    "intro": "Repare na cor dos artigos: em palavras compostas, como Kühlschrank (Kühl + Schrank), o artigo vem sempre da última parte.",
+    "groups": [
+      {
+        "id": "die-zimmer",
+        "kind": "entries",
+        "title": "Die Zimmer",
+        "subtitle": "os cômodos",
+        "entries": [
+          {
+            "id": "v.zimmer",
+            "de": "Zimmer",
+            "article": "das",
+            "plural": "Zimmer",
+            "pos": "noun",
+            "pronunciation": "[tsíma]",
+            "pt": "cômodo, quarto",
+            "lessons": [
+              "l12"
+            ]
+          },
+          {
+            "id": "v.wohnzimmer",
+            "de": "Wohnzimmer",
+            "article": "das",
+            "plural": "Wohnzimmer",
+            "pos": "noun",
+            "pronunciation": "[vônztsima]",
+            "pt": "sala de estar",
+            "lessons": [
+              "l12"
+            ]
+          },
+          {
+            "id": "v.schlafzimmer",
+            "de": "Schlafzimmer",
+            "article": "das",
+            "plural": "Schlafzimmer",
+            "pos": "noun",
+            "pronunciation": "[chláftsima]",
+            "pt": "quarto de dormir",
+            "lessons": [
+              "l12"
+            ]
+          },
+          {
+            "id": "v.kinderzimmer",
+            "de": "Kinderzimmer",
+            "article": "das",
+            "plural": "Kinderzimmer",
+            "pos": "noun",
+            "pronunciation": "[kíndertsima]",
+            "pt": "quarto das crianças",
+            "lessons": [
+              "l12"
+            ]
+          },
+          {
+            "id": "v.arbeitszimmer",
+            "de": "Arbeitszimmer",
+            "article": "das",
+            "plural": "Arbeitszimmer",
+            "pos": "noun",
+            "pronunciation": "[árbaitstsima]",
+            "pt": "escritório",
+            "lessons": [
+              "l12"
+            ]
+          },
+          {
+            "id": "v.kueche",
+            "de": "Küche",
+            "article": "die",
+            "plural": "Küchen",
+            "pos": "noun",
+            "pronunciation": "[küche]",
+            "pt": "cozinha",
+            "lessons": [
+              "l12"
+            ]
+          },
+          {
+            "id": "v.bad",
+            "de": "Bad",
+            "article": "das",
+            "plural": "Bäder",
+            "pos": "noun",
+            "pronunciation": "[bat]",
+            "pt": "banheiro",
+            "lessons": [
+              "l12"
+            ]
+          },
+          {
+            "id": "v.toilette",
+            "de": "Toilette",
+            "article": "die",
+            "plural": "Toiletten",
+            "pos": "noun",
+            "pronunciation": "[toaléte]",
+            "pt": "vaso; banheiro",
+            "lessons": [
+              "l12"
+            ]
+          },
+          {
+            "id": "v.flur",
+            "de": "Flur",
+            "article": "der",
+            "plural": "Flure",
+            "pos": "noun",
+            "pronunciation": "[flua]",
+            "pt": "corredor, hall",
+            "lessons": [
+              "l12"
+            ]
+          },
+          {
+            "id": "v.balkon",
+            "de": "Balkon",
+            "article": "der",
+            "plural": "Balkone",
+            "pos": "noun",
+            "pronunciation": "[balkón]",
+            "pt": "sacada",
+            "lessons": [
+              "l12"
+            ]
+          },
+          {
+            "id": "v.garten",
+            "de": "Garten",
+            "article": "der",
+            "plural": "Gärten",
+            "pos": "noun",
+            "pronunciation": "[gárten]",
+            "pt": "jardim, quintal",
+            "lessons": [
+              "l12"
+            ]
+          },
+          {
+            "id": "v.keller",
+            "de": "Keller",
+            "article": "der",
+            "plural": "Keller",
+            "pos": "noun",
+            "pronunciation": "[kéla]",
+            "pt": "porão",
+            "lessons": [
+              "l12"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "die-moebel",
+        "kind": "entries",
+        "title": "Die Möbel",
+        "subtitle": "os móveis",
+        "entries": [
+          {
+            "id": "v.bett",
+            "de": "Bett",
+            "article": "das",
+            "pos": "noun",
+            "pronunciation": "[bét]",
+            "pt": "cama",
+            "lessons": [
+              "l12"
+            ]
+          },
+          {
+            "id": "v.sofa",
+            "de": "Sofa",
+            "article": "das",
+            "pos": "noun",
+            "pronunciation": "[zôfa]",
+            "pt": "sofá",
+            "lessons": [
+              "l12"
+            ]
+          },
+          {
+            "id": "v.sessel",
+            "de": "Sessel",
+            "article": "der",
+            "pos": "noun",
+            "pronunciation": "[zésel]",
+            "pt": "poltrona",
+            "lessons": [
+              "l12"
+            ]
+          },
+          {
+            "id": "v.tisch-l12",
+            "de": "Tisch",
+            "article": "der",
+            "pos": "noun",
+            "pronunciation": "[tich]",
+            "pt": "mesa",
+            "lessons": [
+              "l12"
+            ]
+          },
+          {
+            "id": "v.stuhl",
+            "de": "Stuhl",
+            "article": "der",
+            "pos": "noun",
+            "pronunciation": "[chtúl]",
+            "pt": "cadeira",
+            "lessons": [
+              "l12"
+            ]
+          },
+          {
+            "id": "v.schrank",
+            "de": "Schrank",
+            "article": "der",
+            "pos": "noun",
+            "pronunciation": "[chrank]",
+            "pt": "armário",
+            "lessons": [
+              "l12"
+            ]
+          },
+          {
+            "id": "v.regal",
+            "de": "Regal",
+            "article": "das",
+            "pos": "noun",
+            "pronunciation": "[reguál]",
+            "pt": "estante",
+            "lessons": [
+              "l12"
+            ]
+          },
+          {
+            "id": "v.lampe",
+            "de": "Lampe",
+            "article": "die",
+            "pos": "noun",
+            "pronunciation": "[lámpe]",
+            "pt": "luminária",
+            "lessons": [
+              "l12"
+            ]
+          },
+          {
+            "id": "v.teppich",
+            "de": "Teppich",
+            "article": "der",
+            "pos": "noun",
+            "pronunciation": "[tépich]",
+            "pt": "tapete",
+            "lessons": [
+              "l12"
+            ]
+          },
+          {
+            "id": "v.fernseher",
+            "de": "Fernseher",
+            "article": "der",
+            "pos": "noun",
+            "pronunciation": "[férnzêa]",
+            "pt": "televisão",
+            "lessons": [
+              "l12"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "kueche-bad-und-mehr",
+        "kind": "entries",
+        "title": "Küche, Bad und mehr",
+        "entries": [
+          {
+            "id": "v.kuehlschrank",
+            "de": "Kühlschrank",
+            "article": "der",
+            "pos": "noun",
+            "pronunciation": "[külchrank]",
+            "pt": "geladeira",
+            "lessons": [
+              "l12"
+            ]
+          },
+          {
+            "id": "v.herd",
+            "de": "Herd",
+            "article": "der",
+            "pos": "noun",
+            "pronunciation": "[hêrt]",
+            "pt": "fogão",
+            "lessons": [
+              "l12"
+            ]
+          },
+          {
+            "id": "v.dusche",
+            "de": "Dusche",
+            "article": "die",
+            "pos": "noun",
+            "pronunciation": "[dúche]",
+            "pt": "chuveiro",
+            "lessons": [
+              "l12"
+            ]
+          },
+          {
+            "id": "v.badewanne",
+            "de": "Badewanne",
+            "article": "die",
+            "pos": "noun",
+            "pronunciation": "[bádevane]",
+            "pt": "banheira",
+            "lessons": [
+              "l12"
+            ]
+          },
+          {
+            "id": "v.spiegel",
+            "de": "Spiegel",
+            "article": "der",
+            "pos": "noun",
+            "pronunciation": "[chpíguel]",
+            "pt": "espelho",
+            "lessons": [
+              "l12"
+            ]
+          },
+          {
+            "id": "v.fenster",
+            "de": "Fenster",
+            "article": "das",
+            "pos": "noun",
+            "pronunciation": "[fénsta]",
+            "pt": "janela",
+            "lessons": [
+              "l12"
+            ]
+          },
+          {
+            "id": "v.tuer",
+            "de": "Tür",
+            "article": "die",
+            "pos": "noun",
+            "pronunciation": "[tüa]",
+            "pt": "porta",
+            "lessons": [
+              "l12"
+            ]
+          },
+          {
+            "id": "v.schluessel-l12",
+            "de": "Schlüssel",
+            "article": "der",
+            "pos": "noun",
+            "pronunciation": "[chlüssel]",
+            "pt": "chave",
+            "lessons": [
+              "l12"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "verbos-novos",
+        "kind": "entries",
+        "title": "Os três verbos novos e mais dois",
+        "entries": [
+          {
+            "id": "v.besuchen",
+            "de": "besuchen",
+            "pos": "verb",
+            "pronunciation": "[bezúrren]",
+            "pt": "visitar",
+            "lessons": [
+              "l12"
+            ],
+            "examples": [
+              {
+                "de": "Paul besucht Anna."
+              }
+            ]
+          },
+          {
+            "id": "v.kaufen",
+            "de": "kaufen",
+            "pos": "verb",
+            "pronunciation": "[káufen]",
+            "pt": "comprar",
+            "lessons": [
+              "l12"
+            ],
+            "examples": [
+              {
+                "de": "Ich kaufe einen Sessel."
+              }
+            ]
+          },
+          {
+            "id": "v.finden",
+            "de": "finden",
+            "pos": "verb",
+            "pronunciation": "[fínden]",
+            "pt": "1) encontrar 2) achar (opinião)",
+            "lessons": [
+              "l12"
+            ],
+            "examples": [
+              {
+                "de": "Ich finde den Schlüssel. / Ich finde die Wohnung schön."
+              }
+            ]
+          },
+          {
+            "id": "v.brauchen",
+            "de": "brauchen",
+            "pos": "verb",
+            "pronunciation": "[bráurren]",
+            "pt": "precisar",
+            "lessons": [
+              "l12"
+            ],
+            "examples": [
+              {
+                "de": "Ich brauche einen Tisch."
+              }
+            ]
+          },
+          {
+            "id": "v.zeigen",
+            "de": "zeigen",
+            "pos": "verb",
+            "pronunciation": "[tsáiguen]",
+            "pt": "mostrar",
+            "lessons": [
+              "l12"
+            ],
+            "examples": [
+              {
+                "de": "Anna zeigt die Wohnung."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "como-e-a-casa",
+        "kind": "entries",
+        "title": "Como é a casa?",
+        "subtitle": "adjetivos",
+        "entries": [
+          {
+            "id": "v.gross-klein",
+            "de": "groß / klein",
+            "pos": "adj",
+            "pronunciation": "[grôs / kláin]",
+            "pt": "grande / pequeno",
+            "lessons": [
+              "l12"
+            ]
+          },
+          {
+            "id": "v.hell-dunkel",
+            "de": "hell / dunkel",
+            "pos": "adj",
+            "pronunciation": "[hél / dúnkel]",
+            "pt": "claro / escuro",
+            "lessons": [
+              "l12"
+            ]
+          },
+          {
+            "id": "v.neu-alt",
+            "de": "neu / alt",
+            "pos": "adj",
+            "pronunciation": "[nói / alt]",
+            "pt": "novo / velho",
+            "lessons": [
+              "l12"
+            ]
+          },
+          {
+            "id": "v.schoen",
+            "de": "schön",
+            "pos": "adj",
+            "pronunciation": "[chön]",
+            "pt": "bonito",
+            "lessons": [
+              "l12"
+            ]
+          },
+          {
+            "id": "v.gemuetlich",
+            "de": "gemütlich",
+            "pos": "adj",
+            "pronunciation": "[guemütlich]",
+            "pt": "aconchegante",
+            "lessons": [
+              "l12"
+            ]
+          },
+          {
+            "id": "v.teuer-billig",
+            "de": "teuer / billig",
+            "pos": "adj",
+            "pronunciation": "[tóia / bílich]",
+            "pt": "caro / barato",
+            "lessons": [
+              "l12"
+            ]
+          },
+          {
+            "id": "v.leer",
+            "de": "leer",
+            "pos": "adj",
+            "pronunciation": "[lêa]",
+            "pt": "vazio",
+            "lessons": [
+              "l12"
+            ]
+          },
+          {
+            "id": "v.praktisch",
+            "de": "praktisch",
+            "pos": "adj",
+            "pronunciation": "[práktich]",
+            "pt": "prático",
+            "lessons": [
+              "l12"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "onde",
+        "kind": "entries",
+        "title": "Onde?",
+        "entries": [
+          {
+            "id": "v.links",
+            "de": "links",
+            "pos": "adv",
+            "pronunciation": "[links]",
+            "pt": "à esquerda",
+            "lessons": [
+              "l12"
+            ]
+          },
+          {
+            "id": "v.rechts",
+            "de": "rechts",
+            "pos": "adv",
+            "pronunciation": "[rechts]",
+            "pt": "à direita",
+            "lessons": [
+              "l12"
+            ]
+          },
+          {
+            "id": "v.geradeaus",
+            "de": "geradeaus",
+            "pos": "adv",
+            "pronunciation": "[gueradeáus]",
+            "pt": "em frente",
+            "lessons": [
+              "l12"
+            ]
+          },
+          {
+            "id": "v.hinten-vorne",
+            "de": "hinten / vorne",
+            "pos": "adv",
+            "pronunciation": "[hínten / fórne]",
+            "pt": "no fundo / na frente",
+            "lessons": [
+              "l12"
+            ]
+          },
+          {
+            "id": "v.oben-unten-l12",
+            "de": "oben / unten",
+            "pos": "adv",
+            "pronunciation": "[ôben / únten]",
+            "pt": "em cima / embaixo",
+            "lessons": [
+              "l12"
+            ]
+          },
+          {
+            "id": "v.im-in-der",
+            "de": "im / in der",
+            "pos": "adv",
+            "pronunciation": "[im / in dêa]",
+            "pt": "no, na",
+            "lessons": [
+              "l12"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "sons",
+        "kind": "sounds",
+        "title": "Sons novos desta lição",
+        "sounds": [
+          {
+            "letters": "-zimmer",
+            "text": "z soa [ts]: [tsíma]; Wohnzimmer [vôn-tsima]"
+          },
+          {
+            "letters": "ü",
+            "text": "Küche, Kühlschrank, Tür, Stühle: \"i\" com lábios de \"u\""
+          },
+          {
+            "letters": "-ig final",
+            "text": "billig [bílich], com o ch chiado"
+          },
+          {
+            "letters": "eu",
+            "text": "teuer [tóia]: soa [ói]"
+          }
+        ]
+      }
+    ]
+  },
+  "grammar": {
+    "intro": "Cinco ferramentas para falar da casa: es gibt, im e in der, os dois sentidos de finden, o pronome ihn e a regra do artigo nas palavras compostas.",
+    "sections": [
+      {
+        "id": "es-gibt",
+        "title": "es gibt: há, tem, existe",
+        "blocks": [
+          {
+            "type": "table",
+            "columns": [
+              "Artigo",
+              "es gibt ...",
+              "es gibt kein ..."
+            ],
+            "rows": [
+              [
+                "der Tisch",
+                "Es gibt ein[[en]] Tisch.",
+                "Es gibt kein[[en]] Tisch."
+              ],
+              [
+                "die Dusche",
+                "Es gibt eine Dusche.",
+                "Es gibt keine Badewanne."
+              ],
+              [
+                "das Bett",
+                "Es gibt ein Bett.",
+                "Es gibt kein Sofa."
+              ],
+              [
+                "die Stühle (pl.)",
+                "Es gibt zwei Stühle.",
+                "Es gibt keine Stühle."
+              ]
+            ],
+            "germanColumns": [
+              1,
+              2
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "important",
+            "paragraphs": [
+              "**es gibt nunca muda:** nem no plural (Es gibt zwei Fenster). Depois dele vem o mesmo -en do haben: einen Tisch. Para perguntar: Gibt es einen Balkon? Com lugar na frente, o verbo continua em segundo: Im Wohnzimmer gibt es ein Sofa."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "im-ou-in-der",
+        "title": "Wo? im ou in der",
+        "blocks": [
+          {
+            "type": "table",
+            "columns": [
+              "Artigo",
+              "Onde?",
+              "Exemplos"
+            ],
+            "rows": [
+              [
+                "der Flur, Schrank",
+                "[[im]]",
+                "im Flur, im Schrank"
+              ],
+              [
+                "das Bad, Wohnzimmer",
+                "[[im]]",
+                "im Bad, im Wohnzimmer"
+              ],
+              [
+                "die Küche, Wohnung",
+                "[[in der]]",
+                "in der Küche, in der Wohnung"
+              ]
+            ],
+            "germanColumns": [
+              1,
+              2
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "tip",
+            "paragraphs": [
+              "**im = in + dem.** Depois de in, para dizer onde algo está, der e das viram dem e die vira der. É o caso dativo, que veremos com calma depois; por enquanto guarde: **der e das → im, die → in der**. Você já conhecia in der Schule e in der Bergstraße."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "finden-kaufen-besuchen",
+        "title": "finden, kaufen, besuchen",
+        "blocks": [
+          {
+            "type": "table",
+            "columns": [
+              "Pessoa",
+              "besuchen",
+              "kaufen",
+              "finden"
+            ],
+            "rows": [
+              [
+                "ich",
+                "besuch[[e]]",
+                "kauf[[e]]",
+                "find[[e]]"
+              ],
+              [
+                "du",
+                "besuch[[st]]",
+                "kauf[[st]]",
+                "find[[est]]"
+              ],
+              [
+                "er · sie · es",
+                "besuch[[t]]",
+                "kauf[[t]]",
+                "find[[et]]"
+              ],
+              [
+                "wir",
+                "besuch[[en]]",
+                "kauf[[en]]",
+                "find[[en]]"
+              ],
+              [
+                "ihr",
+                "besuch[[t]]",
+                "kauf[[t]]",
+                "find[[et]]"
+              ],
+              [
+                "sie · Sie",
+                "besuch[[en]]",
+                "kauf[[en]]",
+                "find[[en]]"
+              ]
+            ],
+            "germanColumns": [
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "important",
+            "paragraphs": [
+              "**Os três são regulares**, com as terminações da lição 10. Só o finden ganha um **-e-** extra em du findest, er findet, ihr findet: sem ele, \"findst\" e \"findt\" seriam impronunciáveis. Vale para todo verbo com radical em -d ou -t: arbeiten → du arbeitest.",
+              "**finden tem dois sentidos.** Encontrar: Ich finde meinen Schlüssel nicht. Achar, opinar: Ich finde die Wohnung schön. Wie findest du ...? O português também usa \"achar\" para os dois."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ihn-sie-es",
+        "title": "ihn, sie, es: a coisa como objeto",
+        "blocks": [
+          {
+            "type": "table",
+            "columns": [
+              "A coisa",
+              "Pergunta",
+              "Resposta"
+            ],
+            "rows": [
+              [
+                "der Sessel",
+                "Wie findest du den Sessel?",
+                "Ich finde [[ihn]] schön."
+              ],
+              [
+                "die Wohnung",
+                "Wie findest du die Wohnung?",
+                "Ich finde [[sie]] schön."
+              ],
+              [
+                "das Sofa",
+                "Wie findest du das Sofa?",
+                "Ich finde [[es]] schön."
+              ]
+            ],
+            "germanColumns": [
+              1,
+              2
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "tip",
+            "paragraphs": [
+              "**Em alemão, coisas também são \"ele\" e \"ela\"**, conforme o artigo. Como objeto, só o masculino muda: er vira ihn, o mesmo -n de einen e den. Por isso Anna diz Wie findest du ihn? sobre o Sessel.",
+              "**Palavras compostas:** o artigo vem da última peça. das Zimmer → das Wohnzimmer, das Schlafzimmer; der Schrank → der Kühlschrank; die Wanne → die Badewanne; das Haus → das Möbelhaus."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "l12.A",
+      "letter": "A",
+      "title": "Die Wohnung",
+      "instruction": "Escreva o nome de cada cômodo com o artigo",
+      "kind": "write",
+      "tags": [
+        "compostas",
+        "artigos"
+      ],
+      "items": [
+        {
+          "id": "l12.A.1",
+          "prompt": "1 (sala de estar)",
+          "answers": [
+            [
+              "das Wohnzimmer"
+            ]
+          ]
+        },
+        {
+          "id": "l12.A.2",
+          "prompt": "2 (quarto de dormir)",
+          "answers": [
+            [
+              "das Schlafzimmer"
+            ]
+          ]
+        },
+        {
+          "id": "l12.A.3",
+          "prompt": "3 (banheiro)",
+          "answers": [
+            [
+              "das Bad"
+            ]
+          ]
+        },
+        {
+          "id": "l12.A.4",
+          "prompt": "4 (corredor, hall)",
+          "answers": [
+            [
+              "der Flur"
+            ]
+          ]
+        },
+        {
+          "id": "l12.A.5",
+          "prompt": "5 (cozinha)",
+          "answers": [
+            [
+              "die Küche"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l12.B",
+      "letter": "B",
+      "title": "im oder in der?",
+      "instruction": "Onde está?",
+      "kind": "fill",
+      "tags": [
+        "im-in-der"
+      ],
+      "items": [
+        {
+          "id": "l12.B.1",
+          "prompt": "Das Bett ist ___ Schlafzimmer.",
+          "answers": [
+            [
+              "im"
+            ]
+          ]
+        },
+        {
+          "id": "l12.B.2",
+          "prompt": "Der Herd ist ___ Küche.",
+          "answers": [
+            [
+              "in der"
+            ]
+          ]
+        },
+        {
+          "id": "l12.B.3",
+          "prompt": "Die Dusche ist ___ Bad.",
+          "answers": [
+            [
+              "im"
+            ]
+          ]
+        },
+        {
+          "id": "l12.B.4",
+          "prompt": "Das Sofa ist ___ Wohnzimmer.",
+          "answers": [
+            [
+              "im"
+            ]
+          ]
+        },
+        {
+          "id": "l12.B.5",
+          "prompt": "Anna ist ___ Wohnung.",
+          "answers": [
+            [
+              "in der"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l12.C",
+      "letter": "C",
+      "title": "Konjugieren",
+      "instruction": "Complete",
+      "kind": "fill",
+      "tags": [
+        "verbo-regular",
+        "finden"
+      ],
+      "items": [
+        {
+          "id": "l12.C.1",
+          "prompt": "Paul ___ Anna. (besuchen)",
+          "answers": [
+            [
+              "besucht"
+            ]
+          ]
+        },
+        {
+          "id": "l12.C.2",
+          "prompt": "Ich ___ einen Tisch. (kaufen)",
+          "answers": [
+            [
+              "kaufe"
+            ]
+          ]
+        },
+        {
+          "id": "l12.C.3",
+          "prompt": "Du ___ den Schlüssel nicht. (finden)",
+          "answers": [
+            [
+              "findest"
+            ]
+          ]
+        },
+        {
+          "id": "l12.C.4",
+          "prompt": "Wie ___ ihr die Küche? (finden)",
+          "answers": [
+            [
+              "findet"
+            ]
+          ]
+        },
+        {
+          "id": "l12.C.5",
+          "prompt": "Wir ___ einen Teppich. (kaufen)",
+          "answers": [
+            [
+              "kaufen"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l12.D",
+      "letter": "D",
+      "title": "Es gibt ...",
+      "instruction": "einen, eine, ein ou kein",
+      "kind": "fill",
+      "tags": [
+        "es-gibt"
+      ],
+      "items": [
+        {
+          "id": "l12.D.1",
+          "prompt": "Im Bad gibt es ___ Dusche.",
+          "answers": [
+            [
+              "eine"
+            ]
+          ]
+        },
+        {
+          "id": "l12.D.2",
+          "prompt": "In der Küche gibt es ___ Herd.",
+          "answers": [
+            [
+              "einen"
+            ]
+          ]
+        },
+        {
+          "id": "l12.D.3",
+          "prompt": "Im Schlafzimmer gibt es ___ Bett.",
+          "answers": [
+            [
+              "ein"
+            ]
+          ]
+        },
+        {
+          "id": "l12.D.4",
+          "prompt": "Im Bad gibt es ___ Badewanne. (0)",
+          "answers": [
+            [
+              "keine"
+            ]
+          ]
+        },
+        {
+          "id": "l12.D.5",
+          "prompt": "Gibt es ___ Balkon? (1)",
+          "answers": [
+            [
+              "einen"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l12.E",
+      "letter": "E",
+      "title": "Richtig / falsch",
+      "instruction": "Sobre o texto",
+      "kind": "truefalse",
+      "tags": [],
+      "items": [
+        {
+          "id": "l12.E.1",
+          "prompt": "Links vom Flur ist die Küche.",
+          "answers": [
+            [
+              "F"
+            ]
+          ],
+          "ref": "l12.s05"
+        },
+        {
+          "id": "l12.E.2",
+          "prompt": "Das Wohnzimmer hat zwei Fenster.",
+          "answers": [
+            [
+              "R"
+            ]
+          ],
+          "ref": "l12.s08"
+        },
+        {
+          "id": "l12.E.3",
+          "prompt": "Im Bad gibt es eine Badewanne.",
+          "answers": [
+            [
+              "F"
+            ]
+          ],
+          "ref": "l12.s13"
+        },
+        {
+          "id": "l12.E.4",
+          "prompt": "Anna kauft den roten Sessel.",
+          "answers": [
+            [
+              "R"
+            ]
+          ],
+          "ref": "l12.s21"
+        },
+        {
+          "id": "l12.E.5",
+          "prompt": "Der Schlüssel ist im Bad.",
+          "answers": [
+            [
+              "R"
+            ]
+          ],
+          "ref": "l12.s28"
+        }
+      ]
+    },
+    {
+      "id": "l12.F",
+      "letter": "F",
+      "title": "Meine Wohnung",
+      "instruction": "Descreva a sua casa",
+      "kind": "open",
+      "tags": [],
+      "items": [
+        {
+          "id": "l12.F.1",
+          "prompt": "Meine Wohnung hat ___ Zimmer.",
+          "answers": []
+        },
+        {
+          "id": "l12.F.2",
+          "prompt": "Im Wohnzimmer gibt es ___.",
+          "answers": []
+        },
+        {
+          "id": "l12.F.3",
+          "prompt": "Ich finde meine Küche ___.",
+          "answers": []
+        }
+      ]
+    }
+  ],
+  "verbs": {
+    "tables": [
+      {
+        "id": "l12.k.besuchen",
+        "infinitive": "besuchen",
+        "pt": "visitar",
+        "kind": "regular",
+        "tenses": [
+          {
+            "id": "praesens",
+            "label": "Präsens",
+            "forms": [
+              "besuch[[e]]",
+              "besuch[[st]]",
+              "besuch[[t]]",
+              "besuch[[en]]",
+              "besuch[[t]]",
+              "besuch[[en]]"
+            ]
+          }
+        ],
+        "examples": [
+          {
+            "de": "Heute besucht Paul Anna.",
+            "pt": "Hoje Paul visita Anna."
+          }
+        ],
+        "tags": [
+          "besuchen"
+        ]
+      },
+      {
+        "id": "l12.k.kaufen",
+        "infinitive": "kaufen",
+        "pt": "comprar",
+        "kind": "regular",
+        "tenses": [
+          {
+            "id": "praesens",
+            "label": "Präsens",
+            "forms": [
+              "kauf[[e]]",
+              "kauf[[st]]",
+              "kauf[[t]]",
+              "kauf[[en]]",
+              "kauf[[t]]",
+              "kauf[[en]]"
+            ]
+          }
+        ],
+        "examples": [
+          {
+            "de": "Ich kaufe einen Sessel."
+          },
+          {
+            "de": "Den kaufe ich!",
+            "pt": "Essa eu levo!"
+          }
+        ],
+        "tags": [
+          "kaufen"
+        ]
+      },
+      {
+        "id": "l12.k.finden",
+        "infinitive": "finden",
+        "pt": "encontrar; achar (opinião)",
+        "kind": "regular",
+        "note": "**-e- extra** em du findest, er findet, ihr findet. Vale para todo verbo com radical em -d ou -t: arbeiten → du arbeitest.",
+        "tenses": [
+          {
+            "id": "praesens",
+            "label": "Präsens",
+            "forms": [
+              "find[[e]]",
+              "find[[est]]",
+              "find[[et]]",
+              "find[[en]]",
+              "find[[et]]",
+              "find[[en]]"
+            ]
+          }
+        ],
+        "examples": [
+          {
+            "de": "Ich finde meinen Schlüssel nicht."
+          },
+          {
+            "de": "Ich finde die Wohnung schön."
+          },
+          {
+            "de": "Wie findest du meine Wohnung?",
+            "pt": "O que você acha do meu apartamento?"
+          }
+        ],
+        "tags": [
+          "finden"
+        ]
+      }
+    ],
+    "intro": "Os três são regulares, com as terminações da lição 10. Só o finden ganha um -e- extra em du findest, er findet, ihr findet."
+  },
+  "practice": {
+    "sentences": [
+      {
+        "id": "l12.p01",
+        "de": "Es gibt einen Tisch.",
+        "pt": "Tem uma mesa.",
+        "altPt": [
+          "Há uma mesa."
+        ],
+        "gaps": [
+          "einen"
+        ],
+        "tags": [
+          "es-gibt"
+        ]
+      },
+      {
+        "id": "l12.p02",
+        "de": "Es gibt keinen Tisch.",
+        "pt": "Não tem mesa.",
+        "altPt": [
+          "Não há mesa."
+        ],
+        "gaps": [
+          "keinen"
+        ],
+        "tags": [
+          "es-gibt",
+          "nicht-kein"
+        ]
+      },
+      {
+        "id": "l12.p03",
+        "de": "Es gibt eine Dusche.",
+        "pt": "Tem chuveiro.",
+        "altPt": [
+          "Há um chuveiro.",
+          "Tem um chuveiro."
+        ],
+        "gaps": [
+          "eine"
+        ],
+        "tags": [
+          "es-gibt"
+        ]
+      },
+      {
+        "id": "l12.p04",
+        "de": "Es gibt keine Badewanne.",
+        "pt": "Não tem banheira.",
+        "altPt": [
+          "Não há banheira."
+        ],
+        "gaps": [
+          "keine"
+        ],
+        "tags": [
+          "es-gibt",
+          "nicht-kein"
+        ]
+      },
+      {
+        "id": "l12.p05",
+        "de": "Es gibt ein Bett.",
+        "pt": "Tem uma cama.",
+        "altPt": [
+          "Há uma cama."
+        ],
+        "gaps": [
+          "ein"
+        ],
+        "tags": [
+          "es-gibt"
+        ]
+      },
+      {
+        "id": "l12.p06",
+        "de": "Es gibt zwei Stühle.",
+        "pt": "Tem duas cadeiras.",
+        "altPt": [
+          "Há duas cadeiras."
+        ],
+        "gaps": [
+          "gibt"
+        ],
+        "tags": [
+          "es-gibt"
+        ]
+      },
+      {
+        "id": "l12.p07",
+        "de": "Es gibt zwei Fenster.",
+        "pt": "Tem duas janelas.",
+        "altPt": [
+          "Há duas janelas."
+        ],
+        "gaps": [
+          "gibt"
+        ],
+        "tags": [
+          "es-gibt"
+        ]
+      },
+      {
+        "id": "l12.p08",
+        "de": "Gibt es einen Balkon?",
+        "pt": "Tem sacada?",
+        "altPt": [
+          "Tem uma sacada?",
+          "Há uma sacada?"
+        ],
+        "gaps": [
+          "Gibt",
+          "einen"
+        ],
+        "tags": [
+          "es-gibt"
+        ]
+      },
+      {
+        "id": "l12.p09",
+        "de": "Im Wohnzimmer gibt es ein Sofa.",
+        "pt": "Na sala tem um sofá.",
+        "altPt": [
+          "Na sala há um sofá."
+        ],
+        "gaps": [
+          "Im",
+          "gibt"
+        ],
+        "tags": [
+          "es-gibt",
+          "im-in-der"
+        ]
+      },
+      {
+        "id": "l12.p10",
+        "de": "im Flur",
+        "pt": "no corredor",
+        "gaps": [
+          "im"
+        ],
+        "tags": [
+          "im-in-der"
+        ]
+      },
+      {
+        "id": "l12.p11",
+        "de": "im Schrank",
+        "pt": "no armário",
+        "gaps": [
+          "im"
+        ],
+        "tags": [
+          "im-in-der"
+        ]
+      },
+      {
+        "id": "l12.p12",
+        "de": "im Bad",
+        "pt": "no banheiro",
+        "gaps": [
+          "im"
+        ],
+        "tags": [
+          "im-in-der"
+        ]
+      },
+      {
+        "id": "l12.p13",
+        "de": "in der Küche",
+        "pt": "na cozinha",
+        "gaps": [
+          "der"
+        ],
+        "tags": [
+          "im-in-der"
+        ]
+      },
+      {
+        "id": "l12.p14",
+        "de": "in der Wohnung",
+        "pt": "no apartamento",
+        "gaps": [
+          "der"
+        ],
+        "tags": [
+          "im-in-der"
+        ]
+      },
+      {
+        "id": "l12.p15",
+        "de": "Wie findest du den Sessel?",
+        "pt": "O que você acha da poltrona?",
+        "gaps": [
+          "findest"
+        ],
+        "tags": [
+          "finden",
+          "ihn-sie-es"
+        ]
+      },
+      {
+        "id": "l12.p16",
+        "de": "Ich finde ihn schön.",
+        "pt": "Acho ele bonito.",
+        "gaps": [
+          "ihn"
+        ],
+        "tags": [
+          "ihn-sie-es"
+        ]
+      },
+      {
+        "id": "l12.p17",
+        "de": "Ich finde es schön.",
+        "pt": "Acho bonito.",
+        "gaps": [
+          "es"
+        ],
+        "tags": [
+          "ihn-sie-es"
+        ]
+      },
+      {
+        "id": "l12.p18",
+        "de": "Ich finde meinen Schlüssel nicht.",
+        "pt": "Não acho a minha chave.",
+        "altPt": [
+          "Não acho minha chave."
+        ],
+        "gaps": [
+          "finde",
+          "meinen"
+        ],
+        "tags": [
+          "finden"
+        ]
+      },
+      {
+        "id": "l12.p19",
+        "de": "Ich finde die Wohnung schön.",
+        "pt": "Acho o apartamento bonito.",
+        "gaps": [
+          "finde"
+        ],
+        "tags": [
+          "finden"
+        ]
+      },
+      {
+        "id": "l12.p20",
+        "de": "Ich brauche einen Tisch.",
+        "pt": "Preciso de uma mesa.",
+        "gaps": [
+          "brauche",
+          "einen"
+        ],
+        "tags": []
+      },
+      {
+        "id": "l12.p21",
+        "de": "Paul besucht Anna.",
+        "pt": "Paul visita Anna.",
+        "gaps": [
+          "besucht"
+        ],
+        "tags": [
+          "besuchen"
+        ]
+      },
+      {
+        "id": "l12.p22",
+        "de": "Das ist zu teuer!",
+        "pt": "É caro demais!",
+        "gaps": [
+          "teuer"
+        ],
+        "tags": []
+      }
+    ]
+  }
+}

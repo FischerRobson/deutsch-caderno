@@ -1,0 +1,1509 @@
+{
+  "id": "l08",
+  "number": 8,
+  "title": "Mein, dein, kein",
+  "subtitle": "Apontar, dizer de quem é e negar",
+  "navLabel": "Apontar e negar",
+  "goal": "Ao final desta lição você vai apontar e perguntar o que é cada coisa (das ist, ist das?, was ist das?, hier ist), dizer de quem ela é com todos os possessivos e negar do jeito certo, escolhendo entre nicht e kein.",
+  "pages": [
+    65,
+    73
+  ],
+  "lesetext": {
+    "intro": "O domingo depois da festa da lição 7. Na casa da Anna ficaram muitas coisas esquecidas, e ela e o Paul descobrem de quem é cada uma. Repare em quatro aberturas de frase: Das ist, Ist das, Was ist das e Hier ist.",
+    "blocks": [
+      {
+        "id": "l08.b1",
+        "sentences": [
+          {
+            "id": "l08.s01",
+            "de": "Es ist Sonntag.",
+            "pt": "É domingo.",
+            "notes": [],
+            "tags": []
+          },
+          {
+            "id": "l08.s02",
+            "de": "Die Party ist vorbei, aber Paul ist wieder bei Anna.",
+            "pt": "A festa acabou, mas o Paul está de novo na casa da Anna.",
+            "notes": [
+              {
+                "anchor": "vorbei",
+                "term": "vorbei",
+                "text": "acabado, terminado"
+              },
+              {
+                "anchor": "wieder",
+                "term": "wieder",
+                "text": "de novo"
+              },
+              {
+                "anchor": "bei Anna",
+                "term": "bei Anna",
+                "text": "na casa da Anna"
+              }
+            ],
+            "tags": []
+          },
+          {
+            "id": "l08.s03",
+            "de": "Auf dem Tisch sind viele Sachen: ein Schlüssel, ein Handy, eine Tasche, ein Schal, eine Jacke und viele Fotos.",
+            "pt": "Na mesa há muitas coisas: uma chave, um celular, uma bolsa, um cachecol, uma jaqueta e muitas fotos.",
+            "practice": false,
+            "notes": [
+              {
+                "anchor": "Auf dem Tisch",
+                "term": "auf dem Tisch",
+                "text": "sobre a mesa"
+              },
+              {
+                "anchor": "Sachen",
+                "term": "die Sache",
+                "text": "coisa; plural Sachen"
+              }
+            ],
+            "tags": [
+              "artigos"
+            ]
+          },
+          {
+            "id": "l08.s04",
+            "de": "Wem gehört das alles?",
+            "pt": "De quem é tudo isso?",
+            "notes": [
+              {
+                "anchor": "Wem gehört das",
+                "term": "Wem gehört das?",
+                "text": "de quem é isso?"
+              }
+            ],
+            "tags": []
+          }
+        ],
+        "heading": "11 Uhr · Am Sonntag"
+      },
+      {
+        "id": "l08.b2",
+        "sentences": [
+          {
+            "id": "l08.s05",
+            "speaker": "Anna",
+            "de": "Paul, was ist das?",
+            "pt": "Paul, o que é isso?",
+            "notes": [
+              {
+                "anchor": "was ist das",
+                "term": "was ist das?",
+                "text": "o que é isso?"
+              }
+            ],
+            "tags": [
+              "aberturas"
+            ]
+          },
+          {
+            "id": "l08.s06",
+            "speaker": "Paul",
+            "de": "Das ist ein Schlüssel.",
+            "pt": "É uma chave.",
+            "altPt": [
+              "Isso é uma chave."
+            ],
+            "notes": [
+              {
+                "anchor": "Das ist",
+                "term": "das ist",
+                "text": "isso é, este é"
+              }
+            ],
+            "tags": [
+              "aberturas"
+            ]
+          },
+          {
+            "id": "l08.s07",
+            "speaker": "Anna",
+            "de": "Ist das dein Schlüssel?",
+            "pt": "É a sua chave?",
+            "notes": [
+              {
+                "anchor": "Ist das",
+                "term": "ist das ...?",
+                "text": "isso é ...? (pergunta)"
+              }
+            ],
+            "tags": [
+              "aberturas",
+              "possessivos"
+            ]
+          },
+          {
+            "id": "l08.s08",
+            "speaker": "Paul",
+            "de": "Ja, das ist mein Schlüssel! Danke, Anna!",
+            "pt": "Sim, é a minha chave! Obrigado, Anna!",
+            "notes": [
+              {
+                "anchor": "mein",
+                "term": "dein / mein",
+                "text": "seu / meu"
+              }
+            ],
+            "tags": [
+              "possessivos"
+            ]
+          },
+          {
+            "id": "l08.s09",
+            "speaker": "Anna",
+            "de": "Und hier ist ein Handy. Ist das auch dein Handy?",
+            "pt": "E aqui está um celular. Também é o seu celular?",
+            "notes": [
+              {
+                "anchor": "hier ist",
+                "term": "hier ist",
+                "text": "aqui está"
+              }
+            ],
+            "tags": [
+              "aberturas"
+            ]
+          },
+          {
+            "id": "l08.s10",
+            "speaker": "Paul",
+            "de": "Nein, das ist nicht mein Handy. Das ist Lenas Handy. Ihr Handy ist rot.",
+            "pt": "Não, não é o meu celular. É o celular da Lena. O celular dela é vermelho.",
+            "notes": [
+              {
+                "anchor": "nicht",
+                "term": "nicht",
+                "text": "não"
+              },
+              {
+                "anchor": "Ihr",
+                "term": "ihr",
+                "text": "dela"
+              }
+            ],
+            "tags": [
+              "nicht-kein",
+              "possessivos"
+            ]
+          },
+          {
+            "id": "l08.s11",
+            "speaker": "Anna",
+            "de": "Hast du kein Handy, Paul?",
+            "pt": "Você não tem celular, Paul?",
+            "notes": [
+              {
+                "anchor": "kein",
+                "term": "kein",
+                "text": "nenhum, não ... um"
+              }
+            ],
+            "tags": [
+              "nicht-kein"
+            ]
+          },
+          {
+            "id": "l08.s12",
+            "speaker": "Paul",
+            "de": "Doch! Mein Handy ist hier, in meiner Jacke.",
+            "pt": "Tenho sim! Meu celular está aqui, na minha jaqueta.",
+            "notes": [
+              {
+                "anchor": "Doch",
+                "term": "doch!",
+                "text": "sim! (contra uma pergunta negativa)"
+              }
+            ],
+            "tags": [
+              "doch"
+            ]
+          },
+          {
+            "id": "l08.s13",
+            "speaker": "Anna",
+            "de": "Und die Tasche? Ist das Lenas Tasche?",
+            "pt": "E a bolsa? É a bolsa da Lena?",
+            "notes": [],
+            "tags": []
+          },
+          {
+            "id": "l08.s14",
+            "speaker": "Paul",
+            "de": "Nein, Lena hat keine Tasche. Das ist die Tasche von Tante Clara. Das ist ihre Tasche.",
+            "pt": "Não, a Lena não tem bolsa. É a bolsa da tia Clara. É a bolsa dela.",
+            "notes": [
+              {
+                "anchor": "keine",
+                "term": "keine",
+                "text": "nenhuma"
+              },
+              {
+                "anchor": "ihre Tasche",
+                "term": "ihre Tasche",
+                "text": "a bolsa dela"
+              }
+            ],
+            "tags": [
+              "nicht-kein",
+              "possessivos"
+            ]
+          },
+          {
+            "id": "l08.s15",
+            "speaker": "Anna",
+            "de": "Und was ist das hier? Ist das eine Jacke?",
+            "pt": "E o que é isso aqui? É uma jaqueta?",
+            "notes": [],
+            "tags": [
+              "aberturas"
+            ]
+          },
+          {
+            "id": "l08.s16",
+            "speaker": "Paul",
+            "de": "Nein, das ist keine Jacke, das ist ein Schal. Ist das deiner?",
+            "pt": "Não, não é uma jaqueta, é um cachecol. É seu?",
+            "notes": [
+              {
+                "anchor": "deiner",
+                "term": "deiner?",
+                "text": "é seu? (sem substantivo)"
+              }
+            ],
+            "tags": [
+              "nicht-kein"
+            ]
+          },
+          {
+            "id": "l08.s17",
+            "speaker": "Anna",
+            "de": "Ja, das ist mein Schal. Und die Jacke ist auch meine.",
+            "pt": "Sim, é o meu cachecol. E a jaqueta também é minha.",
+            "notes": [
+              {
+                "anchor": "meine",
+                "term": "meine",
+                "text": "minha"
+              }
+            ],
+            "tags": [
+              "possessivos"
+            ]
+          },
+          {
+            "id": "l08.s18",
+            "speaker": "Paul",
+            "de": "Und die Fotos? Das sind unsere Fotos von der Party!",
+            "pt": "E as fotos? São as nossas fotos da festa!",
+            "notes": [
+              {
+                "anchor": "Das sind",
+                "term": "das sind",
+                "text": "esses são (plural)"
+              },
+              {
+                "anchor": "unsere",
+                "term": "unsere",
+                "text": "nossas"
+              }
+            ],
+            "tags": [
+              "possessivos",
+              "aberturas"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "l08.b3",
+        "sentences": [
+          {
+            "id": "l08.s19",
+            "de": "Jetzt ist alles klar.",
+            "pt": "Agora está tudo claro.",
+            "notes": [],
+            "tags": []
+          },
+          {
+            "id": "l08.s20",
+            "de": "Der Schlüssel ist Pauls Schlüssel: das ist sein Schlüssel.",
+            "pt": "A chave é a chave do Paul: é a chave dele.",
+            "notes": [
+              {
+                "anchor": "sein",
+                "term": "sein",
+                "text": "dele"
+              }
+            ],
+            "tags": [
+              "possessivos"
+            ]
+          },
+          {
+            "id": "l08.s21",
+            "de": "Das Handy ist Lenas Handy: das ist ihr Handy.",
+            "pt": "O celular é o celular da Lena: é o celular dela.",
+            "notes": [],
+            "tags": [
+              "possessivos"
+            ]
+          },
+          {
+            "id": "l08.s22",
+            "de": "Die Tasche ist Claras Tasche: das ist ihre Tasche.",
+            "pt": "A bolsa é a bolsa da Clara: é a bolsa dela.",
+            "notes": [],
+            "tags": [
+              "possessivos"
+            ]
+          },
+          {
+            "id": "l08.s23",
+            "de": "Und der Kuchen? Es ist kein Kuchen mehr da. Alles ist weg!",
+            "pt": "E o bolo? Não sobrou bolo nenhum. Acabou tudo!",
+            "notes": [
+              {
+                "anchor": "kein Kuchen mehr da",
+                "term": "kein ... mehr da",
+                "text": "não sobrou nenhum"
+              },
+              {
+                "anchor": "weg",
+                "term": "weg",
+                "text": "sumido, acabou"
+              }
+            ],
+            "tags": [
+              "nicht-kein"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "vocabulary": {
+    "intro": "Objetos do dia a dia com o artigo, que é o que decide a forma do possessivo e do kein. Depois, as frases-chave para apontar e perguntar.",
+    "groups": [
+      {
+        "id": "substantivos",
+        "kind": "entries",
+        "title": "Substantivos",
+        "subtitle": "com artigo, pronúncia e plural",
+        "entries": [
+          {
+            "id": "v.schluessel",
+            "de": "Schlüssel",
+            "article": "der",
+            "plural": "Schlüssel",
+            "pos": "noun",
+            "pronunciation": "[chlüssel]",
+            "pt": "chave",
+            "lessons": [
+              "l08"
+            ]
+          },
+          {
+            "id": "v.handy",
+            "de": "Handy",
+            "article": "das",
+            "plural": "Handys",
+            "pos": "noun",
+            "pronunciation": "[héndi]",
+            "pt": "celular",
+            "lessons": [
+              "l08"
+            ]
+          },
+          {
+            "id": "v.tasche",
+            "de": "Tasche",
+            "article": "die",
+            "plural": "Taschen",
+            "pos": "noun",
+            "pronunciation": "[táche]",
+            "pt": "bolsa",
+            "lessons": [
+              "l08"
+            ]
+          },
+          {
+            "id": "v.schal",
+            "de": "Schal",
+            "article": "der",
+            "plural": "Schals",
+            "pos": "noun",
+            "pronunciation": "[chal]",
+            "pt": "cachecol",
+            "lessons": [
+              "l08"
+            ]
+          },
+          {
+            "id": "v.jacke",
+            "de": "Jacke",
+            "article": "die",
+            "plural": "Jacken",
+            "pos": "noun",
+            "pronunciation": "[iáke]",
+            "pt": "jaqueta",
+            "lessons": [
+              "l08"
+            ]
+          },
+          {
+            "id": "v.foto",
+            "de": "Foto",
+            "article": "das",
+            "plural": "Fotos",
+            "pos": "noun",
+            "pronunciation": "[fôto]",
+            "pt": "foto",
+            "lessons": [
+              "l08"
+            ]
+          },
+          {
+            "id": "v.sache",
+            "de": "Sache",
+            "article": "die",
+            "plural": "Sachen",
+            "pos": "noun",
+            "pronunciation": "[zárre]",
+            "pt": "coisa",
+            "lessons": [
+              "l08"
+            ]
+          },
+          {
+            "id": "v.tisch",
+            "de": "Tisch",
+            "article": "der",
+            "plural": "Tische",
+            "pos": "noun",
+            "pronunciation": "[tich]",
+            "pt": "mesa",
+            "lessons": [
+              "l08"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "apontar-perguntar",
+        "kind": "entries",
+        "title": "Apontar e perguntar",
+        "subtitle": "as quatro aberturas",
+        "entries": [
+          {
+            "id": "v.das-ist-l08",
+            "de": "Das ist ...",
+            "pos": "phrase",
+            "pronunciation": "[das ist]",
+            "pt": "Isso é ... / Este é ... (identifica)",
+            "lessons": [
+              "l08"
+            ],
+            "examples": [
+              {
+                "de": "Das ist ein Schlüssel. Das ist Paul."
+              }
+            ]
+          },
+          {
+            "id": "v.das-sind",
+            "de": "Das sind ...",
+            "pos": "phrase",
+            "pronunciation": "[das zint]",
+            "pt": "Esses são ... (o mesmo, no plural)",
+            "lessons": [
+              "l08"
+            ],
+            "examples": [
+              {
+                "de": "Das sind Fotos."
+              }
+            ]
+          },
+          {
+            "id": "v.ist-das",
+            "de": "Ist das ...?",
+            "pos": "phrase",
+            "pronunciation": "[ist das]",
+            "pt": "Isso é ...? / É ...? (pergunta de sim ou não)",
+            "lessons": [
+              "l08"
+            ],
+            "examples": [
+              {
+                "de": "Ist das dein Handy?"
+              }
+            ]
+          },
+          {
+            "id": "v.was-ist-das",
+            "de": "Was ist das?",
+            "pos": "phrase",
+            "pronunciation": "[vas ist das]",
+            "pt": "O que é isso? (não sei o que é)",
+            "lessons": [
+              "l08"
+            ]
+          },
+          {
+            "id": "v.wer-ist-das",
+            "de": "Wer ist das?",
+            "pos": "phrase",
+            "pronunciation": "[vêa ist das]",
+            "pt": "Quem é? (para pessoas)",
+            "lessons": [
+              "l08"
+            ]
+          },
+          {
+            "id": "v.hier-ist-hier-sind",
+            "de": "Hier ist ... / Hier sind ...",
+            "pos": "phrase",
+            "pronunciation": "[hía ist]",
+            "pt": "Aqui está ... / Aqui estão ... (mostra onde está ou entrega algo)",
+            "lessons": [
+              "l08"
+            ]
+          },
+          {
+            "id": "v.da-ist",
+            "de": "Da ist ...",
+            "pos": "phrase",
+            "pronunciation": "[da ist]",
+            "pt": "Ali está ... (um pouco mais longe)",
+            "lessons": [
+              "l08"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "de-quem-e",
+        "kind": "entries",
+        "title": "De quem é?",
+        "entries": [
+          {
+            "id": "v.wem-gehoert-das",
+            "de": "Wem gehört das?",
+            "pos": "phrase",
+            "pronunciation": "[vêm guehört das]",
+            "pt": "De quem é isso?",
+            "lessons": [
+              "l08"
+            ]
+          },
+          {
+            "id": "v.das-ist-meins-deins",
+            "de": "Das ist meins / deins.",
+            "pos": "phrase",
+            "pronunciation": "[das ist máins]",
+            "pt": "É meu / é seu. (sem substantivo depois)",
+            "lessons": [
+              "l08"
+            ]
+          },
+          {
+            "id": "v.das-ist-lenas-handy",
+            "de": "Das ist Lenas Handy.",
+            "pos": "phrase",
+            "pronunciation": "[das ist lênas héndi]",
+            "pt": "É o celular da Lena. (nome + s, sem apóstrofo)",
+            "lessons": [
+              "l08"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "responder",
+        "kind": "entries",
+        "title": "Responder",
+        "entries": [
+          {
+            "id": "v.ja-nein-l08",
+            "de": "ja / nein",
+            "pos": "other",
+            "pronunciation": "[iá / náin]",
+            "pt": "sim / não",
+            "lessons": [
+              "l08"
+            ]
+          },
+          {
+            "id": "v.doch",
+            "de": "doch",
+            "pos": "other",
+            "pronunciation": "[dorr]",
+            "pt": "sim! (desmentindo uma negação)",
+            "lessons": [
+              "l08"
+            ],
+            "examples": [
+              {
+                "de": "Hast du kein Handy? Doch!"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "palavras-pequenas",
+        "kind": "entries",
+        "title": "Palavras pequenas",
+        "entries": [
+          {
+            "id": "v.wieder",
+            "de": "wieder",
+            "pos": "adv",
+            "pronunciation": "[víder]",
+            "pt": "de novo",
+            "lessons": [
+              "l08"
+            ]
+          },
+          {
+            "id": "v.vorbei",
+            "de": "vorbei",
+            "pos": "adv",
+            "pronunciation": "[forbái]",
+            "pt": "acabado",
+            "lessons": [
+              "l08"
+            ]
+          },
+          {
+            "id": "v.weg",
+            "de": "weg",
+            "pos": "adv",
+            "pronunciation": "[vék]",
+            "pt": "sumido, embora",
+            "lessons": [
+              "l08"
+            ]
+          },
+          {
+            "id": "v.hier-da-dort",
+            "de": "hier / da / dort",
+            "pos": "adv",
+            "pronunciation": "[hía / da / dort]",
+            "pt": "aqui / ali / lá",
+            "lessons": [
+              "l08"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "sons",
+        "kind": "sounds",
+        "title": "Sons novos desta lição",
+        "sounds": [
+          {
+            "letters": "Handy",
+            "text": "palavra \"inglesa\" que só existe no alemão: [héndi]"
+          },
+          {
+            "letters": "sch",
+            "text": "[ch] de chuva: Schlüssel, Schal, Tasche"
+          },
+          {
+            "letters": "ü",
+            "text": "\"i\" com lábios de \"u\": Schlüssel, gehört [guehört]"
+          },
+          {
+            "letters": "doch",
+            "text": "ch raspado depois de o: [dorr]"
+          }
+        ]
+      }
+    ]
+  },
+  "grammar": {
+    "intro": "Três blocos: as aberturas para apontar e perguntar, a tabela completa dos possessivos e a escolha entre nicht e kein.",
+    "sections": [
+      {
+        "id": "aberturas",
+        "title": "Das ist, ist das, was ist das, hier ist",
+        "blocks": [
+          {
+            "type": "table",
+            "columns": [
+              "Você quer ...",
+              "Diga",
+              "Exemplo"
+            ],
+            "rows": [
+              [
+                "dizer o que algo é",
+                "Das ist + coisa",
+                "Das ist ein Schal."
+              ],
+              [
+                "dizer o que várias coisas são",
+                "Das sind + plural",
+                "Das sind Fotos."
+              ],
+              [
+                "confirmar (sim ou não)",
+                "Ist das ...?",
+                "Ist das dein Schal?"
+              ],
+              [
+                "perguntar o que é",
+                "Was ist das?",
+                "Was ist das? Ein Schal."
+              ],
+              [
+                "mostrar ou entregar",
+                "Hier ist / Hier sind",
+                "Hier ist dein Schlüssel."
+              ]
+            ],
+            "germanColumns": [
+              1,
+              2
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "tip",
+            "paragraphs": [
+              "**O \"das\" de Das ist nunca muda.** Ele é um \"isso\" genérico, não o artigo: Das ist ein Mann, Das ist eine Frau, Das ist ein Kind. Só o verbo muda no plural: Das sind Fotos.",
+              "**Das ist ou Hier ist?** Das ist identifica (o que é); Hier ist localiza ou entrega (onde está, tome). \"Aqui está a sua chave\" é Hier ist dein Schlüssel."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "possessivos-todos",
+        "title": "Todos os possessivos: nominativo, depois de sein e Das ist",
+        "blocks": [
+          {
+            "type": "table",
+            "columns": [
+              "Dono",
+              "der · das",
+              "die · plural",
+              "Português"
+            ],
+            "rows": [
+              [
+                "ich",
+                "mein Schlüssel / Handy",
+                "mein[[e]] Tasche / Fotos",
+                "meu, minha"
+              ],
+              [
+                "du",
+                "dein",
+                "dein[[e]]",
+                "seu, sua (de você)"
+              ],
+              [
+                "er · es",
+                "sein",
+                "sein[[e]]",
+                "dele"
+              ],
+              [
+                "sie",
+                "ihr",
+                "ihr[[e]]",
+                "dela"
+              ],
+              [
+                "wir",
+                "unser",
+                "unser[[e]]",
+                "nosso, nossa"
+              ],
+              [
+                "ihr",
+                "euer",
+                "eur[[e]]",
+                "de vocês"
+              ],
+              [
+                "sie",
+                "ihr",
+                "ihr[[e]]",
+                "deles, delas"
+              ],
+              [
+                "Sie",
+                "Ihr",
+                "Ihr[[e]]",
+                "do senhor, da senhora"
+              ]
+            ],
+            "germanColumns": [
+              1,
+              2
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "important",
+            "paragraphs": [
+              "**Duas perguntas para escolher a forma.** 1) Quem é o dono? Isso escolhe a palavra (mein, sein, ihr). 2) Qual é o artigo da coisa? Isso escolhe a terminação: der e das ficam sem nada, die e plural ganham -e. Por isso Paul diz sein Schlüssel, mas Lena diz ihre Tasche.",
+              "**ihr tem três sentidos.** ihr = vocês (pronome), ihr / ihre = dela ou deles, Ihr / Ihre com maiúscula = do senhor. O contexto e a maiúscula resolvem."
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "tip",
+            "paragraphs": [
+              "**Depois de haben, o masculino ganha -en, igual a einen:** Ich habe meinen Schlüssel. Os outros não mudam."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "nicht-ou-kein",
+        "title": "nicht ou kein?",
+        "blocks": [
+          {
+            "type": "table",
+            "columns": [
+              "Frase positiva",
+              "Negativa",
+              "Por quê"
+            ],
+            "rows": [
+              [
+                "Das ist ein Schal.",
+                "Das ist [[kein]] Schal.",
+                "ein vira kein"
+              ],
+              [
+                "Das ist eine Jacke.",
+                "Das ist [[keine]] Jacke.",
+                "eine vira keine"
+              ],
+              [
+                "Das sind Fotos.",
+                "Das sind [[keine]] Fotos.",
+                "sem artigo: kein"
+              ],
+              [
+                "Ich habe Hunger.",
+                "Ich habe [[keinen]] Hunger.",
+                "sem artigo, masc. após haben"
+              ],
+              [
+                "Das ist mein Handy.",
+                "Das ist [[nicht]] mein Handy.",
+                "possessivo: nicht"
+              ],
+              [
+                "Das ist der Schlüssel.",
+                "Das ist [[nicht]] der Schlüssel.",
+                "der/die/das: nicht"
+              ],
+              [
+                "Paul ist müde.",
+                "Paul ist [[nicht]] müde.",
+                "adjetivo: nicht"
+              ],
+              [
+                "Das ist Lena.",
+                "Das ist [[nicht]] Lena.",
+                "nome: nicht"
+              ]
+            ],
+            "germanColumns": [
+              0,
+              1
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "important",
+            "paragraphs": [
+              "**A regra curta:** kein nega um substantivo que estaria com ein ou sem artigo. Todo o resto (adjetivos, verbos, nomes, possessivos, der/die/das) leva nicht.",
+              "**doch** é o \"sim\" que desmente uma pergunta negativa: Hast du kein Handy? — Doch! (tenho sim). Responder Ja aqui soaria confuso.",
+              "**kein ... mehr / nicht mehr:** \"não mais\". Es ist kein Kuchen mehr da (não sobrou bolo); Max ist nicht mehr klein."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "l08.A",
+      "letter": "A",
+      "title": "Was ist das?",
+      "instruction": "Escreva: Das ist ein / eine ...",
+      "kind": "write",
+      "tags": [
+        "aberturas",
+        "artigos"
+      ],
+      "items": [
+        {
+          "id": "l08.A.1",
+          "prompt": "chave",
+          "answers": [
+            [
+              "Das ist ein Schlüssel."
+            ]
+          ]
+        },
+        {
+          "id": "l08.A.2",
+          "prompt": "bolsa",
+          "answers": [
+            [
+              "Das ist eine Tasche."
+            ]
+          ]
+        },
+        {
+          "id": "l08.A.3",
+          "prompt": "celular",
+          "answers": [
+            [
+              "Das ist ein Handy."
+            ]
+          ]
+        },
+        {
+          "id": "l08.A.4",
+          "prompt": "jaqueta",
+          "answers": [
+            [
+              "Das ist eine Jacke."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l08.B",
+      "letter": "B",
+      "title": "Possessivos",
+      "instruction": "Complete",
+      "kind": "fill",
+      "tags": [
+        "possessivos"
+      ],
+      "items": [
+        {
+          "id": "l08.B.1",
+          "prompt": "(ich) Das ist ___ Schal.",
+          "answers": [
+            [
+              "mein"
+            ]
+          ]
+        },
+        {
+          "id": "l08.B.2",
+          "prompt": "(ich) Das ist ___ Jacke.",
+          "answers": [
+            [
+              "meine"
+            ]
+          ]
+        },
+        {
+          "id": "l08.B.3",
+          "prompt": "(du) Ist das ___ Handy?",
+          "answers": [
+            [
+              "dein"
+            ]
+          ]
+        },
+        {
+          "id": "l08.B.4",
+          "prompt": "(Paul) Das ist ___ Schlüssel.",
+          "answers": [
+            [
+              "sein"
+            ]
+          ]
+        },
+        {
+          "id": "l08.B.5",
+          "prompt": "(Lena) Das ist ___ Tasche.",
+          "answers": [
+            [
+              "ihre"
+            ]
+          ]
+        },
+        {
+          "id": "l08.B.6",
+          "prompt": "(wir) Das sind ___ Fotos.",
+          "answers": [
+            [
+              "unsere"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l08.C",
+      "letter": "C",
+      "title": "nicht oder kein?",
+      "instruction": "Negue a frase",
+      "kind": "fill",
+      "tags": [
+        "nicht-kein"
+      ],
+      "items": [
+        {
+          "id": "l08.C.1",
+          "prompt": "Das ist ___ Handy. (ein)",
+          "answers": [
+            [
+              "kein"
+            ]
+          ]
+        },
+        {
+          "id": "l08.C.2",
+          "prompt": "Das ist ___ mein Handy.",
+          "answers": [
+            [
+              "nicht"
+            ]
+          ]
+        },
+        {
+          "id": "l08.C.3",
+          "prompt": "Das sind ___ Fotos.",
+          "answers": [
+            [
+              "keine"
+            ]
+          ]
+        },
+        {
+          "id": "l08.C.4",
+          "prompt": "Lena ist ___ müde.",
+          "answers": [
+            [
+              "nicht"
+            ]
+          ]
+        },
+        {
+          "id": "l08.C.5",
+          "prompt": "Ich habe ___ Hunger.",
+          "answers": [
+            [
+              "keinen"
+            ]
+          ]
+        },
+        {
+          "id": "l08.C.6",
+          "prompt": "Das ist ___ Paul.",
+          "answers": [
+            [
+              "nicht"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l08.D",
+      "letter": "D",
+      "title": "Ja / nein / doch",
+      "instruction": "(+) sim · (−) não",
+      "kind": "choice",
+      "tags": [
+        "doch"
+      ],
+      "items": [
+        {
+          "id": "l08.D.1",
+          "prompt": "Ist das dein Schal? (+)",
+          "answers": [
+            [
+              "Ja"
+            ]
+          ],
+          "options": [
+            "Ja",
+            "Nein",
+            "Doch"
+          ]
+        },
+        {
+          "id": "l08.D.2",
+          "prompt": "Hast du kein Handy? (+)",
+          "answers": [
+            [
+              "Doch"
+            ]
+          ],
+          "options": [
+            "Ja",
+            "Nein",
+            "Doch"
+          ]
+        },
+        {
+          "id": "l08.D.3",
+          "prompt": "Ist Paul müde? (−)",
+          "answers": [
+            [
+              "Nein"
+            ]
+          ],
+          "options": [
+            "Ja",
+            "Nein",
+            "Doch"
+          ]
+        },
+        {
+          "id": "l08.D.4",
+          "prompt": "Hast du keine Tasche? (−)",
+          "answers": [
+            [
+              "Nein"
+            ]
+          ],
+          "options": [
+            "Ja",
+            "Nein",
+            "Doch"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l08.E",
+      "letter": "E",
+      "title": "Richtig / falsch",
+      "instruction": "Sobre o texto",
+      "kind": "truefalse",
+      "tags": [],
+      "items": [
+        {
+          "id": "l08.E.1",
+          "prompt": "Der Schlüssel ist Pauls Schlüssel.",
+          "answers": [
+            [
+              "R"
+            ]
+          ],
+          "ref": "l08.s20"
+        },
+        {
+          "id": "l08.E.2",
+          "prompt": "Das Handy ist Annas Handy.",
+          "answers": [
+            [
+              "F"
+            ]
+          ],
+          "ref": "l08.s10"
+        },
+        {
+          "id": "l08.E.3",
+          "prompt": "Paul hat kein Handy.",
+          "answers": [
+            [
+              "F"
+            ]
+          ],
+          "ref": "l08.s12"
+        },
+        {
+          "id": "l08.E.4",
+          "prompt": "Die Tasche ist Claras Tasche.",
+          "answers": [
+            [
+              "R"
+            ]
+          ],
+          "ref": "l08.s22"
+        },
+        {
+          "id": "l08.E.5",
+          "prompt": "Es ist noch viel Kuchen da.",
+          "answers": [
+            [
+              "F"
+            ]
+          ],
+          "ref": "l08.s23"
+        }
+      ]
+    },
+    {
+      "id": "l08.F",
+      "letter": "F",
+      "title": "Frage bilden",
+      "instruction": "Transforme em pergunta",
+      "kind": "write",
+      "tags": [
+        "aberturas"
+      ],
+      "items": [
+        {
+          "id": "l08.F.1",
+          "prompt": "Das ist dein Schlüssel.",
+          "answers": [
+            [
+              "Ist das dein Schlüssel?"
+            ]
+          ]
+        },
+        {
+          "id": "l08.F.2",
+          "prompt": "Das ist ein Schal. (não sei o que é)",
+          "answers": [
+            [
+              "Was ist das?"
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "practice": {
+    "sentences": [
+      {
+        "id": "l08.p01",
+        "de": "Das ist ein Schal.",
+        "pt": "É um cachecol.",
+        "altPt": [
+          "Isso é um cachecol."
+        ],
+        "tags": [
+          "nicht-kein"
+        ]
+      },
+      {
+        "id": "l08.p02",
+        "de": "Das ist kein Schal.",
+        "pt": "Não é um cachecol.",
+        "altPt": [
+          "Isso não é um cachecol."
+        ],
+        "gaps": [
+          "kein"
+        ],
+        "tags": [
+          "nicht-kein"
+        ]
+      },
+      {
+        "id": "l08.p03",
+        "de": "Das ist eine Jacke.",
+        "pt": "É uma jaqueta.",
+        "altPt": [
+          "Isso é uma jaqueta."
+        ],
+        "tags": [
+          "nicht-kein"
+        ]
+      },
+      {
+        "id": "l08.p04",
+        "de": "Das ist keine Jacke.",
+        "pt": "Não é uma jaqueta.",
+        "altPt": [
+          "Isso não é uma jaqueta."
+        ],
+        "gaps": [
+          "keine"
+        ],
+        "tags": [
+          "nicht-kein"
+        ]
+      },
+      {
+        "id": "l08.p05",
+        "de": "Das sind Fotos.",
+        "pt": "São fotos.",
+        "tags": [
+          "nicht-kein"
+        ]
+      },
+      {
+        "id": "l08.p06",
+        "de": "Das sind keine Fotos.",
+        "pt": "Não são fotos.",
+        "gaps": [
+          "keine"
+        ],
+        "tags": [
+          "nicht-kein"
+        ]
+      },
+      {
+        "id": "l08.p07",
+        "de": "Das ist mein Handy.",
+        "pt": "É o meu celular.",
+        "altPt": [
+          "É meu celular."
+        ],
+        "tags": [
+          "nicht-kein"
+        ]
+      },
+      {
+        "id": "l08.p08",
+        "de": "Das ist nicht mein Handy.",
+        "pt": "Não é o meu celular.",
+        "altPt": [
+          "Não é meu celular."
+        ],
+        "gaps": [
+          "nicht"
+        ],
+        "tags": [
+          "nicht-kein"
+        ]
+      },
+      {
+        "id": "l08.p09",
+        "de": "Das ist der Schlüssel.",
+        "pt": "É a chave.",
+        "tags": [
+          "nicht-kein"
+        ]
+      },
+      {
+        "id": "l08.p10",
+        "de": "Das ist nicht der Schlüssel.",
+        "pt": "Não é a chave.",
+        "gaps": [
+          "nicht"
+        ],
+        "tags": [
+          "nicht-kein"
+        ]
+      },
+      {
+        "id": "l08.p11",
+        "de": "Das ist nicht Lena.",
+        "pt": "Não é a Lena.",
+        "gaps": [
+          "nicht"
+        ],
+        "tags": [
+          "nicht-kein"
+        ]
+      },
+      {
+        "id": "l08.p12",
+        "de": "Hier ist dein Schlüssel.",
+        "pt": "Aqui está a sua chave.",
+        "altPt": [
+          "Aqui está sua chave."
+        ],
+        "gaps": [
+          "Hier",
+          "dein"
+        ],
+        "tags": [
+          "aberturas",
+          "possessivos"
+        ]
+      },
+      {
+        "id": "l08.p13",
+        "de": "Ist das dein Schal?",
+        "pt": "É o seu cachecol?",
+        "altPt": [
+          "É seu cachecol?"
+        ],
+        "gaps": [
+          "Ist",
+          "dein"
+        ],
+        "tags": [
+          "aberturas",
+          "possessivos"
+        ]
+      },
+      {
+        "id": "l08.p14",
+        "de": "Wem gehört das?",
+        "pt": "De quem é isso?",
+        "tags": []
+      },
+      {
+        "id": "l08.p15",
+        "de": "Ich habe meinen Schlüssel.",
+        "pt": "Tenho a minha chave.",
+        "altPt": [
+          "Tenho minha chave."
+        ],
+        "gaps": [
+          "meinen"
+        ],
+        "tags": [
+          "possessivos"
+        ]
+      },
+      {
+        "id": "l08.p16",
+        "de": "Das ist sein Schlüssel.",
+        "pt": "É a chave dele.",
+        "gaps": [
+          "sein"
+        ],
+        "tags": [
+          "possessivos"
+        ]
+      },
+      {
+        "id": "l08.p17",
+        "de": "Das ist ihre Tasche.",
+        "pt": "É a bolsa dela.",
+        "gaps": [
+          "ihre"
+        ],
+        "tags": [
+          "possessivos"
+        ]
+      },
+      {
+        "id": "l08.p18",
+        "de": "Das ist ihr Handy.",
+        "pt": "É o celular dela.",
+        "gaps": [
+          "ihr"
+        ],
+        "tags": [
+          "possessivos"
+        ]
+      },
+      {
+        "id": "l08.p19",
+        "de": "Das sind unsere Fotos.",
+        "pt": "São as nossas fotos.",
+        "altPt": [
+          "São nossas fotos."
+        ],
+        "gaps": [
+          "unsere"
+        ],
+        "tags": [
+          "possessivos"
+        ]
+      }
+    ]
+  }
+}
