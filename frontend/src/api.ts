@@ -62,6 +62,15 @@ export type Mistake = {
   lastSeen: string
 }
 
+export type Language = 'de' | 'pt'
+
+export type TranslationResult = {
+  text: string
+  from: Language
+  to: Language
+  translation: string
+}
+
 export class ApiError extends Error {
   constructor(
     readonly status: number,
@@ -100,4 +109,6 @@ export const api = {
   attempt: (id: string) => request<Attempt>(`/api/attempts/${encodeURIComponent(id)}`),
   mistakes: (tag?: string) => request<Mistake[]>(`/api/mistakes${query({ tag })}`),
   timeline: (scope?: string) => request<TimelinePoint[]>(`/api/progress/timeline${query({ scope })}`),
+  translate: (text: string, from: Language, to: Language) =>
+    request<TranslationResult>('/api/translate', { method: 'POST', body: JSON.stringify({ text, from, to }) }),
 }

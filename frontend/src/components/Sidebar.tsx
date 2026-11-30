@@ -7,6 +7,8 @@ const TOOLS = [
   { to: '/treino', label: 'Treino', hint: 'Traduzir e completar' },
   { to: '/numbers', label: 'Zahlen-Trainer', hint: 'Números sem fim' },
   { to: '/progress', label: 'Fortschritt', hint: 'Progresso' },
+  { to: '/glossario', label: 'Glossar', hint: 'Glossário alemão · português' },
+  { to: '/uebersetzer', label: 'Übersetzer', hint: 'Tradução livre' },
 ]
 
 export function Sidebar({ onNavigate, auth }: { onNavigate: () => void; auth: AuthState }) {

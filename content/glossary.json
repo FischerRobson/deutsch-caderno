@@ -1,0 +1,884 @@
+{
+  "title": "Glossar",
+  "subtitle": "Glossário alemão · português",
+  "intro": "Palavras que apareceram em frases e explicações, para consulta rápida. Ele cresce aos poucos: a cada estudo novo, entram mais palavras.",
+  "pages": [
+    114,
+    118
+  ],
+  "entries": [
+    {
+      "id": "g.allein",
+      "de": "allein",
+      "pos": "adv",
+      "pt": "sozinho",
+      "lessons": [
+        "l10"
+      ]
+    },
+    {
+      "id": "g.als",
+      "de": "als",
+      "pos": "other",
+      "pt": "do que (comparação); como, na função de",
+      "lessons": [
+        "l07"
+      ],
+      "examples": [
+        {
+          "de": "Paul ist älter als Lena."
+        }
+      ]
+    },
+    {
+      "id": "g.alt",
+      "de": "alt",
+      "pos": "adj",
+      "pt": "velho, antigo; idade (20 Jahre alt)",
+      "lessons": [
+        "l03"
+      ],
+      "examples": [
+        {
+          "de": "Das Buch ist alt."
+        }
+      ]
+    },
+    {
+      "id": "g.ampel",
+      "de": "Ampel",
+      "article": "die",
+      "plural": "Ampeln",
+      "pos": "noun",
+      "pt": "semáforo",
+      "lessons": [
+        "l04"
+      ]
+    },
+    {
+      "id": "g.auge",
+      "de": "Auge",
+      "article": "das",
+      "plural": "Augen",
+      "pos": "noun",
+      "pt": "olho",
+      "lessons": [],
+      "isNew": true,
+      "examples": [
+        {
+          "de": "Ich habe zwei Augen."
+        }
+      ]
+    },
+    {
+      "id": "g.bäckerei",
+      "de": "Bäckerei",
+      "article": "die",
+      "plural": "Bäckereien",
+      "pos": "noun",
+      "pt": "padaria",
+      "lessons": [
+        "l11"
+      ]
+    },
+    {
+      "id": "g.bald",
+      "de": "bald",
+      "pos": "adv",
+      "pt": "logo, em breve",
+      "lessons": [
+        "l06"
+      ]
+    },
+    {
+      "id": "g.besuchen",
+      "de": "besuchen",
+      "pos": "verb",
+      "pt": "visitar",
+      "lessons": [
+        "l12"
+      ],
+      "examples": [
+        {
+          "de": "Paul besucht Anna."
+        }
+      ]
+    },
+    {
+      "id": "g.bett",
+      "de": "Bett",
+      "article": "das",
+      "plural": "Betten",
+      "pos": "noun",
+      "pt": "cama",
+      "lessons": [
+        "l12"
+      ]
+    },
+    {
+      "id": "g.billig",
+      "de": "billig",
+      "pos": "adj",
+      "pt": "barato",
+      "lessons": [
+        "l12"
+      ]
+    },
+    {
+      "id": "g.blind",
+      "de": "blind",
+      "pos": "adj",
+      "pt": "cego",
+      "lessons": [],
+      "isNew": true,
+      "examples": [
+        {
+          "de": "Er ist blind: er sieht nicht."
+        }
+      ]
+    },
+    {
+      "id": "g.brauchen",
+      "de": "brauchen",
+      "pos": "verb",
+      "pt": "precisar",
+      "lessons": [
+        "l12"
+      ],
+      "examples": [
+        {
+          "de": "Ich brauche einen Tisch."
+        }
+      ]
+    },
+    {
+      "id": "g.brötchen",
+      "de": "Brötchen",
+      "article": "das",
+      "plural": "Brötchen",
+      "pos": "noun",
+      "pt": "pãozinho",
+      "lessons": [
+        "l11"
+      ]
+    },
+    {
+      "id": "g.durst",
+      "de": "Durst",
+      "article": "der",
+      "pos": "noun",
+      "pt": "sede",
+      "lessons": [
+        "l03"
+      ]
+    },
+    {
+      "id": "g.einzelkind",
+      "de": "Einzelkind",
+      "article": "das",
+      "plural": "Einzelkinder",
+      "pos": "noun",
+      "pt": "filho único",
+      "lessons": [
+        "l05"
+      ]
+    },
+    {
+      "id": "g.es-gibt",
+      "de": "es gibt",
+      "pos": "phrase",
+      "pt": "há, tem, existe",
+      "lessons": [
+        "l12"
+      ],
+      "examples": [
+        {
+          "de": "Im Bad gibt es eine Dusche."
+        }
+      ]
+    },
+    {
+      "id": "g.finden",
+      "de": "finden",
+      "pos": "verb",
+      "pt": "1) encontrar; 2) achar, opinar (du findest, er findet)",
+      "lessons": [
+        "l12"
+      ],
+      "examples": [
+        {
+          "de": "Wie findest du die Wohnung?"
+        }
+      ]
+    },
+    {
+      "id": "g.gebäck",
+      "de": "Gebäck",
+      "article": "das",
+      "pos": "noun",
+      "pt": "pães, doces e salgados de padaria",
+      "lessons": [
+        "l11"
+      ]
+    },
+    {
+      "id": "g.geburtstag",
+      "de": "Geburtstag",
+      "article": "der",
+      "plural": "Geburtstage",
+      "pos": "noun",
+      "pt": "aniversário",
+      "lessons": [
+        "l06"
+      ]
+    },
+    {
+      "id": "g.gemütlich",
+      "de": "gemütlich",
+      "pos": "adj",
+      "pt": "aconchegante",
+      "lessons": [
+        "l12"
+      ],
+      "examples": [
+        {
+          "de": "Die Wohnung ist gemütlich."
+        }
+      ]
+    },
+    {
+      "id": "g.geschenk",
+      "de": "Geschenk",
+      "article": "das",
+      "plural": "Geschenke",
+      "pos": "noun",
+      "pt": "presente",
+      "lessons": [
+        "l07"
+      ]
+    },
+    {
+      "id": "g.geschwister",
+      "de": "Geschwister",
+      "article": "die",
+      "pluralOnly": true,
+      "pos": "noun",
+      "pt": "irmãos (só plural)",
+      "lessons": [
+        "l05"
+      ]
+    },
+    {
+      "id": "g.getrennt",
+      "de": "getrennt",
+      "pos": "adj",
+      "pt": "separado",
+      "lessons": [
+        "l09"
+      ]
+    },
+    {
+      "id": "g.gut",
+      "de": "gut",
+      "pos": "adj",
+      "pt": "bem; bom",
+      "lessons": [
+        "l10"
+      ],
+      "examples": [
+        {
+          "de": "Mir geht es gut."
+        },
+        {
+          "de": "Das Buch ist gut."
+        }
+      ]
+    },
+    {
+      "id": "g.handy",
+      "de": "Handy",
+      "article": "das",
+      "plural": "Handys",
+      "pos": "noun",
+      "pt": "celular",
+      "lessons": [
+        "l08"
+      ]
+    },
+    {
+      "id": "g.himmel",
+      "de": "Himmel",
+      "article": "der",
+      "plural": "Himmel",
+      "pos": "noun",
+      "pt": "céu",
+      "lessons": [
+        "l04"
+      ]
+    },
+    {
+      "id": "g.hören",
+      "de": "hören",
+      "pos": "verb",
+      "pt": "ouvir, escutar",
+      "lessons": [],
+      "isNew": true,
+      "examples": [
+        {
+          "de": "Ich höre Musik."
+        }
+      ]
+    },
+    {
+      "id": "g.hunger",
+      "de": "Hunger",
+      "article": "der",
+      "pos": "noun",
+      "pt": "fome",
+      "lessons": [
+        "l03"
+      ],
+      "examples": [
+        {
+          "de": "Ich habe Hunger."
+        }
+      ]
+    },
+    {
+      "id": "g.kaffee",
+      "de": "Kaffee",
+      "article": "der",
+      "plural": "Kaffees",
+      "pos": "noun",
+      "pt": "café (a bebida; o lugar é das Café)",
+      "lessons": [
+        "l11"
+      ],
+      "examples": [
+        {
+          "de": "Ich hätte gern einen Kaffee."
+        }
+      ]
+    },
+    {
+      "id": "g.kaufen",
+      "de": "kaufen",
+      "pos": "verb",
+      "pt": "comprar",
+      "lessons": [
+        "l12"
+      ],
+      "examples": [
+        {
+          "de": "Ich kaufe einen Sessel."
+        }
+      ]
+    },
+    {
+      "id": "g.kellnerin",
+      "de": "Kellnerin",
+      "article": "die",
+      "plural": "Kellnerinnen",
+      "pos": "noun",
+      "pt": "garçonete",
+      "lessons": [
+        "l09"
+      ]
+    },
+    {
+      "id": "g.kerze",
+      "de": "Kerze",
+      "article": "die",
+      "plural": "Kerzen",
+      "pos": "noun",
+      "pt": "vela",
+      "lessons": [
+        "l07"
+      ]
+    },
+    {
+      "id": "g.kosten",
+      "de": "kosten",
+      "pos": "verb",
+      "pt": "custar",
+      "lessons": [
+        "l11"
+      ],
+      "examples": [
+        {
+          "de": "Was kostet der Kuchen?"
+        }
+      ]
+    },
+    {
+      "id": "g.küche",
+      "de": "Küche",
+      "article": "die",
+      "plural": "Küchen",
+      "pos": "noun",
+      "pt": "cozinha",
+      "lessons": [
+        "l12"
+      ]
+    },
+    {
+      "id": "g.kuchen",
+      "de": "Kuchen",
+      "article": "der",
+      "plural": "Kuchen",
+      "pos": "noun",
+      "pt": "bolo, torta",
+      "lessons": [
+        "l07"
+      ],
+      "examples": [
+        {
+          "de": "ein Stück Kuchen"
+        }
+      ]
+    },
+    {
+      "id": "g.kunst",
+      "de": "Kunst",
+      "article": "die",
+      "plural": "Künste",
+      "pos": "noun",
+      "pt": "arte",
+      "lessons": [],
+      "isNew": true,
+      "examples": [
+        {
+          "de": "Ich mag Kunst."
+        }
+      ]
+    },
+    {
+      "id": "g.leben",
+      "de": "leben",
+      "pos": "verb",
+      "pt": "viver",
+      "lessons": [
+        "l10"
+      ],
+      "examples": [
+        {
+          "de": "Wir leben in Hamburg."
+        }
+      ]
+    },
+    {
+      "id": "g.lernen",
+      "de": "lernen",
+      "pos": "verb",
+      "pt": "estudar, aprender (escola, idioma, prova)",
+      "lessons": [
+        "l10"
+      ],
+      "examples": [
+        {
+          "de": "Ich lerne Deutsch."
+        }
+      ]
+    },
+    {
+      "id": "g.mathe",
+      "de": "Mathe",
+      "article": "die",
+      "pos": "noun",
+      "pt": "matemática (forma curta de die Mathematik)",
+      "lessons": [],
+      "isNew": true,
+      "examples": [
+        {
+          "de": "Mathe ist schwer."
+        }
+      ]
+    },
+    {
+      "id": "g.milch",
+      "de": "Milch",
+      "article": "die",
+      "pos": "noun",
+      "pt": "leite",
+      "lessons": [
+        "l11"
+      ],
+      "examples": [
+        {
+          "de": "mit Milch, ohne Zucker"
+        }
+      ]
+    },
+    {
+      "id": "g.müde",
+      "de": "müde",
+      "pos": "adj",
+      "pt": "cansado",
+      "lessons": [
+        "l03"
+      ],
+      "examples": [
+        {
+          "de": "Ich bin müde."
+        }
+      ]
+    },
+    {
+      "id": "g.natürlich",
+      "de": "natürlich",
+      "pos": "adv",
+      "pt": "claro, naturalmente",
+      "lessons": [
+        "l07"
+      ]
+    },
+    {
+      "id": "g.neu",
+      "de": "neu",
+      "pos": "adj",
+      "pt": "novo",
+      "lessons": [
+        "l02"
+      ],
+      "examples": [
+        {
+          "de": "Das Handy ist neu."
+        }
+      ]
+    },
+    {
+      "id": "g.oft",
+      "de": "oft",
+      "pos": "adv",
+      "pt": "muitas vezes",
+      "lessons": [
+        "l07"
+      ]
+    },
+    {
+      "id": "g.ohne",
+      "de": "ohne",
+      "pos": "adv",
+      "pt": "sem",
+      "lessons": [
+        "l11"
+      ],
+      "examples": [
+        {
+          "de": "ohne Zucker"
+        }
+      ]
+    },
+    {
+      "id": "g.ohr",
+      "de": "Ohr",
+      "article": "das",
+      "plural": "Ohren",
+      "pos": "noun",
+      "pt": "orelha, ouvido",
+      "lessons": [],
+      "isNew": true,
+      "examples": [
+        {
+          "de": "Ich habe zwei Ohren."
+        }
+      ]
+    },
+    {
+      "id": "g.prüfung",
+      "de": "Prüfung",
+      "article": "die",
+      "plural": "Prüfungen",
+      "pos": "noun",
+      "pt": "prova, exame",
+      "lessons": [
+        "l10"
+      ]
+    },
+    {
+      "id": "g.pünktlich",
+      "de": "pünktlich",
+      "pos": "adj",
+      "pt": "pontual",
+      "lessons": [],
+      "isNew": true,
+      "examples": [
+        {
+          "de": "Paul ist nicht pünktlich."
+        }
+      ]
+    },
+    {
+      "id": "g.rechnung",
+      "de": "Rechnung",
+      "article": "die",
+      "plural": "Rechnungen",
+      "pos": "noun",
+      "pt": "conta (a pagar)",
+      "lessons": [
+        "l09"
+      ]
+    },
+    {
+      "id": "g.schlecht",
+      "de": "schlecht",
+      "pos": "adj",
+      "pt": "mal; ruim",
+      "lessons": [
+        "l10"
+      ],
+      "examples": [
+        {
+          "de": "Mir geht es schlecht."
+        }
+      ]
+    },
+    {
+      "id": "g.schlüssel",
+      "de": "Schlüssel",
+      "article": "der",
+      "plural": "Schlüssel",
+      "pos": "noun",
+      "pt": "chave",
+      "lessons": [
+        "l08"
+      ]
+    },
+    {
+      "id": "g.schrank",
+      "de": "Schrank",
+      "article": "der",
+      "plural": "Schränke",
+      "pos": "noun",
+      "pt": "armário",
+      "lessons": [
+        "l12"
+      ]
+    },
+    {
+      "id": "g.sehen",
+      "de": "sehen",
+      "pos": "verb",
+      "pt": "ver (irregular: du siehst, er sieht)",
+      "lessons": [],
+      "isNew": true,
+      "examples": [
+        {
+          "de": "Ich sehe Paul."
+        }
+      ]
+    },
+    {
+      "id": "g.sprechen",
+      "de": "sprechen",
+      "pos": "verb",
+      "pt": "falar (irregular: du sprichst, er spricht)",
+      "lessons": [
+        "l10"
+      ],
+      "examples": [
+        {
+          "de": "Anna spricht gut Deutsch."
+        }
+      ]
+    },
+    {
+      "id": "g.stück",
+      "de": "Stück",
+      "article": "das",
+      "plural": "Stücke",
+      "pos": "noun",
+      "pt": "pedaço, fatia",
+      "lessons": [
+        "l09"
+      ]
+    },
+    {
+      "id": "g.studieren",
+      "de": "studieren",
+      "pos": "verb",
+      "pt": "estudar na faculdade, cursar",
+      "lessons": [
+        "l10"
+      ],
+      "examples": [
+        {
+          "de": "Anna studiert Kunst."
+        }
+      ]
+    },
+    {
+      "id": "g.wohnen",
+      "de": "wohnen",
+      "pos": "verb",
+      "pt": "morar",
+      "lessons": [
+        "l10"
+      ],
+      "examples": [
+        {
+          "de": "Ich wohne in Berlin."
+        }
+      ]
+    },
+    {
+      "id": "g.tagebuch",
+      "de": "Tagebuch",
+      "article": "das",
+      "plural": "Tagebücher",
+      "pos": "noun",
+      "pt": "diário",
+      "lessons": [
+        "l07"
+      ]
+    },
+    {
+      "id": "g.tasche",
+      "de": "Tasche",
+      "article": "die",
+      "plural": "Taschen",
+      "pos": "noun",
+      "pt": "bolsa",
+      "lessons": [
+        "l08"
+      ]
+    },
+    {
+      "id": "g.taub",
+      "de": "taub",
+      "pos": "adj",
+      "pt": "surdo",
+      "lessons": [],
+      "isNew": true,
+      "examples": [
+        {
+          "de": "Sie ist taub: sie hört nicht."
+        }
+      ]
+    },
+    {
+      "id": "g.teuer",
+      "de": "teuer",
+      "pos": "adj",
+      "pt": "caro",
+      "lessons": [
+        "l12"
+      ]
+    },
+    {
+      "id": "g.uhr",
+      "de": "Uhr",
+      "article": "die",
+      "plural": "Uhren",
+      "pos": "noun",
+      "pt": "relógio; hora (8 Uhr)",
+      "lessons": [
+        "l02"
+      ]
+    },
+    {
+      "id": "g.verheiratet",
+      "de": "verheiratet",
+      "pos": "adj",
+      "pt": "casado",
+      "lessons": [],
+      "isNew": true,
+      "examples": [
+        {
+          "de": "Thomas ist verheiratet."
+        }
+      ]
+    },
+    {
+      "id": "g.vorbei",
+      "de": "vorbei",
+      "pos": "adv",
+      "pt": "acabado, terminado",
+      "lessons": [
+        "l08"
+      ]
+    },
+    {
+      "id": "g.wieder",
+      "de": "wieder",
+      "pos": "adv",
+      "pt": "de novo",
+      "lessons": [
+        "l08"
+      ]
+    },
+    {
+      "id": "g.wohnung",
+      "de": "Wohnung",
+      "article": "die",
+      "plural": "Wohnungen",
+      "pos": "noun",
+      "pt": "apartamento",
+      "lessons": [
+        "l10"
+      ]
+    },
+    {
+      "id": "g.wollen",
+      "de": "wollen",
+      "pos": "verb",
+      "pt": "querer (direto; irregular: ich will, du willst, er will)",
+      "lessons": [
+        "l09"
+      ],
+      "examples": [
+        {
+          "de": "Max will Eis."
+        }
+      ]
+    },
+    {
+      "id": "g.wunsch",
+      "de": "Wunsch",
+      "article": "der",
+      "plural": "Wünsche",
+      "pos": "noun",
+      "pt": "desejo, pedido",
+      "lessons": [],
+      "isNew": true,
+      "examples": [
+        {
+          "de": "Hast du einen Wunsch?"
+        }
+      ]
+    },
+    {
+      "id": "g.wünschen",
+      "de": "wünschen",
+      "pos": "verb",
+      "pt": "desejar",
+      "lessons": [],
+      "isNew": true,
+      "examples": [
+        {
+          "de": "Ich wünsche dir alles Gute."
+        }
+      ]
+    },
+    {
+      "id": "g.zimmer",
+      "de": "Zimmer",
+      "article": "das",
+      "plural": "Zimmer",
+      "pos": "noun",
+      "pt": "cômodo, quarto",
+      "lessons": [
+        "l12"
+      ]
+    },
+    {
+      "id": "g.zusammen",
+      "de": "zusammen",
+      "pos": "adv",
+      "pt": "junto",
+      "lessons": [
+        "l09"
+      ]
+    }
+  ]
+}

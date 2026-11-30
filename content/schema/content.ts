@@ -181,6 +181,15 @@ export type Lesson = {
   exercises: Exercise[]
 }
 
+/** Consolidated German–Portuguese glossary (notebook pages 114–118), entries use the vocabulary shape with `g.` ids. */
+export type Glossary = {
+  title: string
+  subtitle: string
+  intro: string
+  pages: [number, number]
+  entries: VocabEntry[]
+}
+
 export type TagTarget = {
   label: string
   lesson: string

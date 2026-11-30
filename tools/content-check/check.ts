@@ -1,7 +1,7 @@
 import { existsSync, readdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { dirname, join, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
-import type { ConjugationTable, Exercise, Lesson, PracticeSentence, TagIndex, VocabEntry } from '../../content/schema/content.ts'
+import type { ConjugationTable, Exercise, Glossary, Lesson, PracticeSentence, TagIndex, VocabEntry } from '../../content/schema/content.ts'
 
 const KINDS = ['write', 'match', 'truefalse', 'fill', 'choice', 'order', 'open', 'translate']
 const ARTICLES = ['der', 'die', 'das']
@@ -57,7 +57,7 @@ function checkCoverage(where: string, text: string | undefined, known: Set<strin
 }
 
 function checkEntry(entry: VocabEntry, where: string, known: Set<string>) {
-  if (!entry.id.startsWith('v.')) fail(where, 'vocabulary id must start with "v."')
+  if (!/^[vg]\./.test(entry.id)) fail(where, 'vocabulary id must start with "v." (lessons) or "g." (glossary)')
   if (!entry.de || !entry.pt) fail(where, 'de and pt are required')
   if (entry.article && !ARTICLES.includes(entry.article)) fail(where, `invalid article ${entry.article}`)
   if (entry.pos === 'noun' && !entry.article && !entry.pluralOnly) fail(where, 'noun without article')
@@ -220,6 +220,24 @@ function checkLesson(file: string, tags: TagIndex, ids: Map<string, string>) {
   return lesson
 }
 
+function checkGlossary(lessons: Lesson[], ids: Map<string, string>) {
+  const file = 'glossary.json'
+  if (!existsSync(join(root, file))) return
+  const glossary = readJson<Glossary>(file)
+  const known = pageWords(glossary.pages)
+  checkCoverage('glossary', `${glossary.title} ${glossary.subtitle} ${glossary.intro}`, known)
+  for (const entry of glossary.entries) {
+    const where = entry.id
+    if (!entry.id.startsWith('g.')) fail(where, 'glossary id must start with "g."')
+    const previous = ids.get(entry.id)
+    if (previous) fail(where, `duplicate id ${entry.id} (also in ${previous})`)
+    else ids.set(entry.id, file)
+    checkEntry(entry, where, known)
+    for (const lessonId of entry.lessons ?? [])
+      if (!lessons.some(l => l.id === lessonId)) fail(where, `lesson ${lessonId} does not exist`)
+  }
+}
+
 function checkTags(tags: TagIndex, lessons: Lesson[]) {
   for (const [tag, target] of Object.entries(tags)) {
     if (!/^[a-z0-9]+(-[a-z0-9]+)*$/.test(tag)) fail(`tag ${tag}`, 'must be kebab-case')
@@ -259,6 +277,7 @@ const ids = new Map<string, string>()
 const lessonFiles = readdirSync(root).filter(f => /^lesson-\d{2}\.json$/.test(f)).sort()
 const lessons = lessonFiles.map(file => checkLesson(file, tags, ids))
 checkTags(tags, lessons)
+checkGlossary(lessons, ids)
 if (errors.length === 0) checkLock(ids)
 
 if (errors.length) {

@@ -50,6 +50,7 @@ import software.amazon.awscdk.services.cognito.UserPoolClient;
 import software.amazon.awscdk.services.cognito.UserPoolClientIdentityProvider;
 import software.amazon.awscdk.services.cognito.UserPoolDomain;
 import software.amazon.awscdk.services.dynamodb.Attribute;
+import software.amazon.awscdk.services.iam.PolicyStatement;
 import software.amazon.awscdk.services.dynamodb.AttributeType;
 import software.amazon.awscdk.services.dynamodb.BillingMode;
 import software.amazon.awscdk.services.dynamodb.GlobalSecondaryIndexProps;
@@ -158,6 +159,11 @@ public class DeutschStack extends Stack {
                 .build();
         Annotations.of(function).acknowledgeWarning("@aws-cdk/aws-lambda:snapStartRequirePublish", "Invoked only through the live alias");
         table.grantReadWriteData(function);
+        // Free translation (POST /api/translate) calls Amazon Translate with the function's own role.
+        function.addToRolePolicy(PolicyStatement.Builder.create()
+                .actions(List.of("translate:TranslateText"))
+                .resources(List.of("*"))
+                .build());
         Alias live = Alias.Builder.create(this, "Live").aliasName("live").version(function.getCurrentVersion()).build();
 
         HttpApi api = HttpApi.Builder.create(this, "HttpApi")

@@ -1,5 +1,6 @@
-import type { Lesson, Sentence, TagIndex, TagTarget } from '../../../content/schema/content.ts'
+import type { Glossary, Lesson, Sentence, TagIndex, TagTarget } from '../../../content/schema/content.ts'
 import tagIndex from '../../../content/tags.json'
+import glossaryData from '../../../content/glossary.json'
 
 export type * from '../../../content/schema/content.ts'
 export { GAP, PERSONS } from '../../../content/schema/content.ts'
@@ -9,6 +10,8 @@ const modules = import.meta.glob<Lesson>('../../../content/lesson-*.json', { eag
 export const lessons: Lesson[] = Object.values(modules).sort((a, b) => a.number - b.number)
 
 export const tags = tagIndex as TagIndex
+
+export const glossary = glossaryData as Glossary
 
 export const LESSON_PARTS = [
   { slug: 'lesetext', label: 'Lesetext', hint: 'texto de leitura' },

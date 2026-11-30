@@ -8,9 +8,11 @@ import { MissingVoiceNotice } from './components/VoiceSettings'
 import { lessonByNumber } from './content'
 import { HomePage } from './pages/HomePage'
 import { LessonPage } from './pages/LessonPage'
+import { GlossaryPage } from './pages/GlossaryPage'
 import { NumbersPage } from './pages/NumbersPage'
 import { PracticePage } from './pages/PracticePage'
 import { ProgressPage } from './pages/ProgressPage'
+import { TranslatePage } from './pages/TranslatePage'
 
 function useHashScroll() {
   const location = useLocation()
@@ -40,6 +42,8 @@ function topbarTitle(pathname: string): string {
   if (pathname.startsWith('/numbers')) return 'Zahlen-Trainer'
   if (pathname.startsWith('/progress')) return 'Fortschritt'
   if (pathname.startsWith('/treino')) return 'Treino'
+  if (pathname.startsWith('/glossario')) return 'Glossar'
+  if (pathname.startsWith('/uebersetzer')) return 'Übersetzer'
   return 'Deutsch'
 }
 
@@ -78,6 +82,8 @@ export function App() {
           <Route path="/numbers" element={<NumbersPage />} />
           <Route path="/treino" element={<PracticePage />} />
           <Route path="/progress" element={<ProgressPage />} />
+          <Route path="/glossario" element={<GlossaryPage />} />
+          <Route path="/uebersetzer" element={<TranslatePage />} />
           <Route path="*" element={<Navigate to="/" replace />} />
         </Routes>
       </main>

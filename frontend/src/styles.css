@@ -2490,3 +2490,169 @@ a {
     grid-template-columns: 1fr;
   }
 }
+
+/* Glossar */
+.gloss-search-label {
+  display: grid;
+  gap: 6px;
+  margin: 12px 0 4px;
+}
+
+.gloss-search {
+  font: inherit;
+  font-size: 17px;
+  padding: 10px 14px;
+  min-height: 44px;
+  border: 1.5px solid var(--line);
+  border-radius: 10px;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+.gloss-count {
+  margin: 8px 0 4px;
+}
+
+.gloss-index {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 10px;
+  margin: 12px 0 4px;
+  font-family: var(--font-display);
+  font-weight: 800;
+}
+
+.gloss-letter {
+  margin-top: 28px;
+  scroll-margin-top: 80px;
+}
+
+.gloss-letter-title {
+  font-family: var(--font-display);
+  color: var(--red);
+  border-bottom: 2px solid var(--black);
+  padding-bottom: 4px;
+  margin: 0 0 6px;
+}
+
+.gloss-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.gloss-row {
+  padding: 10px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.gloss-main,
+.gloss-translation,
+.gloss-german {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+}
+
+.gloss-word {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 18px;
+}
+
+.gloss-translation {
+  color: var(--ink-2);
+  margin-top: 2px;
+}
+
+.gloss-plural {
+  color: var(--ink-3, var(--ink-2));
+  font-size: 14px;
+}
+
+.gloss-example {
+  font-style: italic;
+  color: var(--ink-2);
+  font-size: 15px;
+  margin-top: 4px;
+}
+
+.gloss-example-pt {
+  font-style: normal;
+  color: var(--ink-3, var(--ink-2));
+}
+
+.gloss-meta {
+  display: flex;
+  gap: 6px;
+  margin-top: 6px;
+}
+
+.gloss-lesson,
+.gloss-new {
+  font-size: 12px;
+  font-weight: 700;
+  border-radius: 6px;
+  padding: 2px 7px;
+  text-decoration: none;
+}
+
+.gloss-lesson {
+  background: var(--black);
+  color: #fff;
+}
+
+.gloss-new {
+  background: var(--red);
+  color: #fff;
+}
+
+/* Übersetzer */
+.translate-form {
+  display: grid;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.translate-label {
+  display: grid;
+  gap: 6px;
+}
+
+.translate-input {
+  font: inherit;
+  font-size: 17px;
+  line-height: 1.5;
+  padding: 12px 14px;
+  border: 1.5px solid var(--line);
+  border-radius: 10px;
+  background: var(--paper);
+  color: var(--ink);
+  resize: vertical;
+}
+
+.translate-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.translate-actions .muted {
+  margin-right: auto;
+}
+
+.translate-result {
+  margin-top: 18px;
+}
+
+.translate-output {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--font-display);
+  font-size: 22px;
+  font-weight: 700;
+  margin: 6px 0 0;
+}
