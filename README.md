@@ -233,6 +233,7 @@ When the PDF changes:
 - End-to-end tests with Playwright (first visit, lesson lock, exercises, every page, admin area and lesson release,
   phone navigation) and a separate TypeScript check in CI; both are required checks on `master`.
 - The repository is public and `master` is protected: changes only by pull request with every check green.
+- Fix: "Reenviar convite" failed with "Username should be an email".
 
 ### 0.5.1
 

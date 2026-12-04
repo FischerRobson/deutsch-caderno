@@ -121,8 +121,8 @@ class AdminApiTest {
     void resendsOnlyToUsersWhoNeverSignedIn() {
         given().when().post("/api/admin/users/ana-name/resend").then().statusCode(204);
         given().when().post("/api/admin/users/bruno-name/resend").then().statusCode(400);
-        verify(directory).resendInvite("ana-name");
-        verify(directory, never()).resendInvite("bruno-name");
+        verify(directory).resendInvite("ana@example.com");
+        verify(directory, never()).resendInvite("bruno@example.com");
     }
 
     @Test

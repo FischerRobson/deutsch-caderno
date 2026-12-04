@@ -73,9 +73,9 @@ public class UserDirectory {
     }
 
     /** Sends the invite again with a new temporary password. Only for users who never signed in. */
-    public void resendInvite(String username) {
+    public void resendInvite(String email) {
         call(() -> client().adminCreateUser(r -> r.userPoolId(pool())
-                .username(username)
+                .username(email)
                 .messageAction(MessageActionType.RESEND)
                 .desiredDeliveryMediums(DeliveryMediumType.EMAIL)));
     }
