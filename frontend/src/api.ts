@@ -107,6 +107,9 @@ export type TranslationResult = {
 
 export type Me = { userId: string; admin: boolean }
 
+/** Lessons the admin released on top of the progression: all of them, or the listed lesson ids. */
+export type Unlocks = { all: boolean; lessons: string[] }
+
 /** Cognito status: FORCE_CHANGE_PASSWORD until the first sign-in, then CONFIRMED. LOCAL when running without Cognito. */
 export type AdminUser = {
   username: string
@@ -123,6 +126,7 @@ export type AdminUser = {
   cards: number
   reviews: number
   translations: number
+  unlocks: Unlocks
 }
 
 export type MetricValue = { id: string; label: string; value: number; unit: 'count' | 'ms' | 'units' }
@@ -178,6 +182,7 @@ export const api = {
   resetCard: (cardId: string) => request<void>(`/api/cards/${encodeURIComponent(cardId)}`, { method: 'DELETE' }),
   timeline: (scope?: string) => request<TimelinePoint[]>(`/api/progress/timeline${query({ scope })}`),
   me: () => request<Me>('/api/me'),
+  unlocks: () => request<Unlocks>('/api/me/unlocks'),
   admin: {
     users: () => request<AdminUser[]>('/api/admin/users'),
     invite: (email: string) => request<AdminUser>('/api/admin/users', { method: 'POST', body: JSON.stringify({ email }) }),
@@ -185,6 +190,8 @@ export const api = {
     setEnabled: (username: string, enabled: boolean) =>
       request<void>(`/api/admin/users/${encodeURIComponent(username)}/${enabled ? 'enable' : 'disable'}`, { method: 'POST' }),
     remove: (username: string) => request<void>(`/api/admin/users/${encodeURIComponent(username)}`, { method: 'DELETE' }),
+    setUnlocks: (userId: string, unlocks: Unlocks) =>
+      request<Unlocks>(`/api/admin/users/${encodeURIComponent(userId)}/unlocks`, { method: 'PUT', body: JSON.stringify(unlocks) }),
     metrics: (days: number) => request<MetricValue[]>(`/api/admin/metrics${query({ days })}`),
     costs: (refresh = false) => request<CostReport>(`/api/admin/costs${query({ refresh: refresh ? 'true' : undefined })}`),
   },

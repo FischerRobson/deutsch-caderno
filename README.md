@@ -35,6 +35,9 @@ Browser ── React + Vite (frontend/) ── /api/* ──► Quarkus (backend
   Flashcards offer the unlocked lessons (completed plus the current one), glossary words join the deck of the
   first lesson that uses them, and the "novo" words outside the lessons are always available. The rule runs in the
   browser from `GET /api/progress/scopes`; the API does not enforce it. If that call fails nothing is locked.
+  The admin can release lessons for any user (all, including future ones, or some) from Configurações
+  (`GET /api/me/unlocks`): a released lesson opens whatever the progression says, and joins the Flashcards and the
+  Treino. The other lessons keep the normal order.
 - Lesetext: highlighted words open their note on hover or tap; the translation stays behind a button.
 - Konjugation: one table per verb (persons × tenses), irregular parts in red, Partizip II and Perfekt auxiliary. The
   tab only shows when the lesson has `verbs`.
@@ -71,7 +74,7 @@ Browser ── React + Vite (frontend/) ── /api/* ──► Quarkus (backend
   only that tag (`/treino?tema=<tag>`) and to its open mistakes.
 - The home page shows flashcards due today and open mistakes.
 - Configurações (`/config`, admin only): users (invite by email, resend the invite, disable, enable, delete, last
-  access and how much each one studied), usage (CloudWatch metrics of the API function and the table over 24 h, 7 or
+  access, how much each one studied, and which lessons are released for them), usage (CloudWatch metrics of the API function and the table over 24 h, 7 or
   30 days) and costs (the AWS account's cost per service this month and last month, from Cost Explorer). The menu entry
   only shows for admins; the API checks it again on every call.
 - Zahlen-Trainer: endless numbers from 0 to 1.000.000 (digits to words, words to digits, listening), with the
@@ -87,6 +90,7 @@ Every endpoint except `/api/version` belongs to the signed-in user. Locally `deu
 |---|---|
 | `GET /api/version` | Live version, the same as `pom.xml` |
 | `GET /api/me` | The user id and whether the user is an admin; records the access |
+| `GET /api/me/unlocks` | Lessons the admin released for the user: `{ all, lessons: ["l05", …] }` |
 | `POST /api/attempts` | Saves an attempt (scope `lesson:l01`, `numbers`, …) and updates tag stats and mistakes |
 | `GET /api/attempts?scope=&limit=` | Attempt summaries, newest first |
 | `GET /api/attempts/{id}` | One attempt with every answer |
@@ -101,6 +105,7 @@ Every endpoint except `/api/version` belongs to the signed-in user. Locally `deu
 | `POST /api/admin/users` | Admin: `{ email }` creates the user; Cognito emails the invite with a temporary password (7 days) |
 | `POST /api/admin/users/{username}/resend` | Admin: sends the invite again (only before the first sign-in) |
 | `POST /api/admin/users/{username}/disable`, `/enable`, `DELETE /api/admin/users/{username}` | Admin: not allowed on admins; deleting removes the login, the study data stays |
+| `PUT /api/admin/users/{sub}/unlocks` | Admin: `{ all, lessons }` releases lessons for a user (yourself included); nothing released goes back to the normal order |
 | `GET /api/admin/metrics?days=1\|7\|30` | Admin: Lambda invocations, errors, throttles, duration and DynamoDB capacity |
 | `GET /api/admin/costs?refresh=` | Admin: account cost per service and month, cached 6 hours (each Cost Explorer call costs US$ 0.01) |
 
@@ -118,6 +123,7 @@ the list shows the users that used the local API.
 | Mistake | `USER#{sub}` | `MISTAKE#{itemId}` | last answer, count, tags |
 | Card | `USER#{sub}` | `CARD#{cardId}` | FSRS state (`due`, `stability`, `difficulty`, …) and `firstReview` |
 | Review | `USER#{sub}` | `REVIEW#{time}#{cardId}` | rating and the state after it; written with the card in one transaction |
+| Unlocks | `USER#{sub}` | `UNLOCKS` | `all`, `lessons` released by the admin, `updatedBy`, `updatedAt` |
 | Activity | `ACTIVITY` | `{sub}` | `firstSeen`, `lastSeen` (written at most every 5 minutes per Lambda instance), `translations` |
 | Cost cache | `ADMIN` | `COSTS` | last Cost Explorer answer as JSON and `fetchedAt` |
 
@@ -215,6 +221,8 @@ When the PDF changes:
 - User levels: the owner is admin, everyone else is a normal user.
 - Configurações (admin only): invite users by email, resend invites, disable or delete them, see who signed in and how
   much each one studied, the app's metrics and the AWS account's costs.
+- Release lessons for any user, yourself included (all or some), on top of the lesson progression: to validate new
+  lessons or let someone skip ahead.
 
 ### 0.4.0
 

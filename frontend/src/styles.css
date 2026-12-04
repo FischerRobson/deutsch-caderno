@@ -3459,3 +3459,66 @@ button.part-tab {
     display: none;
   }
 }
+
+.admin-unlocks {
+  margin-top: 10px;
+}
+
+.admin-unlocks-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 12px;
+}
+
+.admin-unlocks-summary {
+  font-size: 14px;
+  color: var(--ink-2);
+}
+
+.admin-unlocks-summary.admin-unlocks-on {
+  font-weight: 700;
+  color: var(--warn);
+}
+
+.admin-unlocks-editor {
+  margin-top: 10px;
+  padding: 12px 14px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--paper-2);
+}
+
+.admin-lessons {
+  list-style: none;
+  padding: 0;
+  margin: 8px 0 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 4px 12px;
+}
+
+.admin-check {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 34px;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.admin-check input {
+  width: 18px;
+  height: 18px;
+  accent-color: var(--black);
+  flex: none;
+}
+
+.admin-check-all {
+  font-weight: 700;
+}
+
+.admin-check-disabled {
+  color: var(--ink-3);
+  cursor: default;
+}

@@ -13,6 +13,8 @@ public final class Keys {
     public static final String MISTAKE = "MISTAKE#";
     public static final String CARD = "CARD#";
     public static final String REVIEW = "REVIEW#";
+    /** The lessons the admin released for the user. */
+    public static final String UNLOCKS = "UNLOCKS";
 
     /** Partition with one item per user ({@code sk} = sub): first and last time seen. */
     public static final String ACTIVITY = "ACTIVITY";

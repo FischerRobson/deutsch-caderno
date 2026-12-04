@@ -1,7 +1,7 @@
 import { createContext, useCallback, useContext, useEffect, useState, type ReactNode } from 'react'
 import { api } from '../api'
 import { lessons } from '../content'
-import { computeProgression, openProgression, type Progression } from '../lib/progression'
+import { computeProgression, NO_UNLOCKS, openProgression, type Progression } from '../lib/progression'
 
 type Value = {
   progression: Progression
@@ -20,7 +20,9 @@ export function ProgressionProvider({ children }: { children: ReactNode }) {
   const refresh = useCallback(async () => {
     let next: Progression
     try {
-      next = computeProgression(lessons, await api.progressScopes())
+      // Unlocks are a bonus: if they fail to load, the normal progression still applies.
+      const [scopes, unlocks] = await Promise.all([api.progressScopes(), api.unlocks().catch(() => NO_UNLOCKS)])
+      next = computeProgression(lessons, scopes, unlocks)
     } catch {
       next = openProgression(lessons)
     }

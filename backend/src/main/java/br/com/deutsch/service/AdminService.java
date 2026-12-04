@@ -1,13 +1,16 @@
 package br.com.deutsch.service;
 
+import br.com.deutsch.dto.Unlocks;
 import br.com.deutsch.dto.admin.AdminUser;
 import br.com.deutsch.dto.admin.CostReport;
 import br.com.deutsch.store.ActivityStore;
+import br.com.deutsch.store.UnlockStore;
 import com.fasterxml.jackson.core.JsonProcessingException;
 import com.fasterxml.jackson.databind.ObjectMapper;
 import jakarta.enterprise.context.ApplicationScoped;
 import jakarta.ws.rs.BadRequestException;
 import jakarta.ws.rs.ForbiddenException;
+import jakarta.ws.rs.NotFoundException;
 
 import java.io.UncheckedIOException;
 import java.time.Clock;
@@ -32,10 +35,13 @@ public class AdminService {
     private final UserDirectory directory;
     private final ActivityStore activity;
     private final CloudInsights insights;
+    private final UnlockStore unlocks;
     private final ObjectMapper mapper;
     Clock clock = Clock.systemUTC();
 
-    public AdminService(UserDirectory directory, ActivityStore activity, CloudInsights insights, ObjectMapper mapper) {
+    public AdminService(UserDirectory directory, ActivityStore activity, CloudInsights insights, UnlockStore unlocks,
+                        ObjectMapper mapper) {
+        this.unlocks = unlocks;
         this.directory = directory;
         this.activity = activity;
         this.insights = insights;
@@ -73,7 +79,8 @@ public class AdminService {
                 .filter(Objects::nonNull).max(Comparator.naturalOrder()).orElse(null);
         return new AdminUser(username, userId, email, status, enabled, admin, Objects.equals(userId, currentUserId), created,
                 seen == null ? null : seen.firstSeen(), lastSeen, usage.attempts(), usage.cards(), usage.reviews(),
-                seen == null ? 0 : seen.translations());
+                seen == null ? 0 : seen.translations(),
+                userId == null ? Unlocks.NONE : unlocks.get(userId));
     }
 
     public AdminUser invite(String email, String currentUserId) {
@@ -107,6 +114,14 @@ public class AdminService {
         if (user.admin() || Objects.equals(user.sub(), currentUserId)) {
             throw new ForbiddenException("Administradores não podem ser desativados nem excluídos por aqui.");
         }
+    }
+
+    /** Releases lessons for a user (the admin included), on top of the normal progression. */
+    public Unlocks setUnlocks(String userId, Unlocks wanted, String currentUserId) {
+        if (directory.configured() && directory.list().stream().noneMatch(u -> userId.equals(u.sub()))) {
+            throw new NotFoundException("Usuário não encontrado.");
+        }
+        return unlocks.set(userId, wanted, currentUserId, clock.instant());
     }
 
     public CostReport costs(boolean refresh) {

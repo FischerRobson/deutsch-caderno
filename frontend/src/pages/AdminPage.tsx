@@ -1,7 +1,10 @@
 import { useCallback, useEffect, useState, type FormEvent } from 'react'
 import { useSearchParams } from 'react-router'
-import { api, ApiError, type AdminUser, type CostReport, type MetricValue } from '../api'
+import { api, ApiError, type AdminUser, type CostReport, type MetricValue, type Unlocks } from '../api'
+import { useProgression } from '../components/ProgressionContext'
+import { lessons } from '../content'
 import { dateTime } from '../lib/format'
+import { PASS_PERCENT } from '../lib/progression'
 
 const TABS = [
   { id: 'usuarios', label: 'Usuários' },
@@ -34,6 +37,118 @@ export function userState(user: AdminUser): { label: string; tone: 'good' | 'war
 
 function plural(n: number, one: string, many: string) {
   return `${integer.format(n)} ${n === 1 ? one : many}`
+}
+
+const lessonNumber = (id: string) => lessons.find(l => l.id === id)?.number
+
+export function unlockSummary(unlocks: Unlocks): string {
+  if (unlocks.all) return 'Todos os módulos liberados'
+  const numbers = unlocks.lessons.map(lessonNumber).filter((n): n is number => n !== undefined).sort((a, b) => a - b)
+  if (numbers.length === 0) return `Ordem normal: cada lição abre quando a anterior chega a ${PASS_PERCENT}%`
+  return `${numbers.length === 1 ? 'Liberada a lição' : 'Liberadas as lições'} ${numbers.join(', ')}, além da ordem normal`
+}
+
+function UnlockEditor({ user, onSaved }: { user: AdminUser; onSaved: (note: string) => void }) {
+  const [editing, setEditing] = useState(false)
+  const [all, setAll] = useState(user.unlocks.all)
+  const [chosen, setChosen] = useState(() => new Set(user.unlocks.lessons))
+  const [saving, setSaving] = useState(false)
+  const [error, setError] = useState<string | null>(null)
+  const { refresh } = useProgression()
+  const name = user.you ? 'você' : (user.email ?? user.username)
+
+  const open = () => {
+    setAll(user.unlocks.all)
+    setChosen(new Set(user.unlocks.lessons))
+    setError(null)
+    setEditing(true)
+  }
+
+  const save = async (next: Unlocks) => {
+    if (!user.userId) return
+    setSaving(true)
+    setError(null)
+    try {
+      const stored = await api.admin.setUnlocks(user.userId, next)
+      setEditing(false)
+      if (user.you) await refresh()
+      onSaved(stored.all || stored.lessons.length > 0 ? `Módulos atualizados para ${name}.` : `${name} voltou à ordem normal das lições.`)
+    } catch (e) {
+      setError(message(e, 'Não foi possível salvar.'))
+    } finally {
+      setSaving(false)
+    }
+  }
+
+  const toggle = (id: string) =>
+    setChosen(current => {
+      const next = new Set(current)
+      if (next.has(id)) next.delete(id)
+      else next.add(id)
+      return next
+    })
+
+  const released = user.unlocks.all || user.unlocks.lessons.length > 0
+
+  return (
+    <div className="admin-unlocks">
+      <div className="admin-unlocks-head">
+        <span className={`admin-unlocks-summary${released ? ' admin-unlocks-on' : ''}`}>{unlockSummary(user.unlocks)}</span>
+        {!editing && user.userId && (
+          <button type="button" className="button small ghost" onClick={open}>
+            Liberar módulos
+          </button>
+        )}
+      </div>
+      {editing && (
+        <div className="admin-unlocks-editor">
+          <label className="admin-check admin-check-all">
+            <input type="checkbox" checked={all} onChange={e => setAll(e.target.checked)} />
+            <span>Todos os módulos, inclusive os que forem criados depois</span>
+          </label>
+          <ul className="admin-lessons">
+            {lessons.map(lesson => (
+              <li key={lesson.id}>
+                <label className={`admin-check${all ? ' admin-check-disabled' : ''}`}>
+                  <input type="checkbox" disabled={all} checked={all || chosen.has(lesson.id)} onChange={() => toggle(lesson.id)} />
+                  <span>
+                    <strong>{lesson.number}</strong> · {lesson.title}
+                  </span>
+                </label>
+              </li>
+            ))}
+          </ul>
+          <p className="muted admin-hint">
+            Lições liberadas abrem na hora, entram nos Flashcards e no Treino. As outras seguem a ordem normal.
+          </p>
+          <div className="admin-user-actions">
+            <button
+              type="button"
+              className="button small primary"
+              disabled={saving}
+              onClick={() => save({ all, lessons: all ? [] : lessons.filter(l => chosen.has(l.id)).map(l => l.id) })}
+            >
+              {saving ? 'Salvando…' : 'Salvar'}
+            </button>
+            {!all && (
+              <button type="button" className="button small ghost" disabled={saving} onClick={() => setChosen(new Set(lessons.map(l => l.id)))}>
+                Marcar todas
+              </button>
+            )}
+            {released && (
+              <button type="button" className="button small ghost" disabled={saving} onClick={() => save({ all: false, lessons: [] })}>
+                Voltar à ordem normal
+              </button>
+            )}
+            <button type="button" className="button small ghost" disabled={saving} onClick={() => setEditing(false)}>
+              Cancelar
+            </button>
+          </div>
+        </div>
+      )}
+      {error && <p className="error-text">{error}</p>}
+    </div>
+  )
 }
 
 function UserCard({ user, onChanged }: { user: AdminUser; onChanged: (note: string) => void }) {
@@ -80,6 +195,7 @@ function UserCard({ user, onChanged }: { user: AdminUser; onChanged: (note: stri
           {plural(user.translations, 'tradução', 'traduções')}
         </p>
       )}
+      <UnlockEditor user={user} onSaved={onChanged} />
       {!user.admin && user.status !== 'LOCAL' && (
         <div className="admin-user-actions">
           {user.status === 'FORCE_CHANGE_PASSWORD' && user.enabled && (
@@ -323,7 +439,7 @@ export function AdminPage() {
     <div className="page admin-page">
       <header className="page-header">
         <h1 className="display">Configurações</h1>
-        <p className="lead">Só o administrador vê esta página: quem usa o site, quanto ele é usado e quanto custa.</p>
+        <p className="lead">Só o administrador vê esta página: quem usa o site, que módulos cada um tem liberados, quanto o site é usado e quanto custa.</p>
       </header>
       <nav className="part-tabs" aria-label="Seções">
         {TABS.map(t => (

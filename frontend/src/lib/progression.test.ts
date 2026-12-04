@@ -38,4 +38,30 @@ describe('computeProgression', () => {
     expect(p.completed).toHaveLength(lessons.length)
     expect(p.current).toBeUndefined()
   })
+
+  it('opens the lessons the admin released, and only those', () => {
+    const p = computeProgression(lessons, [], { all: false, lessons: [lessons[4].id] })
+    expect(p.unlocked).toEqual([lessons[0].id, lessons[4].id])
+    expect(p.byLesson.get(lessons[4].id)).toMatchObject({ status: 'open', released: true })
+    expect(p.byLesson.get(lessons[1].id)?.status).toBe('locked')
+    expect(p.current?.number).toBe(1)
+    expect(p.completed).toEqual([lessons[4].id])
+  })
+
+  it('opens every lesson when the admin released all', () => {
+    const p = computeProgression(lessons, [scope(1, 100), scope(3, 90)], { all: true, lessons: [] })
+    expect(p.unlocked).toHaveLength(lessons.length)
+    expect(p.completed).toHaveLength(lessons.length)
+    expect(p.byLesson.get(lessons[2].id)?.status).toBe('done')
+    expect(p.byLesson.get(lessons[1].id)).toMatchObject({ status: 'open', released: false })
+    expect(p.byLesson.get(lessons[3].id)).toMatchObject({ status: 'open', released: true })
+    expect(p.current?.number).toBe(2)
+  })
+
+  it('does not mark as released a lesson the progression already opened, but lets the Treino use it', () => {
+    const p = computeProgression(lessons, [], { all: false, lessons: [lessons[0].id] })
+    expect(p.byLesson.get(lessons[0].id)?.released).toBe(false)
+    expect(p.completed).toEqual([lessons[0].id])
+    expect(p.current?.number).toBe(1)
+  })
 })

@@ -1,5 +1,6 @@
 package br.com.deutsch.controller;
 
+import br.com.deutsch.dto.Unlocks;
 import br.com.deutsch.dto.admin.AdminUser;
 import br.com.deutsch.dto.admin.CostReport;
 import br.com.deutsch.dto.admin.InviteInput;
@@ -14,6 +15,7 @@ import jakarta.ws.rs.DELETE;
 import jakarta.ws.rs.DefaultValue;
 import jakarta.ws.rs.GET;
 import jakarta.ws.rs.POST;
+import jakarta.ws.rs.PUT;
 import jakarta.ws.rs.Path;
 import jakarta.ws.rs.PathParam;
 import jakarta.ws.rs.Produces;
@@ -76,6 +78,13 @@ public class AdminController {
     @Path("/users/{username}")
     public void delete(@PathParam("username") String username, @Context SecurityContext security) {
         service.delete(username, user.requireAdmin(security));
+    }
+
+    /** {@code userId} is the user's sub. Nothing released (all false, no lessons) goes back to the normal progression. */
+    @PUT
+    @Path("/users/{userId}/unlocks")
+    public Unlocks unlocks(@PathParam("userId") String userId, @Valid @NotNull Unlocks input, @Context SecurityContext security) {
+        return service.setUnlocks(userId, input, user.requireAdmin(security));
     }
 
     @GET

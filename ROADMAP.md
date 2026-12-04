@@ -43,6 +43,7 @@
 - User levels from the Cognito group `admin` (the owner, from CDK); everyone else is a normal user.
 - Configurações (`/config`): invite users by email, resend invites, disable or delete them, last access and study
   counts per user, CloudWatch metrics of the API and the table, the account's costs from Cost Explorer.
+- Release lessons per user (all or some) on top of the progression.
 
 ## Next
 
