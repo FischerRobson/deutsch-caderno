@@ -4,6 +4,7 @@ import { startAuth, type AuthState } from './auth'
 import { BottomNav } from './components/BottomNav'
 import { LoginScreen } from './components/LoginScreen'
 import { Sidebar } from './components/Sidebar'
+import { ProgressionProvider } from './components/ProgressionContext'
 import { MissingVoiceNotice } from './components/VoiceSettings'
 import { lessonByNumber } from './content'
 import { HomePage } from './pages/HomePage'
@@ -71,6 +72,7 @@ export function App() {
   if (auth.enabled && !auth.signedIn) return <LoginScreen error={auth.error} />
 
   return (
+    <ProgressionProvider>
     <div className={`layout${menuOpen ? ' menu-open' : ''}`}>
       <div className="flag-strip" aria-hidden="true" />
       <header className="topbar">
@@ -99,5 +101,6 @@ export function App() {
       <BottomNav menuOpen={menuOpen} onMenu={() => setMenuOpen(open => !open)} />
       <MissingVoiceNotice />
     </div>
+    </ProgressionProvider>
   )
 }

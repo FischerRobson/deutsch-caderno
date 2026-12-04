@@ -3051,3 +3051,91 @@ a.button {
 .flash-start {
   margin-bottom: 28px;
 }
+
+/* ---------- Progression ---------- */
+
+.lesson-link.locked {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.lesson-link.locked:hover {
+  background: none;
+}
+
+.lesson-state {
+  margin-left: auto;
+  font-size: 13px;
+  align-self: center;
+}
+
+.lesson-state.done {
+  color: var(--gold);
+  font-weight: 800;
+}
+
+.lesson-card.locked {
+  border-color: var(--line);
+  color: var(--ink-3);
+  cursor: not-allowed;
+}
+
+.lesson-card.locked .lesson-card-number {
+  color: var(--line);
+}
+
+.lesson-card.locked .lesson-card-sub {
+  color: var(--ink-3);
+}
+
+.lesson-card.current {
+  box-shadow: 0 6px 0 var(--gold);
+}
+
+.lesson-card.done .lesson-card-meta {
+  color: var(--good);
+  font-weight: 600;
+}
+
+.chip.locked {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.lesson-pass-note {
+  margin: 8px 0 0;
+  font-size: 14px;
+  color: var(--ink-3);
+}
+
+.unlock-banner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 14px;
+  padding: 16px 18px;
+  margin: 0 0 18px;
+  border: 2px solid var(--good);
+  background: var(--good-soft);
+  border-radius: var(--radius);
+}
+
+.unlock-banner strong {
+  font-family: var(--font-display);
+  font-size: 22px;
+  color: var(--good);
+}
+
+.pass-note {
+  margin: 0 0 14px;
+  padding: 10px 14px;
+  background: var(--warn-soft);
+  border-radius: var(--radius);
+}
+
+.lock-icon {
+  width: 0.95em;
+  height: 0.95em;
+  vertical-align: -0.1em;
+  flex: none;
+}

@@ -26,6 +26,12 @@ Browser ── React + Vite (frontend/) ── /api/* ──► Quarkus (backend
 ### Frontend
 
 - Lessons are discovered from `content/lesson-*.json`, so a new lesson file shows up in the sidebar after a build.
+- Progression (`src/lib/progression.ts`): lesson 1 is open; a lesson is completed when its best attempt in the
+  Übungen reaches 80 % (a lower attempt later does not undo it), and that opens the next lesson. Locked lessons show
+  a padlock and do not open. The Treino only offers completed lessons (also in its `?foco=` and `?tema=` modes);
+  Flashcards offer the unlocked lessons (completed plus the current one), glossary words join the deck of the
+  first lesson that uses them, and the "novo" words outside the lessons are always available. The rule runs in the
+  browser from `GET /api/progress/scopes`; the API does not enforce it. If that call fails nothing is locked.
 - Lesetext: highlighted words open their note on hover or tap; the translation stays behind a button.
 - Konjugation: one table per verb (persons × tenses), irregular parts in red, Partizip II and Perfekt auxiliary. The
   tab only shows when the lesson has `verbs`.
@@ -77,6 +83,7 @@ Every endpoint except `/api/version` belongs to the signed-in user. Locally `deu
 | `GET /api/attempts?scope=&limit=` | Attempt summaries, newest first |
 | `GET /api/attempts/{id}` | One attempt with every answer |
 | `GET /api/progress/timeline?scope=` | Attempt scores in time order |
+| `GET /api/progress/scopes` | Best percent, attempt count and last finish per scope (lesson progression) |
 | `GET /api/stats/tags` | Seen, wrong and almost per grammar tag, with error rate |
 | `GET /api/mistakes?tag=`, `DELETE /api/mistakes/{itemId}` | Open mistakes (an item leaves the list when answered correctly) |
 | `GET /api/cards` | Flashcard states (FSRS), earliest due first |
@@ -188,6 +195,8 @@ When the PDF changes:
 - Pontos fracos: error rate per grammar tag with links to the rule, a Treino on that tag and its mistakes.
 - Treino can focus on the mistake list (`?foco=erros`) or on one tag (`?tema=`).
 - Home page shows what is due today.
+- Lesson progression: each lesson opens after the previous one is completed with 80 % in the exercises; the Treino
+  only offers completed lessons and the Flashcards only unlocked ones.
 
 ### 0.3.0
 

@@ -54,9 +54,14 @@ describe('deck', () => {
     expect(new Set(cards.map(c => c.id)).size).toBe(cards.length)
   })
 
-  it('adds glossary words that are not in a lesson', () => {
-    const lessonWords = entries.filter(e => e.lessonId !== null).length
-    expect(entries.length).toBeGreaterThanOrEqual(lessonWords)
+  it('puts glossary words in the deck of the first lesson that uses them', () => {
+    const fromGlossary = entries.filter(e => e.id.startsWith('g.'))
+    expect(fromGlossary.length).toBeGreaterThan(0)
+    for (const entry of fromGlossary) {
+      const source = glossary.entries.find(g => g.id === entry.id)!
+      const first = lessons.find(l => source.lessons.includes(l.id))
+      expect(entry.lessonId).toBe(first?.id ?? null)
+    }
     expect(entries.filter(e => e.lessonId === null).every(e => e.id.startsWith('g.'))).toBe(true)
   })
 })

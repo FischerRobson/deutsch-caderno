@@ -1,6 +1,8 @@
 import { useCallback, useEffect, useMemo, useState } from 'react'
+import { LockIcon } from '../components/LockIcon'
 import type { Grade } from 'ts-fsrs'
 import { api, ApiError, type StoredCard } from '../api'
+import { useProgression } from '../components/ProgressionContext'
 import { SpeakButton } from '../components/SpeakButton'
 import { glossary, lessons } from '../content'
 import {
@@ -49,10 +51,17 @@ const toggle = <T,>(list: T[], value: T) => (list.includes(value) ? list.filter(
 const entries = deckEntries(lessons, glossary)
 const cards = deckCards(entries)
 
+/** Chosen decks limited to the unlocked lessons (plus the "novo" glossary words); none chosen means all of them. */
+function activeDecks(chosen: string[], unlocked: string[]): string[] {
+  const allowed = [...unlocked, GLOSSARY_DECK]
+  const decks = chosen.filter(d => allowed.includes(d))
+  return decks.length ? decks : allowed
+}
+
 /** Cards for today with the saved settings, for the home page. */
-export function flashcardsToday(stored: StoredCard[]): number {
+export function flashcardsToday(stored: StoredCard[], unlocked: string[]): number {
   const settings = loadSettings()
-  const queue = buildQueue(cards, new Map(stored.map(c => [c.cardId, c])), settings.decks, settings.newPerDay, new Date())
+  const queue = buildQueue(cards, new Map(stored.map(c => [c.cardId, c])), activeDecks(settings.decks, unlocked), settings.newPerDay, new Date())
   return queue.due.length + queue.fresh.length
 }
 
@@ -215,14 +224,16 @@ function Review({
 type Phase = { name: 'setup' } | { name: 'run'; session: Session; total: number; key: number } | { name: 'done'; results: Result[] }
 
 export function FlashcardsPage() {
-  const [settings, setSettings] = useState(loadSettings)
+  const [saved, setSettings] = useState(loadSettings)
+  const { progression } = useProgression()
+  const settings = useMemo(() => ({ ...saved, decks: activeDecks(saved.decks, progression.unlocked) }), [saved, progression.unlocked])
   const [stored, setStored] = useState<Map<string, StoredCard> | null>(null)
   const [error, setError] = useState<string | null>(null)
   const [phase, setPhase] = useState<Phase>({ name: 'setup' })
 
   useEffect(() => {
-    localStorage.setItem(STORAGE_KEY, JSON.stringify(settings))
-  }, [settings])
+    localStorage.setItem(STORAGE_KEY, JSON.stringify(saved))
+  }, [saved])
 
   const load = useCallback(() => {
     api.cards().then(
@@ -326,24 +337,30 @@ export function FlashcardsPage() {
       <fieldset className="setup-group">
         <legend>Baralhos</legend>
         <div className="chips">
-          {lessons.map(lesson => (
-            <button
-              key={lesson.id}
-              type="button"
-              className={`chip${settings.decks.includes(lesson.id) ? ' active' : ''}`}
-              aria-pressed={settings.decks.includes(lesson.id)}
-              onClick={() => setSettings({ ...settings, decks: toggle(settings.decks, lesson.id) })}
-            >
-              {lesson.number} · {lesson.title} <span className="chip-count">{perDeck.get(lesson.id) ?? 0}</span>
-            </button>
-          ))}
+          {lessons.map(lesson =>
+            progression.unlocked.includes(lesson.id) ? (
+              <button
+                key={lesson.id}
+                type="button"
+                className={`chip${settings.decks.includes(lesson.id) ? ' active' : ''}`}
+                aria-pressed={settings.decks.includes(lesson.id)}
+                onClick={() => setSettings({ ...settings, decks: toggle(settings.decks, lesson.id) })}
+              >
+                {lesson.number} · {lesson.title} <span className="chip-count">{perDeck.get(lesson.id) ?? 0}</span>
+              </button>
+            ) : (
+              <button key={lesson.id} type="button" className="chip locked" disabled title="Abre junto com a lição">
+                <LockIcon /> {lesson.number} · {lesson.title}
+              </button>
+            ),
+          )}
           <button
             type="button"
             className={`chip${settings.decks.includes(GLOSSARY_DECK) ? ' active' : ''}`}
             aria-pressed={settings.decks.includes(GLOSSARY_DECK)}
             onClick={() => setSettings({ ...settings, decks: toggle(settings.decks, GLOSSARY_DECK) })}
           >
-            Glossar <span className="chip-count">{perDeck.get(GLOSSARY_DECK) ?? 0}</span>
+            Glossar · palavras novas <span className="chip-count">{perDeck.get(GLOSSARY_DECK) ?? 0}</span>
           </button>
         </div>
       </fieldset>

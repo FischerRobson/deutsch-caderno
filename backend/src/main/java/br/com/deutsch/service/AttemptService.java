@@ -6,6 +6,7 @@ import br.com.deutsch.dto.AttemptSummary;
 import br.com.deutsch.dto.AttemptView;
 import br.com.deutsch.dto.ExerciseSummary;
 import br.com.deutsch.dto.Mistake;
+import br.com.deutsch.dto.ScopeProgress;
 import br.com.deutsch.dto.TagStat;
 import br.com.deutsch.dto.TimelinePoint;
 import br.com.deutsch.store.AttemptStore;
@@ -80,6 +81,19 @@ public class AttemptService {
                 .sorted(Comparator.comparing(AttemptSummary::finishedAt))
                 .map(a -> new TimelinePoint(a.id(), a.scope(), a.title(), a.finishedAt(), a.percent()))
                 .toList();
+    }
+
+    /** Every attempt of the user, grouped by scope: best percent, count and last finish. */
+    public List<ScopeProgress> scopes(String userId) {
+        Map<String, List<AttemptSummary>> byScope = new TreeMap<>();
+        for (AttemptSummary a : attempts.list(userId, null, Integer.MAX_VALUE, false)) {
+            byScope.computeIfAbsent(a.scope(), k -> new java.util.ArrayList<>()).add(a);
+        }
+        return byScope.entrySet().stream().map(e -> new ScopeProgress(
+                e.getKey(),
+                e.getValue().size(),
+                e.getValue().stream().mapToDouble(AttemptSummary::percent).max().orElse(0),
+                e.getValue().stream().map(AttemptSummary::finishedAt).max(Comparator.naturalOrder()).orElse(null))).toList();
     }
 
     public List<TagStat> tagStats(String userId) {

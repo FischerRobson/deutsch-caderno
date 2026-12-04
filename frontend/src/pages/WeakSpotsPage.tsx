@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useState } from 'react'
 import { Link } from 'react-router'
 import { api, ApiError, type Mistake, type TagStat } from '../api'
+import { useProgression } from '../components/ProgressionContext'
 import { lessons, tagTarget, tags as tagIndex } from '../content'
 import { dateTime } from '../lib/format'
 import { allCandidates } from '../lib/practice'
@@ -69,7 +70,12 @@ export function WeakSpotsPage() {
     api.mistakes().then(setMistakes, () => undefined)
   }, [])
 
-  const trainable = useMemo(() => new Set(allCandidates(lessons, 'easy').flatMap(c => c.tags)), [])
+  const { progression } = useProgression()
+  // The Treino only draws from completed lessons, so a tag is trainable when one of those has items about it.
+  const trainable = useMemo(
+    () => new Set(allCandidates(lessons.filter(l => progression.completed.includes(l.id)), 'easy').flatMap(c => c.tags)),
+    [progression.completed],
+  )
   const mistakesPerTag = useMemo(() => {
     const counts = new Map<string, number>()
     for (const m of mistakes) for (const tag of new Set(m.tags)) counts.set(tag, (counts.get(tag) ?? 0) + 1)

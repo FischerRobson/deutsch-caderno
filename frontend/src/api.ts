@@ -62,6 +62,13 @@ export type Mistake = {
   lastSeen: string
 }
 
+export type ScopeProgress = {
+  scope: string
+  attempts: number
+  bestPercent: number
+  lastFinishedAt: string
+}
+
 export type TagStat = {
   tag: string
   seen: number
@@ -136,6 +143,7 @@ export const api = {
   attempt: (id: string) => request<Attempt>(`/api/attempts/${encodeURIComponent(id)}`),
   mistakes: (tag?: string) => request<Mistake[]>(`/api/mistakes${query({ tag })}`),
   dismissMistake: (itemId: string) => request<void>(`/api/mistakes/${encodeURIComponent(itemId)}`, { method: 'DELETE' }),
+  progressScopes: () => request<ScopeProgress[]>('/api/progress/scopes'),
   tagStats: () => request<TagStat[]>('/api/stats/tags'),
   cards: () => request<StoredCard[]>('/api/cards'),
   reviewCard: (cardId: string, review: CardReview) =>

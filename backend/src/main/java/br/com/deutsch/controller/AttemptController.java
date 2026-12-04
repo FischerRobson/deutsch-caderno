@@ -3,6 +3,7 @@ package br.com.deutsch.controller;
 import br.com.deutsch.dto.AttemptInput;
 import br.com.deutsch.dto.AttemptSummary;
 import br.com.deutsch.dto.AttemptView;
+import br.com.deutsch.dto.ScopeProgress;
 import br.com.deutsch.dto.TimelinePoint;
 import br.com.deutsch.security.CurrentUser;
 import br.com.deutsch.service.AttemptService;
@@ -61,6 +62,12 @@ public class AttemptController {
     @Path("/progress/timeline")
     public List<TimelinePoint> timeline(@QueryParam("scope") String scope, @Context SecurityContext security) {
         return service.timeline(user.id(security), blankToNull(scope));
+    }
+
+    @GET
+    @Path("/progress/scopes")
+    public List<ScopeProgress> scopes(@Context SecurityContext security) {
+        return service.scopes(user.id(security));
     }
 
     static String blankToNull(String value) {

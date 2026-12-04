@@ -1,6 +1,8 @@
 import { Fragment, useEffect, useMemo, useRef, useState } from 'react'
+import { LockIcon } from '../components/LockIcon'
 import { Link, useSearchParams } from 'react-router'
 import { api, ApiError, type AnswerRecord, type AttemptSummary } from '../api'
+import { useProgression } from '../components/ProgressionContext'
 import { SpeakButton } from '../components/SpeakButton'
 import { TagLinks } from '../components/TagLinks'
 import { GAP, lessons, tags as tagIndex } from '../content'
@@ -21,6 +23,7 @@ import {
   type PracticeSettings,
   type Task,
 } from '../lib/practice'
+import { PASS_PERCENT } from '../lib/progression'
 import { explain, reasonTags } from '../lib/reasons'
 
 const STORAGE_KEY = 'deutsch.practice'
@@ -82,9 +85,11 @@ type SetupProps = {
   focus: Focus | null
   focusCount: number
   onClearFocus: () => void
+  /** Lessons already completed: only these can be trained. */
+  allowed: string[]
 }
 
-function Setup({ settings, onChange, onStart, focus, focusCount, onClearFocus }: SetupProps) {
+function Setup({ settings, onChange, onStart, focus, focusCount, onClearFocus, allowed }: SetupProps) {
   const available = useMemo(() => {
     const all = buildCandidates(lessons, { ...settings, kinds: TASK_KINDS.map(k => k.id) })
     return new Map(TASK_KINDS.map(k => [k.id, all.filter(c => c.kind === k.id).length]))
@@ -111,17 +116,23 @@ function Setup({ settings, onChange, onStart, focus, focusCount, onClearFocus }:
       <fieldset className="setup-group">
         <legend>Lições</legend>
         <div className="chips">
-          {lessons.map(lesson => (
-            <button
-              key={lesson.id}
-              type="button"
-              className={`chip${settings.lessonIds.includes(lesson.id) ? ' active' : ''}`}
-              aria-pressed={settings.lessonIds.includes(lesson.id)}
-              onClick={() => onChange({ ...settings, lessonIds: toggle(settings.lessonIds, lesson.id) })}
-            >
-              {lesson.number} · {lesson.title}
-            </button>
-          ))}
+          {lessons.map(lesson =>
+            allowed.includes(lesson.id) ? (
+              <button
+                key={lesson.id}
+                type="button"
+                className={`chip${settings.lessonIds.includes(lesson.id) ? ' active' : ''}`}
+                aria-pressed={settings.lessonIds.includes(lesson.id)}
+                onClick={() => onChange({ ...settings, lessonIds: toggle(settings.lessonIds, lesson.id) })}
+              >
+                {lesson.number} · {lesson.title}
+              </button>
+            ) : (
+              <button key={lesson.id} type="button" className="chip locked" disabled title={`Conclua a lição ${lesson.number} com ${PASS_PERCENT}% para treinar`}>
+                <LockIcon /> {lesson.number} · {lesson.title}
+              </button>
+            ),
+          )}
         </div>
       </fieldset>
 
@@ -495,15 +506,23 @@ export function PracticePage() {
   const [params, setParams] = useSearchParams()
   const focus = useMemo(() => focusFrom(params), [params])
   const [mistakesVersion, setMistakesVersion] = useState(0)
-  const [settings, setSettings] = useState(() => defaultSettings(params.get('lessons')))
+  const [stored, setSettings] = useState(() => defaultSettings(params.get('lessons')))
+  const { progression, loaded } = useProgression()
+  const allowed = progression.completed
+  const allowedLessons = useMemo(() => lessons.filter(l => allowed.includes(l.id)), [allowed])
+  // Only completed lessons count; with none of the chosen ones completed, all completed lessons are used.
+  const settings = useMemo(() => {
+    const chosen = stored.lessonIds.filter(id => allowed.includes(id))
+    return { ...stored, lessonIds: chosen.length ? chosen : allowed }
+  }, [stored, allowed])
   const [phase, setPhase] = useState<Phase>({ name: 'setup' })
   const [saved, setSaved] = useState<AttemptSummary | null>(null)
   const [error, setError] = useState<string | null>(null)
   const mistakes = useRef(new Map<string, number>())
 
   useEffect(() => {
-    localStorage.setItem(STORAGE_KEY, JSON.stringify({ ...settings, lessonIds: settings.lessonIds }))
-  }, [settings])
+    localStorage.setItem(STORAGE_KEY, JSON.stringify(stored))
+  }, [stored])
 
   useEffect(() => {
     api.mistakes().then(
@@ -516,13 +535,13 @@ export function PracticePage() {
   }, [])
 
   const focusCount = useMemo(
-    () => (focus ? focusCandidates(allCandidates(lessons, settings.difficulty), focus, mistakes.current).length : 0),
+    () => (focus ? focusCandidates(allCandidates(allowedLessons, settings.difficulty), focus, mistakes.current).length : 0),
     // mistakesVersion: the mistake list lives in a ref and changes after loading and after each session.
-    [focus, settings.difficulty, mistakesVersion],
+    [focus, settings.difficulty, mistakesVersion, allowedLessons],
   )
 
   const start = () => {
-    const candidates = focus ? focusCandidates(allCandidates(lessons, settings.difficulty), focus, mistakes.current) : buildCandidates(lessons, settings)
+    const candidates = focus ? focusCandidates(allCandidates(allowedLessons, settings.difficulty), focus, mistakes.current) : buildCandidates(allowedLessons, settings)
     const drawn = drawSession(candidates, settings.size, mistakes.current, Math.random)
     if (!drawn.length) return
     setSaved(null)
@@ -559,8 +578,28 @@ export function PracticePage() {
           </p>
         </header>
       )}
-      {phase.name === 'setup' && (
-        <Setup settings={settings} onChange={setSettings} onStart={start} focus={focus} focusCount={focusCount} onClearFocus={() => setParams({})} />
+      {phase.name === 'setup' && !loaded && <p className="muted">Carregando…</p>}
+      {phase.name === 'setup' && loaded && allowed.length === 0 && (
+        <div className="focus-banner">
+          <span>
+            <LockIcon /> O Treino usa as lições que você já concluiu. Conclua a lição 1 com pelo menos {PASS_PERCENT}% nos exercícios para
+            começar.
+          </span>
+          <Link to="/lessons/1/uebungen" className="button small primary">
+            Ir para a lição 1
+          </Link>
+        </div>
+      )}
+      {phase.name === 'setup' && loaded && allowed.length > 0 && (
+        <Setup
+          settings={settings}
+          onChange={setSettings}
+          onStart={start}
+          focus={focus}
+          focusCount={focusCount}
+          onClearFocus={() => setParams({})}
+          allowed={allowed}
+        />
       )}
       {phase.name === 'run' && <Session key={phase.key} steps={phase.steps} onFinish={finish} onQuit={() => setPhase({ name: 'setup' })} />}
       {phase.name === 'done' && <Summary answered={phase.answered} saved={saved} error={error} onAgain={start} onSetup={() => setPhase({ name: 'setup' })} />}

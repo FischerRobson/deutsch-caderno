@@ -60,6 +60,9 @@
 
 ## Open decisions
 
+- **Progression pass mark**: 80 % of the best attempt in the Übungen. The Lösungen tab stays open, so the answers
+  can be looked up before passing.
+
 - **CDK bootstrap policy**: it uses the CDK default (CloudFormation with AdministratorAccess). It could be replaced by
   a scoped policy like app-colono's.
 - **Score of "quase"**: it counts as half a point today; it could count as correct.

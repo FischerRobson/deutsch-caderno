@@ -16,7 +16,7 @@ export type DeckEntry = {
   pos: PartOfSpeech
   pt: string
   examples: VocabExample[]
-  /** Lesson the word belongs to; glossary words outside the lessons have none. */
+  /** Lesson the word belongs to (for glossary words, the first lesson that uses it); "novo" words have none. */
   lessonId: string | null
 }
 
@@ -47,7 +47,10 @@ const eligible = (entry: { pos: PartOfSpeech; de: string }) => entry.pos !== 'nu
 
 const entryKey = (entry: { de: string; article?: string }) => lower(`${entry.article ?? ''} ${plainText(entry.de)}`.trim())
 
-/** Lesson vocabulary in lesson order, then glossary words that are not already in a lesson. */
+/**
+ * Lesson vocabulary in lesson order, then glossary words that are not already in a lesson's Wortschatz.
+ * A glossary word joins the deck of the first lesson it appears in, so it unlocks with that lesson.
+ */
 export function deckEntries(lessons: Lesson[], glossary: Glossary): DeckEntry[] {
   const seen = new Set<string>()
   const entries: DeckEntry[] = []
@@ -61,10 +64,12 @@ export function deckEntries(lessons: Lesson[], glossary: Glossary): DeckEntry[] 
       }
     }
   }
+  const order = new Map(lessons.map(l => [l.id, l.number]))
   for (const entry of glossary.entries) {
     if (!eligible(entry) || seen.has(entryKey(entry))) continue
     seen.add(entryKey(entry))
-    entries.push({ ...entry, examples: entry.examples ?? [], lessonId: null })
+    const first = entry.lessons.filter(id => order.has(id)).sort((a, b) => order.get(a)! - order.get(b)!)[0]
+    entries.push({ ...entry, examples: entry.examples ?? [], lessonId: first ?? null })
   }
   return entries
 }
