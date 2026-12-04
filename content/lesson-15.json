@@ -1,0 +1,1494 @@
+{
+  "id": "l15",
+  "number": 15,
+  "title": "Auf Reisen",
+  "subtitle": "Viagem, passagens e o tempo",
+  "navLabel": "Viagem e clima",
+  "goal": "Ao final desta lição você vai dizer para onde quer viajar (nach, in), comprar uma passagem, falar dos seus planos com wollen e comentar o tempo que está fazendo.",
+  "lesetext": {
+    "intro": "Anna e Paul planejam as férias, compram as passagens e olham a previsão do tempo. Repare em como se diz \"para\" um país ou uma cidade, e quando muda.",
+    "blocks": [
+      {
+        "id": "l15.b1",
+        "heading": "Die Reisepläne",
+        "sentences": [
+          {
+            "id": "l15.s01",
+            "de": "Bald sind Ferien.",
+            "pt": "Logo chegam as férias.",
+            "practice": false,
+            "notes": [
+              {
+                "anchor": "Ferien",
+                "term": "die Ferien",
+                "text": "férias (sempre no plural)"
+              }
+            ],
+            "tags": [
+              "reise"
+            ]
+          },
+          {
+            "id": "l15.s02",
+            "de": "Anna will nach Hamburg fahren.",
+            "pt": "Anna quer ir para Hamburgo.",
+            "notes": [
+              {
+                "anchor": "will",
+                "term": "wollen",
+                "text": "querer"
+              },
+              {
+                "anchor": "nach Hamburg",
+                "term": "nach + cidade",
+                "text": "para Hamburgo"
+              }
+            ],
+            "tags": [
+              "wollen",
+              "nach-in"
+            ]
+          },
+          {
+            "id": "l15.s03",
+            "de": "Paul will in die Schweiz reisen.",
+            "pt": "Paul quer viajar para a Suíça.",
+            "notes": [
+              {
+                "anchor": "in die Schweiz",
+                "term": "in die Schweiz",
+                "text": "para a Suíça: país com artigo"
+              }
+            ],
+            "tags": [
+              "wollen",
+              "nach-in"
+            ]
+          },
+          {
+            "id": "l15.s04",
+            "de": "Im Sommer ist es dort sehr schön.",
+            "pt": "No verão é muito bonito lá.",
+            "notes": [],
+            "tags": [
+              "am-im-um",
+              "wetter"
+            ]
+          },
+          {
+            "id": "l15.s05",
+            "de": "Am Ende fahren sie zusammen nach Österreich.",
+            "pt": "No fim eles vão juntos para a Áustria.",
+            "notes": [],
+            "tags": [
+              "nach-in",
+              "fahren"
+            ]
+          },
+          {
+            "id": "l15.s06",
+            "de": "Sie nehmen den Zug, nicht das Flugzeug.",
+            "pt": "Eles vão de trem, não de avião.",
+            "altPt": [
+              "Eles pegam o trem, não o avião."
+            ],
+            "notes": [
+              {
+                "anchor": "Flugzeug",
+                "term": "das Flugzeug",
+                "text": "avião"
+              }
+            ],
+            "tags": [
+              "nehmen",
+              "nicht-kein"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "l15.b2",
+        "heading": "Am Bahnhof",
+        "sentences": [
+          {
+            "id": "l15.s07",
+            "speaker": "Anna",
+            "de": "Guten Tag, ich möchte zwei Fahrkarten nach Wien.",
+            "pt": "Bom dia, eu queria duas passagens para Viena.",
+            "notes": [
+              {
+                "anchor": "Fahrkarten",
+                "term": "die Fahrkarte",
+                "text": "passagem"
+              }
+            ],
+            "tags": [
+              "reise",
+              "moechten",
+              "nach-in"
+            ]
+          },
+          {
+            "id": "l15.s08",
+            "speaker": "Verkäufer",
+            "de": "Einfach oder hin und zurück?",
+            "pt": "Só ida ou ida e volta?",
+            "notes": [
+              {
+                "anchor": "Einfach",
+                "term": "einfach",
+                "text": "só ida"
+              },
+              {
+                "anchor": "hin und zurück",
+                "term": "hin und zurück",
+                "text": "ida e volta"
+              }
+            ],
+            "tags": [
+              "reise"
+            ]
+          },
+          {
+            "id": "l15.s09",
+            "speaker": "Anna",
+            "de": "Hin und zurück, bitte.",
+            "pt": "Ida e volta, por favor.",
+            "notes": [],
+            "tags": [
+              "reise"
+            ]
+          },
+          {
+            "id": "l15.s10",
+            "speaker": "Paul",
+            "de": "Wann fährt der Zug ab?",
+            "pt": "Quando o trem parte?",
+            "notes": [
+              {
+                "anchor": "fährt",
+                "term": "abfahren",
+                "text": "partir: fährt ... ab"
+              }
+            ],
+            "tags": [
+              "separaveis",
+              "reise"
+            ]
+          },
+          {
+            "id": "l15.s11",
+            "speaker": "Verkäufer",
+            "de": "Um neun Uhr, von Gleis vier.",
+            "pt": "Às nove horas, da plataforma quatro.",
+            "practice": false,
+            "notes": [
+              {
+                "anchor": "Gleis",
+                "term": "das Gleis",
+                "text": "plataforma, linha"
+              }
+            ],
+            "tags": [
+              "horas",
+              "reise"
+            ]
+          },
+          {
+            "id": "l15.s12",
+            "speaker": "Paul",
+            "de": "Und wann kommen wir in Wien an?",
+            "pt": "E quando chegamos a Viena?",
+            "notes": [
+              {
+                "anchor": "kommen",
+                "term": "ankommen",
+                "text": "chegar: kommen ... an"
+              }
+            ],
+            "tags": [
+              "separaveis",
+              "reise"
+            ]
+          },
+          {
+            "id": "l15.s13",
+            "speaker": "Verkäufer",
+            "de": "Sie kommen um fünfzehn Uhr an.",
+            "pt": "Vocês chegam às quinze horas.",
+            "altPt": [
+              "Os senhores chegam às quinze horas."
+            ],
+            "notes": [],
+            "tags": [
+              "separaveis",
+              "horas"
+            ]
+          },
+          {
+            "id": "l15.s14",
+            "speaker": "Anna",
+            "de": "Was kostet das?",
+            "pt": "Quanto custa?",
+            "notes": [],
+            "tags": [
+              "reise"
+            ]
+          },
+          {
+            "id": "l15.s15",
+            "speaker": "Verkäufer",
+            "de": "Das macht achtzig Euro.",
+            "pt": "São oitenta euros.",
+            "notes": [],
+            "tags": [
+              "dezenas"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "l15.b3",
+        "heading": "Wie ist das Wetter?",
+        "sentences": [
+          {
+            "id": "l15.s16",
+            "de": "Anna fragt: Wie ist das Wetter in Wien?",
+            "pt": "Anna pergunta: como está o tempo em Viena?",
+            "practice": false,
+            "notes": [
+              {
+                "anchor": "Wetter",
+                "term": "das Wetter",
+                "text": "tempo (clima)"
+              }
+            ],
+            "tags": [
+              "wetter"
+            ]
+          },
+          {
+            "id": "l15.s17",
+            "de": "Heute scheint die Sonne.",
+            "pt": "Hoje faz sol.",
+            "notes": [
+              {
+                "anchor": "scheint",
+                "term": "Die Sonne scheint.",
+                "text": "faz sol"
+              }
+            ],
+            "tags": [
+              "wetter",
+              "verbo-segundo"
+            ]
+          },
+          {
+            "id": "l15.s18",
+            "de": "Es ist warm, fünfundzwanzig Grad.",
+            "pt": "Está quente, vinte e cinco graus.",
+            "notes": [
+              {
+                "anchor": "Grad",
+                "term": "der Grad",
+                "text": "grau"
+              }
+            ],
+            "tags": [
+              "wetter",
+              "unidade-antes-dezena"
+            ]
+          },
+          {
+            "id": "l15.s19",
+            "de": "Aber morgen regnet es.",
+            "pt": "Mas amanhã chove.",
+            "altPt": [
+              "Mas amanhã vai chover."
+            ],
+            "notes": [
+              {
+                "anchor": "regnet",
+                "term": "Es regnet.",
+                "text": "chove"
+              }
+            ],
+            "tags": [
+              "wetter",
+              "verbo-segundo"
+            ]
+          },
+          {
+            "id": "l15.s20",
+            "de": "Dann nehmen wir einen Regenschirm mit.",
+            "pt": "Então vamos levar um guarda-chuva.",
+            "notes": [
+              {
+                "anchor": "Regenschirm",
+                "term": "der Regenschirm",
+                "text": "guarda-chuva"
+              },
+              {
+                "anchor": "mit",
+                "term": "mitnehmen",
+                "text": "levar junto"
+              }
+            ],
+            "tags": [
+              "wetter",
+              "separaveis"
+            ]
+          },
+          {
+            "id": "l15.s21",
+            "speaker": "Anna",
+            "de": "Und ich will eine warme Jacke mitnehmen.",
+            "pt": "E eu quero levar um casaco quente.",
+            "notes": [],
+            "tags": [
+              "wollen",
+              "separaveis"
+            ]
+          },
+          {
+            "id": "l15.s22",
+            "de": "Paul packt den Koffer.",
+            "pt": "Paul faz a mala.",
+            "notes": [
+              {
+                "anchor": "Koffer",
+                "term": "der Koffer",
+                "text": "mala"
+              }
+            ],
+            "tags": [
+              "reise"
+            ]
+          },
+          {
+            "id": "l15.s23",
+            "de": "Gute Reise!",
+            "pt": "Boa viagem!",
+            "practice": false,
+            "notes": [],
+            "tags": [
+              "reise"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "vocabulary": {
+    "intro": "Viagem de trem ou avião, passagens, destinos e o tempo.",
+    "groups": [
+      {
+        "id": "reisen",
+        "kind": "entries",
+        "title": "Die Reise",
+        "entries": [
+          {
+            "id": "v.reise",
+            "de": "Reise",
+            "article": "die",
+            "plural": "Reisen",
+            "pos": "noun",
+            "pronunciation": "[ráize]",
+            "pt": "viagem",
+            "lessons": [
+              "l15"
+            ]
+          },
+          {
+            "id": "v.ferien",
+            "de": "Ferien",
+            "article": "die",
+            "plural": null,
+            "pos": "noun",
+            "pronunciation": "[fêrien]",
+            "pt": "férias",
+            "lessons": [
+              "l15"
+            ]
+          },
+          {
+            "id": "v.flugzeug",
+            "de": "Flugzeug",
+            "article": "das",
+            "plural": "Flugzeuge",
+            "pos": "noun",
+            "pronunciation": "[flúk-tsoik]",
+            "pt": "avião",
+            "lessons": [
+              "l15"
+            ]
+          },
+          {
+            "id": "v.flughafen",
+            "de": "Flughafen",
+            "article": "der",
+            "plural": "Flughäfen",
+            "pos": "noun",
+            "pronunciation": "[flúk-háfen]",
+            "pt": "aeroporto",
+            "lessons": [
+              "l15"
+            ]
+          },
+          {
+            "id": "v.fahrkarte",
+            "de": "Fahrkarte",
+            "article": "die",
+            "plural": "Fahrkarten",
+            "pos": "noun",
+            "pronunciation": "[fár-karte]",
+            "pt": "passagem (de trem, ônibus)",
+            "lessons": [
+              "l15"
+            ]
+          },
+          {
+            "id": "v.gleis",
+            "de": "Gleis",
+            "article": "das",
+            "plural": "Gleise",
+            "pos": "noun",
+            "pronunciation": "[gláis]",
+            "pt": "plataforma, linha",
+            "lessons": [
+              "l15"
+            ]
+          },
+          {
+            "id": "v.koffer",
+            "de": "Koffer",
+            "article": "der",
+            "plural": "Koffer",
+            "pos": "noun",
+            "pronunciation": "[kófa]",
+            "pt": "mala",
+            "lessons": [
+              "l15"
+            ]
+          },
+          {
+            "id": "v.reisepass",
+            "de": "Reisepass",
+            "article": "der",
+            "plural": "Reisepässe",
+            "pos": "noun",
+            "pronunciation": "[ráize-pas]",
+            "pt": "passaporte",
+            "lessons": [
+              "l15"
+            ]
+          },
+          {
+            "id": "v.reisen",
+            "de": "reisen",
+            "pos": "verb",
+            "pronunciation": "[ráizen]",
+            "pt": "viajar",
+            "lessons": [
+              "l15"
+            ]
+          },
+          {
+            "id": "v.fliegen",
+            "de": "fliegen",
+            "pos": "verb",
+            "pronunciation": "[flíguen]",
+            "pt": "voar, ir de avião",
+            "lessons": [
+              "l15"
+            ]
+          },
+          {
+            "id": "v.abfahren",
+            "de": "abfahren",
+            "pos": "verb",
+            "pronunciation": "[áp-fáren]",
+            "pt": "partir",
+            "lessons": [
+              "l15"
+            ]
+          },
+          {
+            "id": "v.ankommen",
+            "de": "ankommen",
+            "pos": "verb",
+            "pronunciation": "[án-komen]",
+            "pt": "chegar",
+            "lessons": [
+              "l15"
+            ]
+          },
+          {
+            "id": "v.mitnehmen",
+            "de": "mitnehmen",
+            "pos": "verb",
+            "pronunciation": "[mít-nêmen]",
+            "pt": "levar junto",
+            "lessons": [
+              "l15"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "am-schalter",
+        "kind": "entries",
+        "title": "Am Schalter",
+        "subtitle": "frases prontas",
+        "entries": [
+          {
+            "id": "v.einfach",
+            "de": "einfach",
+            "pos": "adj",
+            "pt": "só ida; também: simples",
+            "lessons": [
+              "l15"
+            ]
+          },
+          {
+            "id": "v.hin-und-zurueck",
+            "de": "hin und zurück",
+            "pos": "phrase",
+            "pt": "ida e volta",
+            "lessons": [
+              "l15"
+            ]
+          },
+          {
+            "id": "v.eine-fahrkarte-nach",
+            "de": "Eine Fahrkarte nach Berlin, bitte.",
+            "pos": "phrase",
+            "pt": "Uma passagem para Berlim, por favor.",
+            "lessons": [
+              "l15"
+            ]
+          },
+          {
+            "id": "v.wann-faehrt-der-zug",
+            "de": "Wann fährt der Zug ab?",
+            "pos": "phrase",
+            "pt": "Quando o trem parte?",
+            "lessons": [
+              "l15"
+            ]
+          },
+          {
+            "id": "v.gute-reise",
+            "de": "Gute Reise!",
+            "pos": "phrase",
+            "pt": "Boa viagem!",
+            "lessons": [
+              "l15"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "wetter",
+        "kind": "entries",
+        "title": "Das Wetter",
+        "entries": [
+          {
+            "id": "v.wetter",
+            "de": "Wetter",
+            "article": "das",
+            "plural": null,
+            "pos": "noun",
+            "pronunciation": "[véta]",
+            "pt": "tempo (clima)",
+            "lessons": [
+              "l15"
+            ]
+          },
+          {
+            "id": "v.sonne",
+            "de": "Sonne",
+            "article": "die",
+            "plural": "Sonnen",
+            "pos": "noun",
+            "pronunciation": "[zóne]",
+            "pt": "sol",
+            "lessons": [
+              "l15"
+            ]
+          },
+          {
+            "id": "v.regen",
+            "de": "Regen",
+            "article": "der",
+            "plural": null,
+            "pos": "noun",
+            "pronunciation": "[rêguen]",
+            "pt": "chuva",
+            "lessons": [
+              "l15"
+            ]
+          },
+          {
+            "id": "v.wind",
+            "de": "Wind",
+            "article": "der",
+            "plural": "Winde",
+            "pos": "noun",
+            "pronunciation": "[vint]",
+            "pt": "vento",
+            "lessons": [
+              "l15"
+            ]
+          },
+          {
+            "id": "v.wolke",
+            "de": "Wolke",
+            "article": "die",
+            "plural": "Wolken",
+            "pos": "noun",
+            "pronunciation": "[vólke]",
+            "pt": "nuvem",
+            "lessons": [
+              "l15"
+            ]
+          },
+          {
+            "id": "v.regenschirm",
+            "de": "Regenschirm",
+            "article": "der",
+            "plural": "Regenschirme",
+            "pos": "noun",
+            "pronunciation": "[rêguen-chirm]",
+            "pt": "guarda-chuva",
+            "lessons": [
+              "l15"
+            ]
+          },
+          {
+            "id": "v.grad",
+            "de": "Grad",
+            "article": "der",
+            "plural": "Grade",
+            "pos": "noun",
+            "pronunciation": "[grát]",
+            "pt": "grau",
+            "lessons": [
+              "l15"
+            ]
+          },
+          {
+            "id": "v.es-regnet",
+            "de": "Es regnet.",
+            "pos": "phrase",
+            "pt": "Está chovendo.",
+            "lessons": [
+              "l15"
+            ]
+          },
+          {
+            "id": "v.es-schneit",
+            "de": "Es schneit.",
+            "pos": "phrase",
+            "pt": "Está nevando.",
+            "lessons": [
+              "l15"
+            ]
+          },
+          {
+            "id": "v.die-sonne-scheint",
+            "de": "Die Sonne scheint.",
+            "pos": "phrase",
+            "pt": "Faz sol.",
+            "lessons": [
+              "l15"
+            ]
+          },
+          {
+            "id": "v.es-ist-windig",
+            "de": "Es ist windig.",
+            "pos": "phrase",
+            "pt": "Está ventando.",
+            "lessons": [
+              "l15"
+            ]
+          },
+          {
+            "id": "v.wie-ist-das-wetter",
+            "de": "Wie ist das Wetter?",
+            "pos": "phrase",
+            "pt": "Como está o tempo?",
+            "lessons": [
+              "l15"
+            ]
+          },
+          {
+            "id": "v.sonnig",
+            "de": "sonnig",
+            "pos": "adj",
+            "pt": "ensolarado",
+            "lessons": [
+              "l15"
+            ]
+          },
+          {
+            "id": "v.bewoelkt",
+            "de": "bewölkt",
+            "pos": "adj",
+            "pt": "nublado",
+            "lessons": [
+              "l15"
+            ]
+          },
+          {
+            "id": "v.heiss",
+            "de": "heiß",
+            "pos": "adj",
+            "pronunciation": "[hais]",
+            "pt": "muito quente",
+            "lessons": [
+              "l15"
+            ]
+          },
+          {
+            "id": "v.kuehl",
+            "de": "kühl",
+            "pos": "adj",
+            "pt": "fresco",
+            "lessons": [
+              "l15"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "sons",
+        "kind": "sounds",
+        "title": "Sons novos desta lição",
+        "sounds": [
+          {
+            "letters": "ie",
+            "text": "fliegen: \"i\" comprido"
+          },
+          {
+            "letters": "ei",
+            "text": "Reise, Gleis: \"ái\""
+          },
+          {
+            "letters": "sch",
+            "text": "scheint, Regenschirm: o \"ch\" de \"chave\""
+          }
+        ],
+        "entries": []
+      }
+    ]
+  },
+  "grammar": {
+    "intro": "Para onde (nach, in), o que se quer (wollen) e como está o tempo (es).",
+    "sections": [
+      {
+        "id": "nach-in",
+        "title": "nach ou in: para onde",
+        "blocks": [
+          {
+            "type": "table",
+            "columns": [
+              "Destino",
+              "Preposição",
+              "Exemplo"
+            ],
+            "rows": [
+              [
+                "cidade",
+                "**nach**",
+                "nach Berlin, nach Wien"
+              ],
+              [
+                "país sem artigo",
+                "**nach**",
+                "nach Brasilien, nach Österreich"
+              ],
+              [
+                "país com artigo",
+                "**in** + artigo",
+                "in die Schweiz, in die Türkei"
+              ],
+              [
+                "para casa",
+                "**nach**",
+                "nach Hause"
+              ]
+            ],
+            "germanColumns": [
+              2
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "tip",
+            "paragraphs": [
+              "**nach Hause** é ir para casa; **zu Hause** (lição 10) é estar em casa."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "wollen-planos",
+        "title": "wollen: planos e vontades",
+        "blocks": [
+          {
+            "type": "table",
+            "columns": [
+              "Pessoa",
+              "wollen"
+            ],
+            "rows": [
+              [
+                "ich",
+                "[[will]]"
+              ],
+              [
+                "du",
+                "[[willst]]"
+              ],
+              [
+                "er · sie · es",
+                "[[will]]"
+              ],
+              [
+                "wir",
+                "wollen"
+              ],
+              [
+                "ihr",
+                "wollt"
+              ],
+              [
+                "sie · Sie",
+                "wollen"
+              ]
+            ],
+            "germanColumns": [
+              1
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "important",
+            "paragraphs": [
+              "Como os outros modais, o segundo verbo vai para o **fim**: Ich will nach Hamburg **fahren**.",
+              "**will não é futuro** como no inglês: quer dizer \"eu quero\"."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "wetter-es",
+        "title": "O tempo: es",
+        "blocks": [
+          {
+            "type": "text",
+            "rich": "Para falar do tempo o sujeito é **es**."
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Alemão",
+              "Português"
+            ],
+            "rows": [
+              [
+                "**Es ist** warm / kalt / heiß / kühl.",
+                "Está quente / frio / muito quente / fresco."
+              ],
+              [
+                "**Es** regnet.",
+                "Chove."
+              ],
+              [
+                "**Es** schneit.",
+                "Neva."
+              ],
+              [
+                "**Es sind** zwanzig Grad.",
+                "Está fazendo vinte graus."
+              ],
+              [
+                "Die Sonne scheint.",
+                "Faz sol."
+              ]
+            ],
+            "germanColumns": [
+              0
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "verbs": {
+    "intro": "wollen e dois separáveis da viagem: abfahren e ankommen.",
+    "tables": [
+      {
+        "id": "l15.k.wollen",
+        "infinitive": "wollen",
+        "pt": "querer",
+        "kind": "modal",
+        "participle": "gewollt",
+        "auxiliary": "haben",
+        "note": "Você já viu na lição 9. Aqui serve para planos; o outro verbo vai para o fim.",
+        "tenses": [
+          {
+            "id": "praesens",
+            "label": "Präsens",
+            "forms": [
+              "[[will]]",
+              "[[willst]]",
+              "[[will]]",
+              "wollen",
+              "wollt",
+              "wollen"
+            ]
+          }
+        ],
+        "examples": [
+          {
+            "de": "Wir wollen nach Wien fahren.",
+            "pt": "Queremos ir para Viena."
+          }
+        ],
+        "tags": [
+          "wollen-l15"
+        ]
+      },
+      {
+        "id": "l15.k.abfahren",
+        "infinitive": "abfahren",
+        "pt": "partir",
+        "kind": "separable",
+        "participle": "abgefahren",
+        "auxiliary": "sein",
+        "note": "Como fahren (a → ä), com **ab** no fim.",
+        "tenses": [
+          {
+            "id": "praesens",
+            "label": "Präsens",
+            "forms": [
+              "fahre [[ab]]",
+              "f[[ä]]hrst [[ab]]",
+              "f[[ä]]hrt [[ab]]",
+              "fahren [[ab]]",
+              "fahrt [[ab]]",
+              "fahren [[ab]]"
+            ]
+          }
+        ],
+        "examples": [
+          {
+            "de": "Der Zug fährt um neun ab.",
+            "pt": "O trem parte às nove."
+          }
+        ],
+        "tags": [
+          "abfahren"
+        ]
+      },
+      {
+        "id": "l15.k.ankommen",
+        "infinitive": "ankommen",
+        "pt": "chegar",
+        "kind": "separable",
+        "participle": "angekommen",
+        "auxiliary": "sein",
+        "note": "O prefixo **an** vai para o fim.",
+        "tenses": [
+          {
+            "id": "praesens",
+            "label": "Präsens",
+            "forms": [
+              "komme [[an]]",
+              "kommst [[an]]",
+              "kommt [[an]]",
+              "kommen [[an]]",
+              "kommt [[an]]",
+              "kommen [[an]]"
+            ]
+          }
+        ],
+        "examples": [
+          {
+            "de": "Wann kommst du an?",
+            "pt": "Quando você chega?"
+          }
+        ],
+        "tags": [
+          "ankommen"
+        ]
+      }
+    ]
+  },
+  "practice": {
+    "sentences": [
+      {
+        "id": "l15.p01",
+        "de": "Ich will nach Berlin fahren.",
+        "pt": "Eu quero ir para Berlim.",
+        "gaps": [
+          "will",
+          "nach"
+        ],
+        "tags": [
+          "wollen-l15",
+          "nach-in"
+        ]
+      },
+      {
+        "id": "l15.p02",
+        "de": "Willst du in die Schweiz reisen?",
+        "pt": "Você quer viajar para a Suíça?",
+        "gaps": [
+          "Willst",
+          "die"
+        ],
+        "tags": [
+          "wollen-l15",
+          "nach-in"
+        ]
+      },
+      {
+        "id": "l15.p03",
+        "de": "Wir fliegen nach Brasilien.",
+        "pt": "Nós vamos de avião para o Brasil.",
+        "gaps": [
+          "nach",
+          "fliegen"
+        ],
+        "tags": [
+          "nach-in"
+        ]
+      },
+      {
+        "id": "l15.p04",
+        "de": "Ich fahre nach Hause.",
+        "pt": "Eu vou para casa.",
+        "gaps": [
+          "nach"
+        ],
+        "tags": [
+          "nach-in"
+        ]
+      },
+      {
+        "id": "l15.p05",
+        "de": "Der Zug fährt um acht Uhr ab.",
+        "pt": "O trem parte às oito horas.",
+        "gaps": [
+          "fährt",
+          "ab"
+        ],
+        "tags": [
+          "separaveis",
+          "abfahren"
+        ]
+      },
+      {
+        "id": "l15.p06",
+        "de": "Wann kommst du an?",
+        "pt": "Quando você chega?",
+        "gaps": [
+          "kommst",
+          "an"
+        ],
+        "tags": [
+          "separaveis",
+          "ankommen"
+        ]
+      },
+      {
+        "id": "l15.p07",
+        "de": "Es ist heute kalt.",
+        "pt": "Hoje está frio.",
+        "altDe": [
+          "Heute ist es kalt."
+        ],
+        "gaps": [
+          "kalt"
+        ],
+        "tags": [
+          "wetter"
+        ]
+      },
+      {
+        "id": "l15.p08",
+        "de": "Im Winter schneit es.",
+        "pt": "No inverno neva.",
+        "gaps": [
+          "schneit"
+        ],
+        "tags": [
+          "wetter"
+        ]
+      },
+      {
+        "id": "l15.p09",
+        "de": "Es ist windig und bewölkt.",
+        "pt": "Está ventando e nublado.",
+        "gaps": [
+          "windig",
+          "bewölkt"
+        ],
+        "tags": [
+          "wetter"
+        ]
+      },
+      {
+        "id": "l15.p10",
+        "de": "Es sind zwanzig Grad.",
+        "pt": "Está fazendo vinte graus.",
+        "gaps": [
+          "Grad",
+          "sind"
+        ],
+        "tags": [
+          "wetter"
+        ]
+      },
+      {
+        "id": "l15.p11",
+        "de": "Eine Fahrkarte nach Berlin, bitte.",
+        "pt": "Uma passagem para Berlim, por favor.",
+        "gaps": [
+          "Fahrkarte",
+          "nach"
+        ],
+        "tags": [
+          "reise",
+          "nach-in"
+        ]
+      },
+      {
+        "id": "l15.p12",
+        "de": "Mein Koffer ist schwer.",
+        "pt": "Minha mala está pesada.",
+        "gaps": [
+          "Koffer"
+        ],
+        "tags": [
+          "reise",
+          "possessivos"
+        ]
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "l15.A",
+      "letter": "A",
+      "title": "nach oder in die?",
+      "instruction": "Escolha",
+      "kind": "choice",
+      "tags": [
+        "nach-in"
+      ],
+      "items": [
+        {
+          "id": "l15.A.1",
+          "prompt": "___ Wien",
+          "answers": [
+            [
+              "nach"
+            ]
+          ],
+          "options": [
+            "nach",
+            "in die"
+          ]
+        },
+        {
+          "id": "l15.A.2",
+          "prompt": "___ Schweiz",
+          "answers": [
+            [
+              "in die"
+            ]
+          ],
+          "options": [
+            "nach",
+            "in die"
+          ]
+        },
+        {
+          "id": "l15.A.3",
+          "prompt": "___ Brasilien",
+          "answers": [
+            [
+              "nach"
+            ]
+          ],
+          "options": [
+            "nach",
+            "in die"
+          ]
+        },
+        {
+          "id": "l15.A.4",
+          "prompt": "___ Türkei",
+          "answers": [
+            [
+              "in die"
+            ]
+          ],
+          "options": [
+            "nach",
+            "in die"
+          ]
+        },
+        {
+          "id": "l15.A.5",
+          "prompt": "___ Hause",
+          "answers": [
+            [
+              "nach"
+            ]
+          ],
+          "options": [
+            "nach",
+            "in die"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l15.B",
+      "letter": "B",
+      "title": "wollen",
+      "instruction": "Conjugue",
+      "kind": "fill",
+      "tags": [
+        "wollen-l15"
+      ],
+      "items": [
+        {
+          "id": "l15.B.1",
+          "prompt": "Ich ___ nach Hamburg fahren.",
+          "answers": [
+            [
+              "will"
+            ]
+          ]
+        },
+        {
+          "id": "l15.B.2",
+          "prompt": "___ du fliegen?",
+          "answers": [
+            [
+              "Willst"
+            ]
+          ]
+        },
+        {
+          "id": "l15.B.3",
+          "prompt": "Paul ___ in die Schweiz reisen.",
+          "answers": [
+            [
+              "will"
+            ]
+          ]
+        },
+        {
+          "id": "l15.B.4",
+          "prompt": "Wir ___ den Zug nehmen.",
+          "answers": [
+            [
+              "wollen"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l15.C",
+      "letter": "C",
+      "title": "ab, an, mit",
+      "instruction": "Complete com o prefixo",
+      "kind": "fill",
+      "tags": [
+        "separaveis"
+      ],
+      "items": [
+        {
+          "id": "l15.C.1",
+          "prompt": "Der Zug fährt um neun ___. (abfahren)",
+          "answers": [
+            [
+              "ab"
+            ]
+          ]
+        },
+        {
+          "id": "l15.C.2",
+          "prompt": "Wir kommen um drei ___. (ankommen)",
+          "answers": [
+            [
+              "an"
+            ]
+          ]
+        },
+        {
+          "id": "l15.C.3",
+          "prompt": "Ich nehme einen Regenschirm ___. (mitnehmen)",
+          "answers": [
+            [
+              "mit"
+            ]
+          ]
+        },
+        {
+          "id": "l15.C.4",
+          "prompt": "Wann fährt der Bus ___? (abfahren)",
+          "answers": [
+            [
+              "ab"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l15.D",
+      "letter": "D",
+      "title": "Richtig / falsch",
+      "instruction": "Sobre o texto",
+      "kind": "truefalse",
+      "tags": [],
+      "items": [
+        {
+          "id": "l15.D.1",
+          "prompt": "Anna will nach Hamburg fahren.",
+          "answers": [
+            [
+              "R"
+            ]
+          ],
+          "ref": "l15.s02"
+        },
+        {
+          "id": "l15.D.2",
+          "prompt": "Am Ende fliegen sie nach Österreich.",
+          "answers": [
+            [
+              "F"
+            ]
+          ],
+          "ref": "l15.s06"
+        },
+        {
+          "id": "l15.D.3",
+          "prompt": "Sie kaufen Fahrkarten hin und zurück.",
+          "answers": [
+            [
+              "R"
+            ]
+          ],
+          "ref": "l15.s09"
+        },
+        {
+          "id": "l15.D.4",
+          "prompt": "Der Zug fährt um acht Uhr ab.",
+          "answers": [
+            [
+              "F"
+            ]
+          ],
+          "ref": "l15.s11"
+        },
+        {
+          "id": "l15.D.5",
+          "prompt": "Morgen regnet es in Wien.",
+          "answers": [
+            [
+              "R"
+            ]
+          ],
+          "ref": "l15.s19"
+        }
+      ]
+    },
+    {
+      "id": "l15.E",
+      "letter": "E",
+      "title": "Übersetzen",
+      "instruction": "Escreva em alemão",
+      "kind": "translate",
+      "tags": [
+        "reise",
+        "wetter"
+      ],
+      "items": [
+        {
+          "id": "l15.E.1",
+          "prompt": "Eu quero viajar.",
+          "answers": [
+            [
+              "Ich will reisen.",
+              "Ich möchte reisen."
+            ]
+          ]
+        },
+        {
+          "id": "l15.E.2",
+          "prompt": "Quando o trem parte?",
+          "answers": [
+            [
+              "Wann fährt der Zug ab?"
+            ]
+          ]
+        },
+        {
+          "id": "l15.E.3",
+          "prompt": "Como está o tempo?",
+          "answers": [
+            [
+              "Wie ist das Wetter?"
+            ]
+          ]
+        },
+        {
+          "id": "l15.E.4",
+          "prompt": "Hoje faz sol.",
+          "answers": [
+            [
+              "Heute scheint die Sonne.",
+              "Die Sonne scheint heute."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l15.F",
+      "letter": "F",
+      "title": "Und du?",
+      "instruction": "Responda em alemão",
+      "kind": "open",
+      "tags": [],
+      "items": [
+        {
+          "id": "l15.F.1",
+          "prompt": "Wohin willst du reisen?",
+          "answers": []
+        },
+        {
+          "id": "l15.F.2",
+          "prompt": "Wie ist das Wetter heute?",
+          "answers": []
+        },
+        {
+          "id": "l15.F.3",
+          "prompt": "Was nimmst du mit?",
+          "answers": []
+        }
+      ]
+    }
+  ]
+}

@@ -9,6 +9,7 @@ description: Update content/*.json after the notebook PDF changes (new lesson, n
    It rewrites `content/source/pages/pNNN.txt` (text without the sidebar) and prints which pages changed.
 2. For every changed page, read the page text and render the page as an image to see colors, highlights,
    tables and callouts. Map pages to lessons by the footer `Lektion N / Title`.
+   Lessons 13 onwards are not in the PDF (no `pages`); leave them as they are unless the notebook now has them.
 3. Edit only the affected JSON (`lesson-NN.json`, `glossary.json`, `tags.json`), following
    `content/schema/content.ts`:
    - Keep every existing id. New items get the next free id in their sequence; never reuse a removed id.

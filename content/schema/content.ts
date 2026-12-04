@@ -170,7 +170,8 @@ export type Lesson = {
   subtitle: string
   navLabel: string
   goal: string
-  pages: [number, number]
+  /** Pages of the notebook PDF. Lessons written outside the notebook have none. */
+  pages?: [number, number]
   lesetext: Lesetext
   vocabulary: Vocabulary
   grammar: Grammar

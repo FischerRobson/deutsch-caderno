@@ -22,6 +22,9 @@ const stripRich = (text: string) => text.replace(/\*\*|\[\[|\]\]|==/g, '')
 
 const words = (text: string): string[] => stripRich(text).toLowerCase().match(/[\p{L}\p{N}]+/gu) ?? []
 
+/** Matches every word: for lessons that are not in the notebook PDF, only the structure is checked. */
+const ANY_WORD = { has: () => true } as unknown as Set<string>
+
 function pageWords(pages: [number, number]): Set<string> {
   const set = new Set<string>()
   for (let page = pages[0]; page <= pages[1]; page++) {
@@ -137,10 +140,12 @@ function checkLesson(file: string, tags: TagIndex, ids: Map<string, string>) {
   const expectedId = `l${String(lesson.number).padStart(2, '0')}`
   if (lesson.id !== expectedId) fail(file, `id must be ${expectedId}`)
   if (file !== `lesson-${String(lesson.number).padStart(2, '0')}.json`) fail(file, 'file name must match the lesson number')
-  const known = pageWords(lesson.pages)
-  for (let page = lesson.pages[0]; page <= lesson.pages[1]; page++) {
-    if (!pageFooter(page).includes(`Lektion ${lesson.number} / ${lesson.title}`))
-      fail(file, `page ${page} does not belong to Lektion ${lesson.number}`)
+  const known = lesson.pages ? pageWords(lesson.pages) : ANY_WORD
+  if (lesson.pages) {
+    for (let page = lesson.pages[0]; page <= lesson.pages[1]; page++) {
+      if (!pageFooter(page).includes(`Lektion ${lesson.number} / ${lesson.title}`))
+        fail(file, `page ${page} does not belong to Lektion ${lesson.number}`)
+    }
   }
   checkCoverage(lesson.id, `${lesson.title} ${lesson.subtitle} ${lesson.navLabel} ${lesson.goal} ${lesson.lesetext.intro}`, known)
 

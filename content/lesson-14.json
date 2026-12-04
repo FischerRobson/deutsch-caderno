@@ -1,0 +1,1475 @@
+{
+  "id": "l14",
+  "number": 14,
+  "title": "Unterwegs",
+  "subtitle": "Transporte e direções pela cidade",
+  "navLabel": "Pela cidade",
+  "goal": "Ao final desta lição você vai dizer como se locomove (mit dem Bus, zu Fuß), usar fahren e nehmen, perguntar o caminho e entender a resposta com o imperativo educado.",
+  "lesetext": {
+    "intro": "A Lena vai visitar o museu. Primeiro ela explica como anda pela cidade, depois pergunta o caminho a um senhor. Imagine o mapa enquanto lê: reto, esquerda, direita.",
+    "blocks": [
+      {
+        "id": "l14.b1",
+        "heading": "Wie komme ich in die Stadt?",
+        "sentences": [
+          {
+            "id": "l14.s01",
+            "de": "Lena wohnt nicht im Zentrum.",
+            "pt": "Lena não mora no centro.",
+            "notes": [
+              {
+                "anchor": "Zentrum",
+                "term": "das Zentrum",
+                "text": "centro"
+              }
+            ],
+            "tags": [
+              "wohnen"
+            ]
+          },
+          {
+            "id": "l14.s02",
+            "de": "Sie fährt jeden Tag mit dem Bus.",
+            "pt": "Ela vai de ônibus todos os dias.",
+            "notes": [
+              {
+                "anchor": "fährt",
+                "term": "fahren",
+                "text": "ir (de veículo)"
+              },
+              {
+                "anchor": "mit dem Bus",
+                "term": "mit dem Bus",
+                "text": "de ônibus"
+              }
+            ],
+            "tags": [
+              "fahren",
+              "mit-dativ"
+            ]
+          },
+          {
+            "id": "l14.s03",
+            "de": "Paul fährt mit dem Fahrrad.",
+            "pt": "Paul vai de bicicleta.",
+            "notes": [],
+            "tags": [
+              "fahren",
+              "mit-dativ"
+            ]
+          },
+          {
+            "id": "l14.s04",
+            "de": "Anna geht zu Fuß, denn sie wohnt nah.",
+            "pt": "Anna vai a pé, porque mora perto.",
+            "notes": [
+              {
+                "anchor": "zu Fuß",
+                "term": "zu Fuß",
+                "text": "a pé"
+              },
+              {
+                "anchor": "nah",
+                "term": "nah",
+                "text": "perto"
+              }
+            ],
+            "tags": [
+              "conectores"
+            ]
+          },
+          {
+            "id": "l14.s05",
+            "de": "Heute möchte Lena zum Museum fahren.",
+            "pt": "Hoje Lena quer ir ao museu.",
+            "notes": [
+              {
+                "anchor": "zum",
+                "term": "zum = zu dem",
+                "text": "ao, para o"
+              }
+            ],
+            "tags": [
+              "zum-zur",
+              "moechten"
+            ]
+          },
+          {
+            "id": "l14.s06",
+            "de": "Sie nimmt die U-Bahn.",
+            "pt": "Ela pega o metrô.",
+            "notes": [
+              {
+                "anchor": "nimmt",
+                "term": "nehmen",
+                "text": "pegar, tomar"
+              },
+              {
+                "anchor": "U-Bahn",
+                "term": "die U-Bahn",
+                "text": "metrô"
+              }
+            ],
+            "tags": [
+              "nehmen"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "l14.b2",
+        "heading": "Nach dem Weg fragen",
+        "sentences": [
+          {
+            "id": "l14.s07",
+            "speaker": "Lena",
+            "de": "Entschuldigung, wie komme ich zum Museum?",
+            "pt": "Com licença, como eu chego ao museu?",
+            "notes": [
+              {
+                "anchor": "Entschuldigung",
+                "term": "Entschuldigung",
+                "text": "com licença, desculpe"
+              }
+            ],
+            "tags": [
+              "weg",
+              "zum-zur"
+            ]
+          },
+          {
+            "id": "l14.s08",
+            "speaker": "Herr Weber",
+            "de": "Das ist nicht weit.",
+            "pt": "Não é longe.",
+            "notes": [
+              {
+                "anchor": "weit",
+                "term": "weit",
+                "text": "longe"
+              }
+            ],
+            "tags": [
+              "nicht-kein"
+            ]
+          },
+          {
+            "id": "l14.s09",
+            "speaker": "Herr Weber",
+            "de": "Gehen Sie hier geradeaus.",
+            "pt": "Vá reto por aqui.",
+            "notes": [],
+            "tags": [
+              "imperativo-sie",
+              "weg"
+            ]
+          },
+          {
+            "id": "l14.s10",
+            "speaker": "Herr Weber",
+            "de": "Dann gehen Sie an der Ampel links.",
+            "pt": "Depois, no semáforo, vire à esquerda.",
+            "notes": [
+              {
+                "anchor": "an der Ampel",
+                "term": "an der Ampel",
+                "text": "no semáforo"
+              }
+            ],
+            "tags": [
+              "imperativo-sie",
+              "weg"
+            ]
+          },
+          {
+            "id": "l14.s11",
+            "speaker": "Herr Weber",
+            "de": "Nehmen Sie die zweite Straße rechts.",
+            "pt": "Pegue a segunda rua à direita.",
+            "notes": [],
+            "tags": [
+              "imperativo-sie",
+              "weg",
+              "ordinais"
+            ]
+          },
+          {
+            "id": "l14.s12",
+            "speaker": "Herr Weber",
+            "de": "Das Museum ist neben der Post.",
+            "pt": "O museu fica ao lado do correio.",
+            "notes": [
+              {
+                "anchor": "neben der Post",
+                "term": "neben",
+                "text": "ao lado de"
+              },
+              {
+                "anchor": "Post",
+                "term": "die Post",
+                "text": "correio"
+              }
+            ],
+            "tags": [
+              "weg"
+            ]
+          },
+          {
+            "id": "l14.s13",
+            "speaker": "Lena",
+            "de": "Wie lange dauert das zu Fuß?",
+            "pt": "Quanto tempo leva a pé?",
+            "notes": [
+              {
+                "anchor": "dauert",
+                "term": "dauern",
+                "text": "durar, levar"
+              }
+            ],
+            "tags": [
+              "weg"
+            ]
+          },
+          {
+            "id": "l14.s14",
+            "speaker": "Herr Weber",
+            "de": "Ungefähr zehn Minuten.",
+            "pt": "Mais ou menos dez minutos.",
+            "notes": [
+              {
+                "anchor": "Ungefähr",
+                "term": "ungefähr",
+                "text": "mais ou menos"
+              }
+            ],
+            "tags": [
+              "weg"
+            ]
+          },
+          {
+            "id": "l14.s15",
+            "speaker": "Lena",
+            "de": "Vielen Dank!",
+            "pt": "Muito obrigada!",
+            "altPt": [
+              "Muito obrigado!"
+            ],
+            "practice": false,
+            "notes": [],
+            "tags": [
+              "agradecer"
+            ]
+          },
+          {
+            "id": "l14.s16",
+            "speaker": "Herr Weber",
+            "de": "Gern geschehen.",
+            "pt": "De nada.",
+            "notes": [],
+            "tags": [
+              "agradecer"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "l14.b3",
+        "heading": "An der Haltestelle",
+        "sentences": [
+          {
+            "id": "l14.s17",
+            "de": "Am Abend ist Lena müde und nimmt den Bus.",
+            "pt": "À noite, Lena está cansada e pega o ônibus.",
+            "notes": [],
+            "tags": [
+              "nehmen"
+            ]
+          },
+          {
+            "id": "l14.s18",
+            "speaker": "Lena",
+            "de": "Welcher Bus fährt zum Bahnhof?",
+            "pt": "Que ônibus vai para a estação?",
+            "notes": [
+              {
+                "anchor": "Bahnhof",
+                "term": "der Bahnhof",
+                "text": "estação de trem"
+              }
+            ],
+            "tags": [
+              "zum-zur",
+              "fahren",
+              "w-fragen"
+            ]
+          },
+          {
+            "id": "l14.s19",
+            "speaker": "Fahrer",
+            "de": "Die Linie fünf.",
+            "pt": "A linha cinco.",
+            "practice": false,
+            "notes": [],
+            "tags": [
+              "weg"
+            ]
+          },
+          {
+            "id": "l14.s20",
+            "speaker": "Fahrer",
+            "de": "Sie müssen am Rathaus umsteigen.",
+            "pt": "A senhora precisa fazer baldeação na prefeitura.",
+            "altPt": [
+              "Você precisa fazer baldeação na prefeitura."
+            ],
+            "notes": [
+              {
+                "anchor": "umsteigen",
+                "term": "umsteigen",
+                "text": "trocar de condução"
+              },
+              {
+                "anchor": "Rathaus",
+                "term": "das Rathaus",
+                "text": "prefeitura"
+              }
+            ],
+            "tags": [
+              "separaveis"
+            ]
+          },
+          {
+            "id": "l14.s21",
+            "speaker": "Lena",
+            "de": "Wo muss ich aussteigen?",
+            "pt": "Onde eu preciso descer?",
+            "notes": [
+              {
+                "anchor": "aussteigen",
+                "term": "aussteigen",
+                "text": "descer (do veículo)"
+              }
+            ],
+            "tags": [
+              "separaveis",
+              "w-fragen"
+            ]
+          },
+          {
+            "id": "l14.s22",
+            "speaker": "Fahrer",
+            "de": "An der Haltestelle Schulstraße.",
+            "pt": "No ponto Schulstraße.",
+            "practice": false,
+            "notes": [],
+            "tags": [
+              "weg"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "vocabulary": {
+    "intro": "Meios de transporte, lugares da cidade e as frases para pedir e entender um caminho.",
+    "groups": [
+      {
+        "id": "verkehrsmittel",
+        "kind": "entries",
+        "title": "Verkehrsmittel",
+        "subtitle": "meios de transporte",
+        "entries": [
+          {
+            "id": "v.bus",
+            "de": "Bus",
+            "article": "der",
+            "plural": "Busse",
+            "pos": "noun",
+            "pronunciation": "[bus]",
+            "pt": "ônibus",
+            "lessons": [
+              "l14"
+            ]
+          },
+          {
+            "id": "v.u-bahn",
+            "de": "U-Bahn",
+            "article": "die",
+            "plural": "U-Bahnen",
+            "pos": "noun",
+            "pronunciation": "[ú-bán]",
+            "pt": "metrô",
+            "lessons": [
+              "l14"
+            ]
+          },
+          {
+            "id": "v.strassenbahn",
+            "de": "Straßenbahn",
+            "article": "die",
+            "plural": "Straßenbahnen",
+            "pos": "noun",
+            "pronunciation": "[chtrássen-bán]",
+            "pt": "bonde",
+            "lessons": [
+              "l14"
+            ]
+          },
+          {
+            "id": "v.zug",
+            "de": "Zug",
+            "article": "der",
+            "plural": "Züge",
+            "pos": "noun",
+            "pronunciation": "[tsúk]",
+            "pt": "trem",
+            "lessons": [
+              "l14"
+            ]
+          },
+          {
+            "id": "v.auto",
+            "de": "Auto",
+            "article": "das",
+            "plural": "Autos",
+            "pos": "noun",
+            "pronunciation": "[áuto]",
+            "pt": "carro",
+            "lessons": [
+              "l14"
+            ]
+          },
+          {
+            "id": "v.fahrrad",
+            "de": "Fahrrad",
+            "article": "das",
+            "plural": "Fahrräder",
+            "pos": "noun",
+            "pronunciation": "[fár-rat]",
+            "pt": "bicicleta",
+            "lessons": [
+              "l14"
+            ]
+          },
+          {
+            "id": "v.taxi",
+            "de": "Taxi",
+            "article": "das",
+            "plural": "Taxis",
+            "pos": "noun",
+            "pronunciation": "[táksi]",
+            "pt": "táxi",
+            "lessons": [
+              "l14"
+            ]
+          },
+          {
+            "id": "v.zu-fuss",
+            "de": "zu Fuß",
+            "pos": "phrase",
+            "pronunciation": "[tsu fús]",
+            "pt": "a pé",
+            "lessons": [
+              "l14"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "in-der-stadt",
+        "kind": "entries",
+        "title": "In der Stadt",
+        "entries": [
+          {
+            "id": "v.bahnhof",
+            "de": "Bahnhof",
+            "article": "der",
+            "plural": "Bahnhöfe",
+            "pos": "noun",
+            "pronunciation": "[bán-hôf]",
+            "pt": "estação de trem",
+            "lessons": [
+              "l14"
+            ]
+          },
+          {
+            "id": "v.haltestelle",
+            "de": "Haltestelle",
+            "article": "die",
+            "plural": "Haltestellen",
+            "pos": "noun",
+            "pronunciation": "[hálte-chtele]",
+            "pt": "ponto, parada",
+            "lessons": [
+              "l14"
+            ]
+          },
+          {
+            "id": "v.museum",
+            "de": "Museum",
+            "article": "das",
+            "plural": "Museen",
+            "pos": "noun",
+            "pronunciation": "[muzêum]",
+            "pt": "museu",
+            "lessons": [
+              "l14"
+            ]
+          },
+          {
+            "id": "v.post",
+            "de": "Post",
+            "article": "die",
+            "plural": null,
+            "pos": "noun",
+            "pronunciation": "[póst]",
+            "pt": "correio",
+            "lessons": [
+              "l14"
+            ]
+          },
+          {
+            "id": "v.rathaus",
+            "de": "Rathaus",
+            "article": "das",
+            "plural": "Rathäuser",
+            "pos": "noun",
+            "pronunciation": "[rát-haus]",
+            "pt": "prefeitura",
+            "lessons": [
+              "l14"
+            ]
+          },
+          {
+            "id": "v.supermarkt",
+            "de": "Supermarkt",
+            "article": "der",
+            "plural": "Supermärkte",
+            "pos": "noun",
+            "pronunciation": "[zúpa-markt]",
+            "pt": "supermercado",
+            "lessons": [
+              "l14"
+            ]
+          },
+          {
+            "id": "v.apotheke",
+            "de": "Apotheke",
+            "article": "die",
+            "plural": "Apotheken",
+            "pos": "noun",
+            "pronunciation": "[apotêke]",
+            "pt": "farmácia",
+            "lessons": [
+              "l14"
+            ]
+          },
+          {
+            "id": "v.park",
+            "de": "Park",
+            "article": "der",
+            "plural": "Parks",
+            "pos": "noun",
+            "pronunciation": "[park]",
+            "pt": "parque",
+            "lessons": [
+              "l14"
+            ]
+          },
+          {
+            "id": "v.kreuzung",
+            "de": "Kreuzung",
+            "article": "die",
+            "plural": "Kreuzungen",
+            "pos": "noun",
+            "pronunciation": "[króitsung]",
+            "pt": "cruzamento",
+            "lessons": [
+              "l14"
+            ]
+          },
+          {
+            "id": "v.zentrum",
+            "de": "Zentrum",
+            "article": "das",
+            "plural": "Zentren",
+            "pos": "noun",
+            "pronunciation": "[tséntrum]",
+            "pt": "centro",
+            "lessons": [
+              "l14"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "der-weg",
+        "kind": "entries",
+        "title": "Der Weg",
+        "entries": [
+          {
+            "id": "v.entschuldigung",
+            "de": "Entschuldigung!",
+            "pos": "phrase",
+            "pt": "Com licença! / Desculpe!",
+            "lessons": [
+              "l14"
+            ]
+          },
+          {
+            "id": "v.wie-komme-ich-zu",
+            "de": "Wie komme ich zum Bahnhof?",
+            "pos": "phrase",
+            "pt": "Como eu chego à estação?",
+            "lessons": [
+              "l14"
+            ]
+          },
+          {
+            "id": "v.wo-ist",
+            "de": "Wo ist die Apotheke?",
+            "pos": "phrase",
+            "pt": "Onde fica a farmácia?",
+            "lessons": [
+              "l14"
+            ]
+          },
+          {
+            "id": "v.nah",
+            "de": "nah",
+            "pos": "adj",
+            "pronunciation": "[ná]",
+            "pt": "perto",
+            "lessons": [
+              "l14"
+            ]
+          },
+          {
+            "id": "v.weit",
+            "de": "weit",
+            "pos": "adj",
+            "pronunciation": "[vait]",
+            "pt": "longe",
+            "lessons": [
+              "l14"
+            ]
+          },
+          {
+            "id": "v.neben",
+            "de": "neben",
+            "pos": "other",
+            "pronunciation": "[nêben]",
+            "pt": "ao lado de",
+            "lessons": [
+              "l14"
+            ]
+          },
+          {
+            "id": "v.gegenueber",
+            "de": "gegenüber",
+            "pos": "other",
+            "pronunciation": "[guêguen-über]",
+            "pt": "em frente a, do outro lado",
+            "lessons": [
+              "l14"
+            ]
+          },
+          {
+            "id": "v.fahren",
+            "de": "fahren",
+            "pos": "verb",
+            "pronunciation": "[fáren]",
+            "pt": "ir (de veículo), dirigir",
+            "lessons": [
+              "l14"
+            ]
+          },
+          {
+            "id": "v.nehmen",
+            "de": "nehmen",
+            "pos": "verb",
+            "pronunciation": "[nêmen]",
+            "pt": "pegar, tomar",
+            "lessons": [
+              "l14"
+            ]
+          },
+          {
+            "id": "v.umsteigen",
+            "de": "umsteigen",
+            "pos": "verb",
+            "pronunciation": "[úm-chtaiguen]",
+            "pt": "trocar de condução",
+            "lessons": [
+              "l14"
+            ]
+          },
+          {
+            "id": "v.aussteigen",
+            "de": "aussteigen",
+            "pos": "verb",
+            "pronunciation": "[áus-chtaiguen]",
+            "pt": "descer (do veículo)",
+            "lessons": [
+              "l14"
+            ]
+          },
+          {
+            "id": "v.einsteigen",
+            "de": "einsteigen",
+            "pos": "verb",
+            "pronunciation": "[áin-chtaiguen]",
+            "pt": "subir (no veículo)",
+            "lessons": [
+              "l14"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "sons",
+        "kind": "sounds",
+        "title": "Sons novos desta lição",
+        "sounds": [
+          {
+            "letters": "eu",
+            "text": "Kreuzung: \"ói\""
+          },
+          {
+            "letters": "z",
+            "text": "Zug, zu: soa \"ts\""
+          },
+          {
+            "letters": "h",
+            "text": "fahren, nehmen: o h não soa, só alonga a vogal"
+          }
+        ],
+        "entries": []
+      }
+    ]
+  },
+  "grammar": {
+    "intro": "Para andar pela cidade: dois verbos que mudam a vogal, o primeiro contato com o dativo e o imperativo com Sie.",
+    "sections": [
+      {
+        "id": "vogal",
+        "title": "fahren e nehmen mudam a vogal",
+        "blocks": [
+          {
+            "type": "table",
+            "columns": [
+              "Pessoa",
+              "fahren",
+              "nehmen"
+            ],
+            "rows": [
+              [
+                "ich",
+                "fahre",
+                "nehme"
+              ],
+              [
+                "du",
+                "f[[ä]]hrst",
+                "n[[imm]]st"
+              ],
+              [
+                "er · sie · es",
+                "f[[ä]]hrt",
+                "n[[imm]]t"
+              ],
+              [
+                "wir",
+                "fahren",
+                "nehmen"
+              ],
+              [
+                "ihr",
+                "fahrt",
+                "nehmt"
+              ],
+              [
+                "sie · Sie",
+                "fahren",
+                "nehmen"
+              ]
+            ],
+            "germanColumns": [
+              1,
+              2
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "important",
+            "paragraphs": [
+              "A vogal só muda em **du** e **er / sie / es**."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "mit-dativ",
+        "title": "mit + dativo: de ônibus, de trem",
+        "blocks": [
+          {
+            "type": "text",
+            "rich": "Depois de **mit** o artigo muda. É o **dativo**: der e das viram **dem**, die vira **der**."
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Artigo",
+              "Depois de mit",
+              "Exemplo"
+            ],
+            "rows": [
+              [
+                "der Bus",
+                "mit **dem** Bus",
+                "Ich fahre mit dem Bus."
+              ],
+              [
+                "das Auto",
+                "mit **dem** Auto",
+                "Er fährt mit dem Auto."
+              ],
+              [
+                "die U-Bahn",
+                "mit **der** U-Bahn",
+                "Sie fährt mit der U-Bahn."
+              ]
+            ],
+            "germanColumns": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "tip",
+            "paragraphs": [
+              "A pé é diferente: **zu Fuß**, com o verbo gehen: Ich gehe zu Fuß."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "zum-zur",
+        "title": "zum e zur: para onde",
+        "blocks": [
+          {
+            "type": "table",
+            "columns": [
+              "Forma",
+              "Vem de",
+              "Exemplo"
+            ],
+            "rows": [
+              [
+                "**zum**",
+                "zu dem (der, das)",
+                "zum Bahnhof, zum Museum"
+              ],
+              [
+                "**zur**",
+                "zu der (die)",
+                "zur Post, zur Apotheke"
+              ]
+            ],
+            "germanColumns": [
+              0,
+              2
+            ]
+          }
+        ]
+      },
+      {
+        "id": "imperativo-sie",
+        "title": "Pedindo para alguém fazer: Gehen Sie ...",
+        "blocks": [
+          {
+            "type": "text",
+            "rich": "Para orientar alguém com educação: **verbo no infinitivo + Sie**."
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Alemão",
+              "Português"
+            ],
+            "rows": [
+              [
+                "**Gehen Sie** geradeaus.",
+                "Vá reto."
+              ],
+              [
+                "**Gehen Sie** links.",
+                "Vire à esquerda."
+              ],
+              [
+                "**Nehmen Sie** die erste Straße rechts.",
+                "Pegue a primeira rua à direita."
+              ],
+              [
+                "**Steigen Sie** am Bahnhof **um**.",
+                "Faça baldeação na estação."
+              ]
+            ],
+            "germanColumns": [
+              0
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "verbs": {
+    "intro": "fahren e nehmen mudam a vogal em du e er/sie/es.",
+    "tables": [
+      {
+        "id": "l14.k.fahren",
+        "infinitive": "fahren",
+        "pt": "ir (de veículo), dirigir",
+        "kind": "irregular",
+        "participle": "gefahren",
+        "auxiliary": "sein",
+        "note": "a → **ä** em du e er/sie/es.",
+        "tenses": [
+          {
+            "id": "praesens",
+            "label": "Präsens",
+            "forms": [
+              "fahre",
+              "f[[ä]]hrst",
+              "f[[ä]]hrt",
+              "fahren",
+              "fahrt",
+              "fahren"
+            ]
+          }
+        ],
+        "examples": [
+          {
+            "de": "Ich fahre mit dem Zug.",
+            "pt": "Eu vou de trem."
+          },
+          {
+            "de": "Fährst du mit dem Bus?",
+            "pt": "Você vai de ônibus?"
+          }
+        ],
+        "tags": [
+          "fahren"
+        ]
+      },
+      {
+        "id": "l14.k.nehmen",
+        "infinitive": "nehmen",
+        "pt": "pegar, tomar",
+        "kind": "irregular",
+        "participle": "genommen",
+        "auxiliary": "haben",
+        "note": "e → **i**: du **nimmst**, er **nimmt**.",
+        "tenses": [
+          {
+            "id": "praesens",
+            "label": "Präsens",
+            "forms": [
+              "nehme",
+              "n[[imm]]st",
+              "n[[imm]]t",
+              "nehmen",
+              "nehmt",
+              "nehmen"
+            ]
+          }
+        ],
+        "examples": [
+          {
+            "de": "Ich nehme die U-Bahn.",
+            "pt": "Eu pego o metrô."
+          }
+        ],
+        "tags": [
+          "nehmen"
+        ]
+      }
+    ]
+  },
+  "practice": {
+    "sentences": [
+      {
+        "id": "l14.p01",
+        "de": "Ich fahre mit dem Zug.",
+        "pt": "Eu vou de trem.",
+        "gaps": [
+          "fahre",
+          "dem"
+        ],
+        "tags": [
+          "fahren",
+          "mit-dativ"
+        ]
+      },
+      {
+        "id": "l14.p02",
+        "de": "Er fährt mit der U-Bahn.",
+        "pt": "Ele vai de metrô.",
+        "gaps": [
+          "fährt",
+          "der"
+        ],
+        "tags": [
+          "fahren",
+          "mit-dativ"
+        ]
+      },
+      {
+        "id": "l14.p03",
+        "de": "Fährst du mit dem Auto?",
+        "pt": "Você vai de carro?",
+        "gaps": [
+          "Fährst",
+          "dem"
+        ],
+        "tags": [
+          "fahren",
+          "mit-dativ"
+        ]
+      },
+      {
+        "id": "l14.p04",
+        "de": "Nimmst du den Bus?",
+        "pt": "Você vai pegar o ônibus?",
+        "altPt": [
+          "Você pega o ônibus?"
+        ],
+        "gaps": [
+          "Nimmst",
+          "den"
+        ],
+        "tags": [
+          "nehmen"
+        ]
+      },
+      {
+        "id": "l14.p05",
+        "de": "Wir gehen zu Fuß.",
+        "pt": "Nós vamos a pé.",
+        "gaps": [
+          "zu",
+          "Fuß"
+        ],
+        "tags": [
+          "mit-dativ"
+        ]
+      },
+      {
+        "id": "l14.p06",
+        "de": "Wie komme ich zur Post?",
+        "pt": "Como eu chego ao correio?",
+        "gaps": [
+          "zur"
+        ],
+        "tags": [
+          "zum-zur",
+          "weg"
+        ]
+      },
+      {
+        "id": "l14.p07",
+        "de": "Wie komme ich zum Bahnhof?",
+        "pt": "Como eu chego à estação?",
+        "gaps": [
+          "zum"
+        ],
+        "tags": [
+          "zum-zur",
+          "weg"
+        ]
+      },
+      {
+        "id": "l14.p08",
+        "de": "Wo ist die Apotheke?",
+        "pt": "Onde fica a farmácia?",
+        "gaps": [
+          "Wo"
+        ],
+        "tags": [
+          "weg"
+        ]
+      },
+      {
+        "id": "l14.p09",
+        "de": "Gehen Sie hier rechts.",
+        "pt": "Vire à direita aqui.",
+        "gaps": [
+          "Gehen",
+          "rechts"
+        ],
+        "tags": [
+          "imperativo-sie",
+          "weg"
+        ]
+      },
+      {
+        "id": "l14.p10",
+        "de": "Der Supermarkt ist neben der Apotheke.",
+        "pt": "O supermercado fica ao lado da farmácia.",
+        "gaps": [
+          "neben",
+          "der"
+        ],
+        "tags": [
+          "weg"
+        ]
+      },
+      {
+        "id": "l14.p11",
+        "de": "Ist das weit?",
+        "pt": "É longe?",
+        "gaps": [
+          "weit"
+        ],
+        "tags": [
+          "weg"
+        ]
+      },
+      {
+        "id": "l14.p12",
+        "de": "Steigen Sie am Rathaus aus.",
+        "pt": "Desça na prefeitura.",
+        "gaps": [
+          "Steigen",
+          "aus"
+        ],
+        "tags": [
+          "separaveis",
+          "imperativo-sie"
+        ]
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "l14.A",
+      "letter": "A",
+      "title": "fahren und nehmen",
+      "instruction": "Conjugue",
+      "kind": "fill",
+      "tags": [
+        "fahren",
+        "nehmen"
+      ],
+      "items": [
+        {
+          "id": "l14.A.1",
+          "prompt": "Ich ___ mit dem Bus. (fahren)",
+          "answers": [
+            [
+              "fahre"
+            ]
+          ]
+        },
+        {
+          "id": "l14.A.2",
+          "prompt": "Du ___ mit dem Fahrrad. (fahren)",
+          "answers": [
+            [
+              "fährst"
+            ]
+          ]
+        },
+        {
+          "id": "l14.A.3",
+          "prompt": "Er ___ mit dem Zug. (fahren)",
+          "answers": [
+            [
+              "fährt"
+            ]
+          ]
+        },
+        {
+          "id": "l14.A.4",
+          "prompt": "___ du die U-Bahn? (nehmen)",
+          "answers": [
+            [
+              "Nimmst"
+            ]
+          ]
+        },
+        {
+          "id": "l14.A.5",
+          "prompt": "Sie ___ ein Taxi. (nehmen, ela)",
+          "answers": [
+            [
+              "nimmt"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l14.B",
+      "letter": "B",
+      "title": "dem oder der?",
+      "instruction": "Complete",
+      "kind": "fill",
+      "tags": [
+        "mit-dativ"
+      ],
+      "items": [
+        {
+          "id": "l14.B.1",
+          "prompt": "Ich fahre mit ___ Bus. (der)",
+          "answers": [
+            [
+              "dem"
+            ]
+          ]
+        },
+        {
+          "id": "l14.B.2",
+          "prompt": "Er fährt mit ___ U-Bahn. (die)",
+          "answers": [
+            [
+              "der"
+            ]
+          ]
+        },
+        {
+          "id": "l14.B.3",
+          "prompt": "Wir fahren mit ___ Auto. (das)",
+          "answers": [
+            [
+              "dem"
+            ]
+          ]
+        },
+        {
+          "id": "l14.B.4",
+          "prompt": "Sie fährt mit ___ Straßenbahn. (die)",
+          "answers": [
+            [
+              "der"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l14.C",
+      "letter": "C",
+      "title": "zum oder zur?",
+      "instruction": "Escolha",
+      "kind": "choice",
+      "tags": [
+        "zum-zur"
+      ],
+      "items": [
+        {
+          "id": "l14.C.1",
+          "prompt": "___ Bahnhof (der)",
+          "answers": [
+            [
+              "zum"
+            ]
+          ],
+          "options": [
+            "zum",
+            "zur"
+          ]
+        },
+        {
+          "id": "l14.C.2",
+          "prompt": "___ Post (die)",
+          "answers": [
+            [
+              "zur"
+            ]
+          ],
+          "options": [
+            "zum",
+            "zur"
+          ]
+        },
+        {
+          "id": "l14.C.3",
+          "prompt": "___ Museum (das)",
+          "answers": [
+            [
+              "zum"
+            ]
+          ],
+          "options": [
+            "zum",
+            "zur"
+          ]
+        },
+        {
+          "id": "l14.C.4",
+          "prompt": "___ Apotheke (die)",
+          "answers": [
+            [
+              "zur"
+            ]
+          ],
+          "options": [
+            "zum",
+            "zur"
+          ]
+        },
+        {
+          "id": "l14.C.5",
+          "prompt": "___ Supermarkt (der)",
+          "answers": [
+            [
+              "zum"
+            ]
+          ],
+          "options": [
+            "zum",
+            "zur"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l14.D",
+      "letter": "D",
+      "title": "Richtig / falsch",
+      "instruction": "Sobre o texto",
+      "kind": "truefalse",
+      "tags": [],
+      "items": [
+        {
+          "id": "l14.D.1",
+          "prompt": "Lena fährt jeden Tag mit dem Bus.",
+          "answers": [
+            [
+              "R"
+            ]
+          ],
+          "ref": "l14.s02"
+        },
+        {
+          "id": "l14.D.2",
+          "prompt": "Paul geht zu Fuß.",
+          "answers": [
+            [
+              "F"
+            ]
+          ],
+          "ref": "l14.s03"
+        },
+        {
+          "id": "l14.D.3",
+          "prompt": "Das Museum ist neben der Post.",
+          "answers": [
+            [
+              "R"
+            ]
+          ],
+          "ref": "l14.s12"
+        },
+        {
+          "id": "l14.D.4",
+          "prompt": "Zu Fuß dauert es ungefähr zwanzig Minuten.",
+          "answers": [
+            [
+              "F"
+            ]
+          ],
+          "ref": "l14.s14"
+        },
+        {
+          "id": "l14.D.5",
+          "prompt": "Lena muss am Rathaus umsteigen.",
+          "answers": [
+            [
+              "R"
+            ]
+          ],
+          "ref": "l14.s20"
+        }
+      ]
+    },
+    {
+      "id": "l14.E",
+      "letter": "E",
+      "title": "Übersetzen",
+      "instruction": "Escreva em alemão",
+      "kind": "translate",
+      "tags": [
+        "weg",
+        "fahren"
+      ],
+      "items": [
+        {
+          "id": "l14.E.1",
+          "prompt": "Eu vou de ônibus.",
+          "answers": [
+            [
+              "Ich fahre mit dem Bus."
+            ]
+          ]
+        },
+        {
+          "id": "l14.E.2",
+          "prompt": "Como eu chego à estação?",
+          "answers": [
+            [
+              "Wie komme ich zum Bahnhof?"
+            ]
+          ]
+        },
+        {
+          "id": "l14.E.3",
+          "prompt": "Vá reto.",
+          "answers": [
+            [
+              "Gehen Sie geradeaus."
+            ]
+          ]
+        },
+        {
+          "id": "l14.E.4",
+          "prompt": "Não é longe.",
+          "answers": [
+            [
+              "Das ist nicht weit.",
+              "Es ist nicht weit."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l14.F",
+      "letter": "F",
+      "title": "Und du?",
+      "instruction": "Responda em alemão",
+      "kind": "open",
+      "tags": [],
+      "items": [
+        {
+          "id": "l14.F.1",
+          "prompt": "Wie fährst du zur Arbeit oder zur Uni?",
+          "answers": []
+        },
+        {
+          "id": "l14.F.2",
+          "prompt": "Was ist neben deiner Wohnung?",
+          "answers": []
+        },
+        {
+          "id": "l14.F.3",
+          "prompt": "Nimmst du oft ein Taxi?",
+          "answers": []
+        }
+      ]
+    }
+  ]
+}

@@ -45,6 +45,12 @@
   counts per user, CloudWatch metrics of the API and the table, the account's costs from Cost Explorer.
 - Release lessons per user (all or some) on top of the progression.
 
+### Phase 5: lessons beyond the notebook (v0.6.0)
+
+- Lessons 13 Termine, 14 Unterwegs and 15 Auf Reisen, to be reviewed and then added to the notebook.
+- Still planned: 16 Im Hotel, 17 Einkaufen, 18 Arbeit und Studium, 19 Gesundheit, 20 Zu Hause, 21
+  Dienstleistungen, 22 Freizeit (Perfekt). None of the new words is in the Glossar yet.
+
 ## Next
 
 ### Phase 3: full notebook and study modes
@@ -54,9 +60,20 @@
 3. ~~Flashcards~~ (v0.4.0).
 4. **Treino content**: verb tables and practice sentences for every lesson. The mode itself is done (phase 3a); it
    could also weigh tags with a high error rate (`TAGSTAT`), not only single items.
-5. **Speaking** (later): read the sentence aloud and compare with the Web Speech recognition result.
+5. **Speaking**: planned in phase 6.
 6. ~~Weak-spots panel~~ (v0.4.0).
 7. ~~My mistakes~~ (v0.4.0).
+
+### Phase 6: habit and new exercise types
+
+- **Dark theme**: follow the system setting, with a manual light / dark choice in the app.
+- **Streak** (like Duolingo): count the days in a row with study activity, show it in the app and say when today still
+  does not count. To decide: what counts as a day (an exercise, a Treino round, a flashcard review), the time zone and
+  whether there is a streak freeze.
+- **Speaking exercises**: read a German sentence aloud and compare it with the Web Speech recognition result, with a
+  fallback where the browser has no recognition.
+- **Reading-only exercises**: read a short German text without audio or translation and answer comprehension
+  questions.
 
 ### Later
 

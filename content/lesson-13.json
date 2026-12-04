@@ -1,0 +1,1465 @@
+{
+  "id": "l13",
+  "number": 13,
+  "title": "Termine",
+  "subtitle": "Rotina, compromissos e convites",
+  "navLabel": "Compromissos",
+  "goal": "Ao final desta lição você vai contar a sua rotina com verbos separáveis, dizer o que pode e não pode fazer (können), dizer de que hora até que hora (von ... bis) e marcar, aceitar e desmarcar um compromisso.",
+  "lesetext": {
+    "intro": "Primeiro o Paul conta um dia da semana dele; depois ele telefona para a Anna para marcar um cinema. Repare no fim de cada frase: muitas vezes é lá que está o pedaço que completa o verbo.",
+    "blocks": [
+      {
+        "id": "l13.b1",
+        "heading": "Pauls Tag",
+        "sentences": [
+          {
+            "id": "l13.s01",
+            "de": "Paul steht um sieben Uhr auf.",
+            "pt": "Paul levanta às sete horas.",
+            "notes": [
+              {
+                "anchor": "steht",
+                "term": "aufstehen",
+                "text": "levantar-se: steht ... auf"
+              }
+            ],
+            "tags": [
+              "separaveis",
+              "aufstehen"
+            ]
+          },
+          {
+            "id": "l13.s02",
+            "de": "Dann frühstückt er.",
+            "pt": "Depois ele toma o café da manhã.",
+            "notes": [
+              {
+                "anchor": "frühstückt",
+                "term": "frühstücken",
+                "text": "tomar o café da manhã"
+              }
+            ],
+            "tags": [
+              "verbo-segundo"
+            ]
+          },
+          {
+            "id": "l13.s03",
+            "de": "Der Deutschkurs fängt um neun Uhr an.",
+            "pt": "O curso de alemão começa às nove horas.",
+            "notes": [
+              {
+                "anchor": "fängt",
+                "term": "anfangen",
+                "text": "começar: fängt ... an"
+              }
+            ],
+            "tags": [
+              "separaveis",
+              "anfangen"
+            ]
+          },
+          {
+            "id": "l13.s04",
+            "de": "Paul lernt von neun bis zwölf Uhr.",
+            "pt": "Paul estuda das nove ao meio-dia.",
+            "notes": [],
+            "tags": [
+              "von-bis"
+            ]
+          },
+          {
+            "id": "l13.s05",
+            "de": "Am Nachmittag kauft er ein.",
+            "pt": "À tarde ele faz compras.",
+            "notes": [
+              {
+                "anchor": "kauft",
+                "term": "einkaufen",
+                "text": "fazer compras: kauft ... ein"
+              }
+            ],
+            "tags": [
+              "separaveis"
+            ]
+          },
+          {
+            "id": "l13.s06",
+            "de": "Am Abend ruft er Anna an.",
+            "pt": "À noite ele telefona para Anna.",
+            "notes": [
+              {
+                "anchor": "ruft",
+                "term": "anrufen",
+                "text": "telefonar: ruft ... an"
+              }
+            ],
+            "tags": [
+              "separaveis",
+              "anrufen"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "l13.b2",
+        "heading": "Am Telefon",
+        "sentences": [
+          {
+            "id": "l13.s07",
+            "speaker": "Paul",
+            "de": "Hallo Anna! Hast du am Freitag Zeit?",
+            "pt": "Oi, Anna! Você tem tempo na sexta-feira?",
+            "notes": [
+              {
+                "anchor": "Zeit",
+                "term": "Zeit haben",
+                "text": "ter tempo, estar livre"
+              }
+            ],
+            "tags": [
+              "termin",
+              "am-im-um"
+            ]
+          },
+          {
+            "id": "l13.s08",
+            "speaker": "Anna",
+            "de": "Am Freitag kann ich leider nicht.",
+            "pt": "Na sexta eu infelizmente não posso.",
+            "notes": [
+              {
+                "anchor": "leider",
+                "term": "leider",
+                "text": "infelizmente"
+              }
+            ],
+            "tags": [
+              "koennen",
+              "termin"
+            ]
+          },
+          {
+            "id": "l13.s09",
+            "speaker": "Anna",
+            "de": "Ich muss lange arbeiten.",
+            "pt": "Eu preciso trabalhar até tarde.",
+            "notes": [
+              {
+                "anchor": "muss",
+                "term": "ich muss",
+                "text": "eu preciso, tenho que (volta na lição 18)"
+              }
+            ],
+            "tags": [
+              "koennen"
+            ]
+          },
+          {
+            "id": "l13.s10",
+            "speaker": "Paul",
+            "de": "Und am Samstag? Kannst du da?",
+            "pt": "E no sábado? Você pode?",
+            "notes": [],
+            "tags": [
+              "koennen",
+              "termin"
+            ]
+          },
+          {
+            "id": "l13.s11",
+            "speaker": "Anna",
+            "de": "Ja, am Samstag habe ich Zeit.",
+            "pt": "Sim, no sábado eu tenho tempo.",
+            "notes": [],
+            "tags": [
+              "termin",
+              "verbo-segundo"
+            ]
+          },
+          {
+            "id": "l13.s12",
+            "speaker": "Paul",
+            "de": "Wir können ins Kino gehen.",
+            "pt": "Podemos ir ao cinema.",
+            "notes": [
+              {
+                "anchor": "ins Kino",
+                "term": "ins Kino gehen",
+                "text": "ir ao cinema"
+              }
+            ],
+            "tags": [
+              "koennen"
+            ]
+          },
+          {
+            "id": "l13.s13",
+            "speaker": "Anna",
+            "de": "Gute Idee! Wann fängt der Film an?",
+            "pt": "Boa ideia! Quando o filme começa?",
+            "notes": [],
+            "tags": [
+              "separaveis",
+              "anfangen"
+            ]
+          },
+          {
+            "id": "l13.s14",
+            "speaker": "Paul",
+            "de": "Er fängt um acht Uhr an.",
+            "pt": "Ele começa às oito horas.",
+            "notes": [],
+            "tags": [
+              "separaveis",
+              "anfangen"
+            ]
+          },
+          {
+            "id": "l13.s15",
+            "speaker": "Anna",
+            "de": "Kannst du mich um halb acht abholen?",
+            "pt": "Você pode me buscar às sete e meia?",
+            "notes": [
+              {
+                "anchor": "halb acht",
+                "term": "halb acht",
+                "text": "7h30: meia hora para as oito"
+              },
+              {
+                "anchor": "abholen",
+                "term": "abholen",
+                "text": "buscar"
+              }
+            ],
+            "tags": [
+              "koennen",
+              "separaveis",
+              "horas"
+            ]
+          },
+          {
+            "id": "l13.s16",
+            "speaker": "Paul",
+            "de": "Klar, ich hole dich ab.",
+            "pt": "Claro, eu te busco.",
+            "notes": [],
+            "tags": [
+              "separaveis"
+            ]
+          },
+          {
+            "id": "l13.s17",
+            "speaker": "Anna",
+            "de": "Super, dann bis Samstag!",
+            "pt": "Ótimo, então até sábado!",
+            "practice": false,
+            "notes": [],
+            "tags": [
+              "termin"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "l13.b3",
+        "heading": "Eine Nachricht",
+        "sentences": [
+          {
+            "id": "l13.s18",
+            "de": "Am Samstag schreibt Anna eine Nachricht.",
+            "pt": "No sábado, Anna escreve uma mensagem.",
+            "notes": [],
+            "tags": [
+              "verbo-segundo"
+            ]
+          },
+          {
+            "id": "l13.s19",
+            "de": "Paul, es tut mir leid, ich kann heute nicht kommen.",
+            "pt": "Paul, sinto muito, hoje eu não posso ir.",
+            "practice": false,
+            "notes": [
+              {
+                "anchor": "es tut mir leid",
+                "term": "Es tut mir leid.",
+                "text": "sinto muito"
+              }
+            ],
+            "tags": [
+              "termin",
+              "koennen"
+            ]
+          },
+          {
+            "id": "l13.s20",
+            "de": "Ich bin krank.",
+            "pt": "Eu estou doente.",
+            "notes": [
+              {
+                "anchor": "krank",
+                "term": "krank",
+                "text": "doente"
+              }
+            ],
+            "tags": [
+              "sein"
+            ]
+          },
+          {
+            "id": "l13.s21",
+            "de": "Können wir den Termin verschieben?",
+            "pt": "Podemos remarcar o compromisso?",
+            "notes": [
+              {
+                "anchor": "verschieben",
+                "term": "verschieben",
+                "text": "adiar, remarcar"
+              }
+            ],
+            "tags": [
+              "koennen",
+              "termin"
+            ]
+          },
+          {
+            "id": "l13.s22",
+            "de": "Passt dir Sonntag?",
+            "pt": "Domingo serve para você?",
+            "notes": [
+              {
+                "anchor": "Passt dir",
+                "term": "Passt dir ...?",
+                "text": "... serve para você?"
+              }
+            ],
+            "tags": [
+              "termin"
+            ]
+          },
+          {
+            "id": "l13.s23",
+            "de": "Paul antwortet: Ja, Sonntag passt gut. Gute Besserung!",
+            "pt": "Paul responde: sim, domingo serve bem. Melhoras!",
+            "practice": false,
+            "notes": [
+              {
+                "anchor": "Gute Besserung",
+                "term": "Gute Besserung!",
+                "text": "melhoras!"
+              }
+            ],
+            "tags": [
+              "termin"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "vocabulary": {
+    "intro": "Compromissos, rotina e o que se diz ao marcar um encontro.",
+    "groups": [
+      {
+        "id": "alltag",
+        "kind": "entries",
+        "title": "Der Alltag",
+        "subtitle": "a rotina",
+        "entries": [
+          {
+            "id": "v.aufstehen",
+            "de": "aufstehen",
+            "pos": "verb",
+            "pronunciation": "[áuf-chtêen]",
+            "pt": "levantar-se",
+            "examples": [
+              {
+                "de": "Ich stehe um sieben Uhr auf.",
+                "pt": "Eu levanto às sete."
+              }
+            ],
+            "lessons": [
+              "l13"
+            ]
+          },
+          {
+            "id": "v.fruehstuecken",
+            "de": "frühstücken",
+            "pos": "verb",
+            "pronunciation": "[frü-chtüken]",
+            "pt": "tomar o café da manhã",
+            "lessons": [
+              "l13"
+            ]
+          },
+          {
+            "id": "v.anfangen",
+            "de": "anfangen",
+            "pos": "verb",
+            "pronunciation": "[án-fangen]",
+            "pt": "começar",
+            "lessons": [
+              "l13"
+            ]
+          },
+          {
+            "id": "v.arbeiten",
+            "de": "arbeiten",
+            "pos": "verb",
+            "pronunciation": "[árbaiten]",
+            "pt": "trabalhar",
+            "lessons": [
+              "l13"
+            ]
+          },
+          {
+            "id": "v.einkaufen",
+            "de": "einkaufen",
+            "pos": "verb",
+            "pronunciation": "[áin-kaufen]",
+            "pt": "fazer compras",
+            "lessons": [
+              "l13"
+            ]
+          },
+          {
+            "id": "v.anrufen",
+            "de": "anrufen",
+            "pos": "verb",
+            "pronunciation": "[án-rufen]",
+            "pt": "telefonar (para alguém)",
+            "lessons": [
+              "l13"
+            ]
+          },
+          {
+            "id": "v.abholen",
+            "de": "abholen",
+            "pos": "verb",
+            "pronunciation": "[áp-holen]",
+            "pt": "buscar (alguém)",
+            "lessons": [
+              "l13"
+            ]
+          },
+          {
+            "id": "v.fernsehen",
+            "de": "fernsehen",
+            "pos": "verb",
+            "pronunciation": "[férn-zêen]",
+            "pt": "ver televisão",
+            "lessons": [
+              "l13"
+            ]
+          },
+          {
+            "id": "v.schlafen",
+            "de": "schlafen",
+            "pos": "verb",
+            "pronunciation": "[chláfen]",
+            "pt": "dormir",
+            "lessons": [
+              "l13"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "termine",
+        "kind": "entries",
+        "title": "Termine",
+        "entries": [
+          {
+            "id": "v.termin",
+            "de": "Termin",
+            "article": "der",
+            "plural": "Termine",
+            "pos": "noun",
+            "pronunciation": "[termín]",
+            "pt": "compromisso, horário marcado",
+            "lessons": [
+              "l13"
+            ]
+          },
+          {
+            "id": "v.kalender",
+            "de": "Kalender",
+            "article": "der",
+            "plural": "Kalender",
+            "pos": "noun",
+            "pronunciation": "[kalénder]",
+            "pt": "calendário, agenda",
+            "lessons": [
+              "l13"
+            ]
+          },
+          {
+            "id": "v.kino",
+            "de": "Kino",
+            "article": "das",
+            "plural": "Kinos",
+            "pos": "noun",
+            "pronunciation": "[kíno]",
+            "pt": "cinema",
+            "lessons": [
+              "l13"
+            ]
+          },
+          {
+            "id": "v.film",
+            "de": "Film",
+            "article": "der",
+            "plural": "Filme",
+            "pos": "noun",
+            "pronunciation": "[film]",
+            "pt": "filme",
+            "lessons": [
+              "l13"
+            ]
+          },
+          {
+            "id": "v.kurs",
+            "de": "Kurs",
+            "article": "der",
+            "plural": "Kurse",
+            "pos": "noun",
+            "pronunciation": "[kurs]",
+            "pt": "curso",
+            "lessons": [
+              "l13"
+            ]
+          },
+          {
+            "id": "v.zeit",
+            "de": "Zeit",
+            "article": "die",
+            "plural": "Zeiten",
+            "pos": "noun",
+            "pronunciation": "[tsait]",
+            "pt": "tempo",
+            "lessons": [
+              "l13"
+            ]
+          },
+          {
+            "id": "v.absagen",
+            "de": "absagen",
+            "pos": "verb",
+            "pronunciation": "[áp-zaguen]",
+            "pt": "desmarcar, cancelar",
+            "lessons": [
+              "l13"
+            ]
+          },
+          {
+            "id": "v.verschieben",
+            "de": "verschieben",
+            "pos": "verb",
+            "pronunciation": "[fer-chíben]",
+            "pt": "adiar, remarcar",
+            "lessons": [
+              "l13"
+            ]
+          },
+          {
+            "id": "v.krank",
+            "de": "krank",
+            "pos": "adj",
+            "pronunciation": "[krank]",
+            "pt": "doente",
+            "lessons": [
+              "l13"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "verabreden",
+        "kind": "entries",
+        "title": "Marcar e desmarcar",
+        "entries": [
+          {
+            "id": "v.hast-du-zeit",
+            "de": "Hast du Zeit?",
+            "pos": "phrase",
+            "pt": "Você tem tempo? / Está livre?",
+            "lessons": [
+              "l13"
+            ]
+          },
+          {
+            "id": "v.wann-hast-du-zeit",
+            "de": "Wann hast du Zeit?",
+            "pos": "phrase",
+            "pt": "Quando você está livre?",
+            "lessons": [
+              "l13"
+            ]
+          },
+          {
+            "id": "v.passt-dir",
+            "de": "Passt dir Sonntag?",
+            "pos": "phrase",
+            "pt": "Domingo serve para você?",
+            "lessons": [
+              "l13"
+            ]
+          },
+          {
+            "id": "v.das-passt-gut",
+            "de": "Das passt gut.",
+            "pos": "phrase",
+            "pt": "Assim fica bom.",
+            "lessons": [
+              "l13"
+            ]
+          },
+          {
+            "id": "v.leider-kann-ich-nicht",
+            "de": "Leider kann ich nicht.",
+            "pos": "phrase",
+            "pt": "Infelizmente não posso.",
+            "lessons": [
+              "l13"
+            ]
+          },
+          {
+            "id": "v.es-tut-mir-leid",
+            "de": "Es tut mir leid.",
+            "pos": "phrase",
+            "pt": "Sinto muito.",
+            "lessons": [
+              "l13"
+            ]
+          },
+          {
+            "id": "v.gute-idee",
+            "de": "Gute Idee!",
+            "pos": "phrase",
+            "pt": "Boa ideia!",
+            "lessons": [
+              "l13"
+            ]
+          },
+          {
+            "id": "v.gute-besserung",
+            "de": "Gute Besserung!",
+            "pos": "phrase",
+            "pt": "Melhoras!",
+            "lessons": [
+              "l13"
+            ]
+          },
+          {
+            "id": "v.leider",
+            "de": "leider",
+            "pos": "adv",
+            "pt": "infelizmente",
+            "lessons": [
+              "l13"
+            ]
+          },
+          {
+            "id": "v.spaet",
+            "de": "spät",
+            "pos": "adv",
+            "pronunciation": "[chpêt]",
+            "pt": "tarde",
+            "lessons": [
+              "l13"
+            ]
+          },
+          {
+            "id": "v.frueh",
+            "de": "früh",
+            "pos": "adv",
+            "pronunciation": "[frü]",
+            "pt": "cedo",
+            "lessons": [
+              "l13"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "sons",
+        "kind": "sounds",
+        "title": "Sons novos desta lição",
+        "sounds": [
+          {
+            "letters": "au",
+            "text": "aufstehen: o \"au\" de \"aula\""
+          },
+          {
+            "letters": "st",
+            "text": "aufstehen: no começo da parte, soa \"cht\""
+          },
+          {
+            "letters": "v",
+            "text": "verschieben: soa \"f\""
+          }
+        ],
+        "entries": []
+      }
+    ]
+  },
+  "grammar": {
+    "intro": "Três novidades: verbos que se partem em dois, o verbo können e o intervalo von ... bis.",
+    "sections": [
+      {
+        "id": "separaveis",
+        "title": "Verbos separáveis",
+        "blocks": [
+          {
+            "type": "text",
+            "rich": "Muitos verbos têm um **prefixo que se solta** e vai para o **fim da frase**: aufstehen → Ich **stehe** um sieben Uhr **auf**."
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Infinitivo",
+              "Frase",
+              "Português"
+            ],
+            "rows": [
+              [
+                "**auf**stehen",
+                "Ich stehe um sieben **auf**.",
+                "Eu levanto às sete."
+              ],
+              [
+                "**an**fangen",
+                "Der Film fängt um acht **an**.",
+                "O filme começa às oito."
+              ],
+              [
+                "**an**rufen",
+                "Ich rufe dich **an**.",
+                "Eu te ligo."
+              ],
+              [
+                "**ein**kaufen",
+                "Er kauft am Nachmittag **ein**.",
+                "Ele faz compras à tarde."
+              ],
+              [
+                "**ab**holen",
+                "Ich hole dich **ab**.",
+                "Eu te busco."
+              ],
+              [
+                "**fern**sehen",
+                "Wir sehen am Abend **fern**.",
+                "Nós vemos TV à noite."
+              ]
+            ],
+            "germanColumns": [
+              0,
+              1
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "important",
+            "paragraphs": [
+              "Com um **modal** o verbo volta a ficar inteiro, no fim: Ich muss um sieben **aufstehen**. Kannst du mich **abholen**?"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "koennen",
+        "title": "können: poder, conseguir, saber fazer",
+        "blocks": [
+          {
+            "type": "table",
+            "columns": [
+              "Pessoa",
+              "können",
+              "Exemplo"
+            ],
+            "rows": [
+              [
+                "ich",
+                "[[kann]]",
+                "Ich kann heute kommen."
+              ],
+              [
+                "du",
+                "[[kannst]]",
+                "Kannst du am Samstag?"
+              ],
+              [
+                "er · sie · es",
+                "[[kann]]",
+                "Er kann gut kochen."
+              ],
+              [
+                "wir",
+                "können",
+                "Wir können ins Kino gehen."
+              ],
+              [
+                "ihr",
+                "könnt",
+                "Könnt ihr morgen?"
+              ],
+              [
+                "sie · Sie",
+                "können",
+                "Können Sie das wiederholen?"
+              ]
+            ],
+            "germanColumns": [
+              1,
+              2
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "important",
+            "paragraphs": [
+              "Como mögen e möchten: **ich e er iguais, sem -t**, e o segundo verbo vai para o **fim**, no infinitivo."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "von-bis",
+        "title": "von ... bis: de ... até",
+        "blocks": [
+          {
+            "type": "table",
+            "columns": [
+              "Alemão",
+              "Português"
+            ],
+            "rows": [
+              [
+                "von neun **bis** zwölf Uhr",
+                "das nove ao meio-dia"
+              ],
+              [
+                "**von** Montag **bis** Freitag",
+                "de segunda a sexta"
+              ],
+              [
+                "**um** acht Uhr",
+                "às oito"
+              ],
+              [
+                "**am** Samstag",
+                "no sábado"
+              ],
+              [
+                "**um** halb acht",
+                "às sete e meia"
+              ]
+            ],
+            "germanColumns": [
+              0
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "tip",
+            "paragraphs": [
+              "**halb acht é 7h30**, não 8h30: é meia hora *para* as oito."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "verbs": {
+    "intro": "Um verbo modal e três separáveis. Nos separáveis, o prefixo aparece no fim.",
+    "tables": [
+      {
+        "id": "l13.k.koennen",
+        "infinitive": "können",
+        "pt": "poder, conseguir",
+        "kind": "modal",
+        "participle": "gekonnt",
+        "auxiliary": "haben",
+        "note": "Modal: **ich e er** iguais, sem -t. O outro verbo vai para o fim.",
+        "tenses": [
+          {
+            "id": "praesens",
+            "label": "Präsens",
+            "forms": [
+              "[[kann]]",
+              "[[kannst]]",
+              "[[kann]]",
+              "können",
+              "könnt",
+              "können"
+            ]
+          }
+        ],
+        "examples": [
+          {
+            "de": "Ich kann heute nicht.",
+            "pt": "Hoje eu não posso."
+          },
+          {
+            "de": "Wir können morgen anfangen.",
+            "pt": "Podemos começar amanhã."
+          }
+        ],
+        "tags": [
+          "koennen"
+        ]
+      },
+      {
+        "id": "l13.k.aufstehen",
+        "infinitive": "aufstehen",
+        "pt": "levantar-se",
+        "kind": "separable",
+        "participle": "aufgestanden",
+        "auxiliary": "sein",
+        "note": "O prefixo **auf** vai para o fim da frase.",
+        "tenses": [
+          {
+            "id": "praesens",
+            "label": "Präsens",
+            "forms": [
+              "stehe [[auf]]",
+              "stehst [[auf]]",
+              "steht [[auf]]",
+              "stehen [[auf]]",
+              "steht [[auf]]",
+              "stehen [[auf]]"
+            ]
+          }
+        ],
+        "examples": [
+          {
+            "de": "Wann stehst du auf?",
+            "pt": "Quando você levanta?"
+          }
+        ],
+        "tags": [
+          "aufstehen"
+        ]
+      },
+      {
+        "id": "l13.k.anfangen",
+        "infinitive": "anfangen",
+        "pt": "começar",
+        "kind": "separable",
+        "participle": "angefangen",
+        "auxiliary": "haben",
+        "note": "Separável e muda a vogal: du **fängst**, er **fängt**.",
+        "tenses": [
+          {
+            "id": "praesens",
+            "label": "Präsens",
+            "forms": [
+              "fange [[an]]",
+              "f[[ä]]ngst [[an]]",
+              "f[[ä]]ngt [[an]]",
+              "fangen [[an]]",
+              "fangt [[an]]",
+              "fangen [[an]]"
+            ]
+          }
+        ],
+        "examples": [
+          {
+            "de": "Der Kurs fängt um neun an.",
+            "pt": "O curso começa às nove."
+          }
+        ],
+        "tags": [
+          "anfangen"
+        ]
+      },
+      {
+        "id": "l13.k.anrufen",
+        "infinitive": "anrufen",
+        "pt": "telefonar",
+        "kind": "separable",
+        "participle": "angerufen",
+        "auxiliary": "haben",
+        "note": "Quem recebe a ligação vai no acusativo: Ich rufe **dich** an.",
+        "tenses": [
+          {
+            "id": "praesens",
+            "label": "Präsens",
+            "forms": [
+              "rufe [[an]]",
+              "rufst [[an]]",
+              "ruft [[an]]",
+              "rufen [[an]]",
+              "ruft [[an]]",
+              "rufen [[an]]"
+            ]
+          }
+        ],
+        "examples": [
+          {
+            "de": "Ich rufe dich morgen an.",
+            "pt": "Eu te ligo amanhã."
+          }
+        ],
+        "tags": [
+          "anrufen"
+        ]
+      }
+    ]
+  },
+  "practice": {
+    "sentences": [
+      {
+        "id": "l13.p01",
+        "de": "Ich stehe um sechs Uhr auf.",
+        "pt": "Eu levanto às seis horas.",
+        "gaps": [
+          "stehe",
+          "auf"
+        ],
+        "tags": [
+          "separaveis",
+          "aufstehen"
+        ]
+      },
+      {
+        "id": "l13.p02",
+        "de": "Wann stehst du auf?",
+        "pt": "Quando você levanta?",
+        "gaps": [
+          "stehst",
+          "auf"
+        ],
+        "tags": [
+          "separaveis",
+          "aufstehen"
+        ]
+      },
+      {
+        "id": "l13.p03",
+        "de": "Er ruft seine Mutter an.",
+        "pt": "Ele liga para a mãe dele.",
+        "gaps": [
+          "ruft",
+          "an"
+        ],
+        "tags": [
+          "separaveis",
+          "anrufen"
+        ]
+      },
+      {
+        "id": "l13.p04",
+        "de": "Wir sehen am Abend fern.",
+        "pt": "Nós vemos televisão à noite.",
+        "gaps": [
+          "sehen",
+          "fern"
+        ],
+        "tags": [
+          "separaveis"
+        ]
+      },
+      {
+        "id": "l13.p05",
+        "de": "Ich muss früh aufstehen.",
+        "pt": "Eu preciso levantar cedo.",
+        "gaps": [
+          "aufstehen"
+        ],
+        "tags": [
+          "separaveis",
+          "koennen"
+        ]
+      },
+      {
+        "id": "l13.p06",
+        "de": "Kannst du morgen kommen?",
+        "pt": "Você pode vir amanhã?",
+        "gaps": [
+          "Kannst",
+          "kommen"
+        ],
+        "tags": [
+          "koennen"
+        ]
+      },
+      {
+        "id": "l13.p07",
+        "de": "Ich kann heute nicht.",
+        "pt": "Hoje eu não posso.",
+        "gaps": [
+          "kann"
+        ],
+        "tags": [
+          "koennen",
+          "termin"
+        ]
+      },
+      {
+        "id": "l13.p08",
+        "de": "Wann hast du Zeit?",
+        "pt": "Quando você está livre?",
+        "gaps": [
+          "Wann",
+          "Zeit"
+        ],
+        "tags": [
+          "termin"
+        ]
+      },
+      {
+        "id": "l13.p09",
+        "de": "Ich arbeite von Montag bis Freitag.",
+        "pt": "Eu trabalho de segunda a sexta.",
+        "gaps": [
+          "von",
+          "bis"
+        ],
+        "tags": [
+          "von-bis"
+        ]
+      },
+      {
+        "id": "l13.p10",
+        "de": "Das passt gut.",
+        "pt": "Assim fica bom.",
+        "gaps": [
+          "passt"
+        ],
+        "tags": [
+          "termin"
+        ]
+      },
+      {
+        "id": "l13.p11",
+        "de": "Ich muss den Termin absagen.",
+        "pt": "Eu preciso desmarcar o compromisso.",
+        "gaps": [
+          "Termin",
+          "absagen"
+        ],
+        "tags": [
+          "termin"
+        ]
+      },
+      {
+        "id": "l13.p12",
+        "de": "Wir fangen um zehn Uhr an.",
+        "pt": "Nós começamos às dez horas.",
+        "gaps": [
+          "fangen",
+          "an"
+        ],
+        "tags": [
+          "separaveis",
+          "anfangen"
+        ]
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "l13.A",
+      "letter": "A",
+      "title": "Trennbare Verben",
+      "instruction": "Complete com o prefixo",
+      "kind": "fill",
+      "tags": [
+        "separaveis"
+      ],
+      "items": [
+        {
+          "id": "l13.A.1",
+          "prompt": "Ich stehe um sieben Uhr ___. (aufstehen)",
+          "answers": [
+            [
+              "auf"
+            ]
+          ]
+        },
+        {
+          "id": "l13.A.2",
+          "prompt": "Der Film fängt um acht ___. (anfangen)",
+          "answers": [
+            [
+              "an"
+            ]
+          ]
+        },
+        {
+          "id": "l13.A.3",
+          "prompt": "Er kauft am Samstag ___. (einkaufen)",
+          "answers": [
+            [
+              "ein"
+            ]
+          ]
+        },
+        {
+          "id": "l13.A.4",
+          "prompt": "Ich hole dich um halb acht ___. (abholen)",
+          "answers": [
+            [
+              "ab"
+            ]
+          ]
+        },
+        {
+          "id": "l13.A.5",
+          "prompt": "Wir sehen am Abend ___. (fernsehen)",
+          "answers": [
+            [
+              "fern"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l13.B",
+      "letter": "B",
+      "title": "können",
+      "instruction": "Conjugue",
+      "kind": "fill",
+      "tags": [
+        "koennen"
+      ],
+      "items": [
+        {
+          "id": "l13.B.1",
+          "prompt": "Ich ___ heute nicht kommen.",
+          "answers": [
+            [
+              "kann"
+            ]
+          ]
+        },
+        {
+          "id": "l13.B.2",
+          "prompt": "___ du am Samstag?",
+          "answers": [
+            [
+              "Kannst"
+            ]
+          ]
+        },
+        {
+          "id": "l13.B.3",
+          "prompt": "Anna ___ am Freitag nicht.",
+          "answers": [
+            [
+              "kann"
+            ]
+          ]
+        },
+        {
+          "id": "l13.B.4",
+          "prompt": "Wir ___ ins Kino gehen.",
+          "answers": [
+            [
+              "können"
+            ]
+          ]
+        },
+        {
+          "id": "l13.B.5",
+          "prompt": "___ ihr morgen?",
+          "answers": [
+            [
+              "Könnt"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l13.C",
+      "letter": "C",
+      "title": "am, um, von, bis",
+      "instruction": "Complete",
+      "kind": "fill",
+      "tags": [
+        "von-bis",
+        "am-im-um"
+      ],
+      "items": [
+        {
+          "id": "l13.C.1",
+          "prompt": "___ Freitag habe ich keine Zeit.",
+          "answers": [
+            [
+              "Am"
+            ]
+          ]
+        },
+        {
+          "id": "l13.C.2",
+          "prompt": "Der Kurs fängt ___ neun Uhr an.",
+          "answers": [
+            [
+              "um"
+            ]
+          ]
+        },
+        {
+          "id": "l13.C.3",
+          "prompt": "Ich arbeite von Montag ___ Freitag.",
+          "answers": [
+            [
+              "bis"
+            ]
+          ]
+        },
+        {
+          "id": "l13.C.4",
+          "prompt": "Er lernt ___ neun bis zwölf Uhr.",
+          "answers": [
+            [
+              "von"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l13.D",
+      "letter": "D",
+      "title": "Richtig / falsch",
+      "instruction": "Sobre o texto",
+      "kind": "truefalse",
+      "tags": [],
+      "items": [
+        {
+          "id": "l13.D.1",
+          "prompt": "Paul steht um sieben Uhr auf.",
+          "answers": [
+            [
+              "R"
+            ]
+          ],
+          "ref": "l13.s01"
+        },
+        {
+          "id": "l13.D.2",
+          "prompt": "Anna hat am Freitag Zeit.",
+          "answers": [
+            [
+              "F"
+            ]
+          ],
+          "ref": "l13.s08"
+        },
+        {
+          "id": "l13.D.3",
+          "prompt": "Der Film fängt um acht Uhr an.",
+          "answers": [
+            [
+              "R"
+            ]
+          ],
+          "ref": "l13.s14"
+        },
+        {
+          "id": "l13.D.4",
+          "prompt": "Anna holt Paul ab.",
+          "answers": [
+            [
+              "F"
+            ]
+          ],
+          "ref": "l13.s16"
+        },
+        {
+          "id": "l13.D.5",
+          "prompt": "Am Samstag ist Anna krank.",
+          "answers": [
+            [
+              "R"
+            ]
+          ],
+          "ref": "l13.s20"
+        }
+      ]
+    },
+    {
+      "id": "l13.E",
+      "letter": "E",
+      "title": "Übersetzen",
+      "instruction": "Escreva em alemão",
+      "kind": "translate",
+      "tags": [
+        "termin",
+        "separaveis",
+        "koennen"
+      ],
+      "items": [
+        {
+          "id": "l13.E.1",
+          "prompt": "Você tem tempo no sábado?",
+          "answers": [
+            [
+              "Hast du am Samstag Zeit?",
+              "Hast du Samstag Zeit?"
+            ]
+          ]
+        },
+        {
+          "id": "l13.E.2",
+          "prompt": "Eu levanto às sete horas.",
+          "answers": [
+            [
+              "Ich stehe um sieben Uhr auf.",
+              "Um sieben Uhr stehe ich auf."
+            ]
+          ]
+        },
+        {
+          "id": "l13.E.3",
+          "prompt": "Eu te ligo.",
+          "answers": [
+            [
+              "Ich rufe dich an."
+            ]
+          ]
+        },
+        {
+          "id": "l13.E.4",
+          "prompt": "Infelizmente não posso.",
+          "answers": [
+            [
+              "Leider kann ich nicht.",
+              "Ich kann leider nicht."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l13.F",
+      "letter": "F",
+      "title": "Und du?",
+      "instruction": "Responda em alemão",
+      "kind": "open",
+      "tags": [],
+      "items": [
+        {
+          "id": "l13.F.1",
+          "prompt": "Wann stehst du auf?",
+          "answers": []
+        },
+        {
+          "id": "l13.F.2",
+          "prompt": "Was kannst du gut?",
+          "answers": []
+        },
+        {
+          "id": "l13.F.3",
+          "prompt": "Wann hast du Zeit?",
+          "answers": []
+        }
+      ]
+    }
+  ]
+}
