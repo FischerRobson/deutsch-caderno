@@ -17,7 +17,9 @@ const TOOLS = [
   { to: '/uebersetzer', label: 'Übersetzer', hint: 'Tradução livre' },
 ]
 
-export function Sidebar({ onNavigate, auth }: { onNavigate: () => void; auth: AuthState }) {
+const ADMIN_TOOL = { to: '/config', label: 'Configurações', hint: 'Usuários, métricas e custos' }
+
+export function Sidebar({ onNavigate, auth, admin }: { onNavigate: () => void; auth: AuthState; admin: boolean }) {
   const location = useLocation()
   const active = /^\/lessons\/(\d+)/.exec(location.pathname)?.[1]
   const { progression } = useProgression()
@@ -77,7 +79,7 @@ export function Sidebar({ onNavigate, auth }: { onNavigate: () => void; auth: Au
       </ul>
 
       <ul className="tool-list">
-        {TOOLS.map(tool => (
+        {(admin ? [...TOOLS, ADMIN_TOOL] : TOOLS).map(tool => (
           <li key={tool.to}>
             <NavLink to={tool.to} className="lesson-link" onClick={onNavigate}>
               <span className="lesson-number">·</span>

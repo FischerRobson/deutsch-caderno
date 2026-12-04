@@ -34,7 +34,9 @@ import software.amazon.awscdk.services.cloudfront.origins.S3BucketOrigin;
 import software.amazon.awscdk.services.cognito.AccountRecovery;
 import software.amazon.awscdk.services.cognito.AuthFlow;
 import software.amazon.awscdk.services.cognito.CfnManagedLoginBranding;
+import software.amazon.awscdk.services.cognito.CfnUserPoolGroup;
 import software.amazon.awscdk.services.cognito.CfnUserPoolUser;
+import software.amazon.awscdk.services.cognito.CfnUserPoolUserToGroupAttachment;
 import software.amazon.awscdk.services.cognito.CognitoDomainOptions;
 import software.amazon.awscdk.services.cognito.FeaturePlan;
 import software.amazon.awscdk.services.cognito.ManagedLoginVersion;
@@ -164,6 +166,17 @@ public class DeutschStack extends Stack {
                 .actions(List.of("translate:TranslateText"))
                 .resources(List.of("*"))
                 .build());
+        // Admin area: manage the pool's users, read this app's metrics and the account's costs.
+        function.addToRolePolicy(PolicyStatement.Builder.create()
+                .actions(List.of(
+                        "cognito-idp:ListUsers", "cognito-idp:ListUsersInGroup", "cognito-idp:AdminCreateUser",
+                        "cognito-idp:AdminEnableUser", "cognito-idp:AdminDisableUser", "cognito-idp:AdminDeleteUser"))
+                .resources(List.of(userPool.getUserPoolArn()))
+                .build());
+        function.addToRolePolicy(PolicyStatement.Builder.create()
+                .actions(List.of("cloudwatch:GetMetricData", "ce:GetCostAndUsage"))
+                .resources(List.of("*"))
+                .build());
         Alias live = Alias.Builder.create(this, "Live").aliasName("live").version(function.getCurrentVersion()).build();
 
         HttpApi api = HttpApi.Builder.create(this, "HttpApi")
@@ -242,6 +255,7 @@ public class DeutschStack extends Stack {
         function.addEnvironment("QUARKUS_OIDC_TENANT_ENABLED", "true");
         function.addEnvironment("QUARKUS_OIDC_AUTH_SERVER_URL", issuer);
         function.addEnvironment("DEUTSCH_COGNITO_CLIENT_ID", client.getUserPoolClientId());
+        function.addEnvironment("DEUTSCH_USER_POOL_ID", userPool.getUserPoolId());
 
         HttpLambdaIntegration integration = new HttpLambdaIntegration("ApiIntegration", live);
         HttpJwtAuthorizer authorizer = HttpJwtAuthorizer.Builder.create("Cognito", issuer)
@@ -260,8 +274,15 @@ public class DeutschStack extends Stack {
                 .authorizer(authorizer)
                 .build());
 
+        // Members of this group see the admin area (Configurações). The token carries it in cognito:groups.
+        CfnUserPoolGroup adminGroup = CfnUserPoolGroup.Builder.create(this, "AdminGroup")
+                .userPoolId(userPool.getUserPoolId())
+                .groupName("admin")
+                .description("Admin area: users, metrics and costs")
+                .build();
+
         if (ownerEmail != null) {
-            CfnUserPoolUser.Builder.create(this, "Owner")
+            CfnUserPoolUser owner = CfnUserPoolUser.Builder.create(this, "Owner")
                     .userPoolId(userPool.getUserPoolId())
                     .username(ownerEmail)
                     .desiredDeliveryMediums(List.of("EMAIL"))
@@ -269,6 +290,12 @@ public class DeutschStack extends Stack {
                             CfnUserPoolUser.AttributeTypeProperty.builder().name("email").value(ownerEmail).build(),
                             CfnUserPoolUser.AttributeTypeProperty.builder().name("email_verified").value("true").build()))
                     .build();
+            CfnUserPoolUserToGroupAttachment ownerIsAdmin = CfnUserPoolUserToGroupAttachment.Builder.create(this, "OwnerIsAdmin")
+                    .userPoolId(userPool.getUserPoolId())
+                    .groupName(adminGroup.getGroupName())
+                    .username(ownerEmail)
+                    .build();
+            ownerIsAdmin.getNode().addDependency(owner, adminGroup);
         }
 
         BucketDeployment.Builder.create(this, "SiteAssets")

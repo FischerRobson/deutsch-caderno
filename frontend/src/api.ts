@@ -105,6 +105,33 @@ export type TranslationResult = {
   translation: string
 }
 
+export type Me = { userId: string; admin: boolean }
+
+/** Cognito status: FORCE_CHANGE_PASSWORD until the first sign-in, then CONFIRMED. LOCAL when running without Cognito. */
+export type AdminUser = {
+  username: string
+  userId: string | null
+  email: string | null
+  status: string
+  enabled: boolean
+  admin: boolean
+  you: boolean
+  created: string | null
+  firstSeen: string | null
+  lastSeen: string | null
+  attempts: number
+  cards: number
+  reviews: number
+  translations: number
+}
+
+export type MetricValue = { id: string; label: string; value: number; unit: 'count' | 'ms' | 'units' }
+
+export type CostReport = {
+  months: { month: string; total: number; currency: string; estimated: boolean; services: { service: string; amount: number }[] }[]
+  fetchedAt: string
+}
+
 export class ApiError extends Error {
   constructor(
     readonly status: number,
@@ -150,6 +177,17 @@ export const api = {
     request<StoredCard>(`/api/cards/${encodeURIComponent(cardId)}`, { method: 'PUT', body: JSON.stringify(review) }),
   resetCard: (cardId: string) => request<void>(`/api/cards/${encodeURIComponent(cardId)}`, { method: 'DELETE' }),
   timeline: (scope?: string) => request<TimelinePoint[]>(`/api/progress/timeline${query({ scope })}`),
+  me: () => request<Me>('/api/me'),
+  admin: {
+    users: () => request<AdminUser[]>('/api/admin/users'),
+    invite: (email: string) => request<AdminUser>('/api/admin/users', { method: 'POST', body: JSON.stringify({ email }) }),
+    resend: (username: string) => request<void>(`/api/admin/users/${encodeURIComponent(username)}/resend`, { method: 'POST' }),
+    setEnabled: (username: string, enabled: boolean) =>
+      request<void>(`/api/admin/users/${encodeURIComponent(username)}/${enabled ? 'enable' : 'disable'}`, { method: 'POST' }),
+    remove: (username: string) => request<void>(`/api/admin/users/${encodeURIComponent(username)}`, { method: 'DELETE' }),
+    metrics: (days: number) => request<MetricValue[]>(`/api/admin/metrics${query({ days })}`),
+    costs: (refresh = false) => request<CostReport>(`/api/admin/costs${query({ refresh: refresh ? 'true' : undefined })}`),
+  },
   translate: (text: string, from: Language, to: Language) =>
     request<TranslationResult>('/api/translate', { method: 'POST', body: JSON.stringify({ text, from, to }) }),
 }

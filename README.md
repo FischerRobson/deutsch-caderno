@@ -70,6 +70,10 @@ Browser ── React + Vite (frontend/) ── /api/* ──► Quarkus (backend
   answers listed apart, the three worst above 20 % suggested first. Each tag links to its rule, to the Treino with
   only that tag (`/treino?tema=<tag>`) and to its open mistakes.
 - The home page shows flashcards due today and open mistakes.
+- Configurações (`/config`, admin only): users (invite by email, resend the invite, disable, enable, delete, last
+  access and how much each one studied), usage (CloudWatch metrics of the API function and the table over 24 h, 7 or
+  30 days) and costs (the AWS account's cost per service this month and last month, from Cost Explorer). The menu entry
+  only shows for admins; the API checks it again on every call.
 - Zahlen-Trainer: endless numbers from 0 to 1.000.000 (digits to words, words to digits, listening), with the
   lesson 1 rules, plus a years mode (`neunzehnhundert…`).
 - Audio uses the browser German voice (Web Speech API).
@@ -82,6 +86,7 @@ Every endpoint except `/api/version` belongs to the signed-in user. Locally `deu
 | Endpoint | Description |
 |---|---|
 | `GET /api/version` | Live version, the same as `pom.xml` |
+| `GET /api/me` | The user id and whether the user is an admin; records the access |
 | `POST /api/attempts` | Saves an attempt (scope `lesson:l01`, `numbers`, …) and updates tag stats and mistakes |
 | `GET /api/attempts?scope=&limit=` | Attempt summaries, newest first |
 | `GET /api/attempts/{id}` | One attempt with every answer |
@@ -92,6 +97,16 @@ Every endpoint except `/api/version` belongs to the signed-in user. Locally `deu
 | `GET /api/cards` | Flashcard states (FSRS), earliest due first |
 | `PUT /api/cards/{cardId}` | Saves one review: the new FSRS state and the rating; appends to the review log |
 | `DELETE /api/cards/{cardId}` | Forgets a card (it becomes new again); the log stays |
+| `GET /api/admin/users` | Admin: every user with status, last access and counts (attempts, cards, reviews, translations) |
+| `POST /api/admin/users` | Admin: `{ email }` creates the user; Cognito emails the invite with a temporary password (7 days) |
+| `POST /api/admin/users/{username}/resend` | Admin: sends the invite again (only before the first sign-in) |
+| `POST /api/admin/users/{username}/disable`, `/enable`, `DELETE /api/admin/users/{username}` | Admin: not allowed on admins; deleting removes the login, the study data stays |
+| `GET /api/admin/metrics?days=1\|7\|30` | Admin: Lambda invocations, errors, throttles, duration and DynamoDB capacity |
+| `GET /api/admin/costs?refresh=` | Admin: account cost per service and month, cached 6 hours (each Cost Explorer call costs US$ 0.01) |
+
+Admin endpoints answer 403 to anyone outside the Cognito group `admin`. Locally (`deutsch.auth.open`) the local user
+is admin in dev mode (`deutsch.auth.local-admin`); user management answers 503 there because there is no user pool, and
+the list shows the users that used the local API.
 
 ### DynamoDB (single table)
 
@@ -103,6 +118,8 @@ Every endpoint except `/api/version` belongs to the signed-in user. Locally `deu
 | Mistake | `USER#{sub}` | `MISTAKE#{itemId}` | last answer, count, tags |
 | Card | `USER#{sub}` | `CARD#{cardId}` | FSRS state (`due`, `stability`, `difficulty`, …) and `firstReview` |
 | Review | `USER#{sub}` | `REVIEW#{time}#{cardId}` | rating and the state after it; written with the card in one transaction |
+| Activity | `ACTIVITY` | `{sub}` | `firstSeen`, `lastSeen` (written at most every 5 minutes per Lambda instance), `translations` |
+| Cost cache | `ADMIN` | `COSTS` | last Cost Explorer answer as JSON and `fetchedAt` |
 
 Number trainer answers feed tag stats but not the mistake list.
 
@@ -129,9 +146,12 @@ Browser ──HTTPS──► CloudFront ──┬── /*      ──► S3 (si
 
 - **Infrastructure as code**: CDK in Java (`infra/`), stacks `deutsch-caderno` (app) and `deutsch-github` (GitHub
   Actions role). Region `us-east-1`.
-- **Login**: Cognito user pool with no sign-up; only the owner user exists. Email and password on the Cognito managed
+- **Login**: Cognito user pool with no sign-up: the admin invites each user from Configurações. Email and password on the Cognito managed
   login page (authorization code + PKCE), optional TOTP MFA, refresh token valid for 180 days. The first deploy emails
   a temporary password to `OWNER_EMAIL`.
+- **Admin**: the Cognito group `admin`, with the `OWNER_EMAIL` user in it, both from CDK. Cognito puts the groups in
+  the access token (`cognito:groups`) and the API maps them to roles. The Lambda may list, create, enable, disable and
+  delete users of this pool only, and read CloudWatch metrics and Cost Explorer.
 - **API protection**: the HTTP API checks the Cognito access token before invoking the Lambda; the API validates it
   again with `quarkus-oidc` (signature, `token_use=access`, `client_id`) and uses `sub` as the user id.
   Only `/api/version` is public. The stage is throttled to 20 requests per second.
@@ -189,6 +209,12 @@ When the PDF changes:
 `npm run build` runs the content check first.
 
 ## Patch notes
+
+### 0.5.0
+
+- User levels: the owner is admin, everyone else is a normal user.
+- Configurações (admin only): invite users by email, resend invites, disable or delete them, see who signed in and how
+  much each one studied, the app's metrics and the AWS account's costs.
 
 ### 0.4.0
 

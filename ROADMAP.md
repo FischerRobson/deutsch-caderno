@@ -38,6 +38,12 @@
 - Exercises drawn in the notebook (colour swatches, clocks, the floor plan, the colouring task) use the Portuguese
   word or the time as the prompt.
 
+### Phase 4: users and admin area (v0.5.0)
+
+- User levels from the Cognito group `admin` (the owner, from CDK); everyone else is a normal user.
+- Configurações (`/config`): invite users by email, resend invites, disable or delete them, last access and study
+  counts per user, CloudWatch metrics of the API and the table, the account's costs from Cost Explorer.
+
 ## Next
 
 ### Phase 3: full notebook and study modes
@@ -52,6 +58,9 @@
 7. ~~My mistakes~~ (v0.4.0).
 
 ### Later
+
+- **Costs of this app only**: activate a cost allocation tag (`project=deutsch-caderno`, already on the resources) in
+  Billing and filter Cost Explorer by it, instead of showing the whole account.
 
 - **Free translation feedback** with Claude on Amazon Bedrock: `POST /api/feedback/translation` corrects a free
   translation and explains the mistakes. Also covers the `open` and `translate` exercises.

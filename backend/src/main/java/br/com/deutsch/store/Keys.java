@@ -14,6 +14,11 @@ public final class Keys {
     public static final String CARD = "CARD#";
     public static final String REVIEW = "REVIEW#";
 
+    /** Partition with one item per user ({@code sk} = sub): first and last time seen. */
+    public static final String ACTIVITY = "ACTIVITY";
+    /** Partition for the admin area's caches (costs). */
+    public static final String ADMIN = "ADMIN";
+
     private Keys() {
     }
 

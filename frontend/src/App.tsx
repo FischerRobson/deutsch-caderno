@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react'
 import { Navigate, Route, Routes, useLocation } from 'react-router'
+import { api } from './api'
 import { startAuth, type AuthState } from './auth'
 import { BottomNav } from './components/BottomNav'
 import { LoginScreen } from './components/LoginScreen'
@@ -7,6 +8,7 @@ import { Sidebar } from './components/Sidebar'
 import { ProgressionProvider } from './components/ProgressionContext'
 import { MissingVoiceNotice } from './components/VoiceSettings'
 import { lessonByNumber } from './content'
+import { AdminPage } from './pages/AdminPage'
 import { HomePage } from './pages/HomePage'
 import { LessonPage } from './pages/LessonPage'
 import { FlashcardsPage } from './pages/FlashcardsPage'
@@ -53,18 +55,27 @@ function topbarTitle(pathname: string): string {
   if (pathname.startsWith('/pontos-fracos')) return 'Pontos fracos'
   if (pathname.startsWith('/uebersetzer')) return 'Übersetzer'
   if (pathname.startsWith('/como-estudar')) return 'Como estudar'
+  if (pathname.startsWith('/config')) return 'Configurações'
   return 'Deutsch'
 }
 
 export function App() {
   const [auth, setAuth] = useState<AuthState | null>(null)
   const [menuOpen, setMenuOpen] = useState(false)
+  /** null while unknown: the admin route waits instead of redirecting. */
+  const [admin, setAdmin] = useState<boolean | null>(null)
   const location = useLocation()
   useHashScroll()
 
   useEffect(() => {
     startAuth().then(setAuth)
   }, [])
+
+  const signedIn = Boolean(auth && (!auth.enabled || auth.signedIn))
+  useEffect(() => {
+    if (!signedIn) return
+    api.me().then(me => setAdmin(me.admin), () => setAdmin(false))
+  }, [signedIn])
 
   useEffect(() => {
     setMenuOpen(false)
@@ -81,7 +92,7 @@ export function App() {
         <span className="topbar-title">{topbarTitle(location.pathname)}</span>
       </header>
       <aside className="sidebar">
-        <Sidebar onNavigate={() => setMenuOpen(false)} auth={auth} />
+        <Sidebar onNavigate={() => setMenuOpen(false)} auth={auth} admin={admin === true} />
       </aside>
       <div className="scrim" onClick={() => setMenuOpen(false)} />
       <main className="main">
@@ -98,6 +109,10 @@ export function App() {
           <Route path="/erros" element={<MistakesPage />} />
           <Route path="/pontos-fracos" element={<WeakSpotsPage />} />
           <Route path="/uebersetzer" element={<TranslatePage />} />
+          <Route
+            path="/config"
+            element={admin === null ? <p className="page muted">Carregando…</p> : admin ? <AdminPage /> : <Navigate to="/" replace />}
+          />
           <Route path="*" element={<Navigate to="/" replace />} />
         </Routes>
       </main>
