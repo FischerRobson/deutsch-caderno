@@ -34,6 +34,7 @@ import software.amazon.awscdk.services.cloudfront.origins.S3BucketOrigin;
 import software.amazon.awscdk.services.cognito.AccountRecovery;
 import software.amazon.awscdk.services.cognito.AuthFlow;
 import software.amazon.awscdk.services.cognito.CfnManagedLoginBranding;
+import software.amazon.awscdk.services.cognito.CfnUserPool;
 import software.amazon.awscdk.services.cognito.CfnUserPoolGroup;
 import software.amazon.awscdk.services.cognito.CfnUserPoolUser;
 import software.amazon.awscdk.services.cognito.CfnUserPoolUserToGroupAttachment;
@@ -74,10 +75,15 @@ import software.amazon.awscdk.services.s3.deployment.CacheControl;
 import software.amazon.awscdk.services.s3.deployment.Source;
 import software.constructs.Construct;
 
+import java.io.IOException;
+import java.io.InputStream;
+import java.io.UncheckedIOException;
+import java.nio.charset.StandardCharsets;
 import java.nio.file.Files;
 import java.nio.file.Path;
 import java.util.List;
 import java.util.Map;
+import java.util.Objects;
 
 public class DeutschStack extends Stack {
 
@@ -222,6 +228,12 @@ public class DeutschStack extends Stack {
 
         String siteUrl = "https://" + distribution.getDistributionDomainName();
 
+        // The invite email (new users and resends) links to the app. Set here because the URL only exists now.
+        CfnUserPool cfnUserPool = (CfnUserPool) userPool.getNode().getDefaultChild();
+        cfnUserPool.addPropertyOverride("AdminCreateUserConfig.InviteMessageTemplate", Map.of(
+                "EmailSubject", "Willkommen! Seu convite para o Deutsch Caderno",
+                "EmailMessage", inviteEmail(siteUrl + "/")));
+
         UserPoolClient client = userPool.addClient("WebClient", software.amazon.awscdk.services.cognito.UserPoolClientOptions.builder()
                 .userPoolClientName("web")
                 .generateSecret(false)
@@ -329,6 +341,16 @@ public class DeutschStack extends Stack {
         CfnOutput.Builder.create(this, "UserPoolClientId").value(client.getUserPoolClientId()).build();
         CfnOutput.Builder.create(this, "LoginDomain").value(domain.baseUrl()).build();
         CfnOutput.Builder.create(this, "TableName").value(table.getTableName()).build();
+    }
+
+    /** Cognito fills in {@code {username}} and {@code {####}}; both are required in the message. */
+    private static String inviteEmail(String siteUrl) {
+        try (InputStream template = DeutschStack.class.getResourceAsStream("/email/convite.html")) {
+            return new String(Objects.requireNonNull(template, "email/convite.html").readAllBytes(), StandardCharsets.UTF_8)
+                    .replace("{{SITE_URL}}", siteUrl);
+        } catch (IOException e) {
+            throw new UncheckedIOException(e);
+        }
     }
 
     private static void requireBuild() {

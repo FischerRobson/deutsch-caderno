@@ -155,6 +155,8 @@ Browser ──HTTPS──► CloudFront ──┬── /*      ──► S3 (si
 - **Login**: Cognito user pool with no sign-up: the admin invites each user from Configurações. Email and password on the Cognito managed
   login page (authorization code + PKCE), optional TOTP MFA, refresh token valid for 180 days. The first deploy emails
   a temporary password to `OWNER_EMAIL`.
+- **Invite email**: `infra/src/main/resources/email/convite.html`, set on the user pool by the stack (used for new
+  invites and resends). Inline styles only; `{####}` and `{username}` are filled by Cognito and `{{SITE_URL}}` by CDK.
 - **Admin**: the Cognito group `admin`, with the `OWNER_EMAIL` user in it, both from CDK. Cognito puts the groups in
   the access token (`cognito:groups`) and the API maps them to roles. The Lambda may list, create, enable, disable and
   delete users of this pool only, and read CloudWatch metrics and Cost Explorer.
@@ -215,6 +217,11 @@ When the PDF changes:
 `npm run build` runs the content check first.
 
 ## Patch notes
+
+### 0.5.1
+
+- The invite email has its own German themed template, in Portuguese, with a button that opens the app.
+- Architecture diagram in `docs/diagrams/arquitetura.drawio`.
 
 ### 0.5.0
 
