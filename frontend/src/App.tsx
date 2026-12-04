@@ -8,11 +8,14 @@ import { MissingVoiceNotice } from './components/VoiceSettings'
 import { lessonByNumber } from './content'
 import { HomePage } from './pages/HomePage'
 import { LessonPage } from './pages/LessonPage'
+import { FlashcardsPage } from './pages/FlashcardsPage'
 import { GlossaryPage } from './pages/GlossaryPage'
+import { MistakesPage } from './pages/MistakesPage'
 import { NumbersPage } from './pages/NumbersPage'
 import { PracticePage } from './pages/PracticePage'
 import { ProgressPage } from './pages/ProgressPage'
 import { TranslatePage } from './pages/TranslatePage'
+import { WeakSpotsPage } from './pages/WeakSpotsPage'
 
 function useHashScroll() {
   const location = useLocation()
@@ -43,6 +46,9 @@ function topbarTitle(pathname: string): string {
   if (pathname.startsWith('/progress')) return 'Fortschritt'
   if (pathname.startsWith('/treino')) return 'Treino'
   if (pathname.startsWith('/glossario')) return 'Glossar'
+  if (pathname.startsWith('/flashcards')) return 'Flashcards'
+  if (pathname.startsWith('/erros')) return 'Meus erros'
+  if (pathname.startsWith('/pontos-fracos')) return 'Pontos fracos'
   if (pathname.startsWith('/uebersetzer')) return 'Übersetzer'
   return 'Deutsch'
 }
@@ -83,6 +89,9 @@ export function App() {
           <Route path="/treino" element={<PracticePage />} />
           <Route path="/progress" element={<ProgressPage />} />
           <Route path="/glossario" element={<GlossaryPage />} />
+          <Route path="/flashcards" element={<FlashcardsPage />} />
+          <Route path="/erros" element={<MistakesPage />} />
+          <Route path="/pontos-fracos" element={<WeakSpotsPage />} />
           <Route path="/uebersetzer" element={<TranslatePage />} />
           <Route path="*" element={<Navigate to="/" replace />} />
         </Routes>

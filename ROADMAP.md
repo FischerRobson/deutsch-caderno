@@ -43,16 +43,13 @@
 ### Phase 3: full notebook and study modes
 
 1. ~~Lessons 2 to 12~~ (phase 3b).
-2. **Glossary** (`glossary.json`, pages 114 to 118): German to Portuguese and back, links to the lessons, words marked
-   `novo` that come from outside the lessons.
-3. **Flashcards** with spaced repetition (FSRS via `ts-fsrs`) for the whole vocabulary, both directions, with audio.
-   API: `GET /api/cards`, `PUT /api/cards/{cardId}`, review log. Tests for the scheduling and queue.
+2. ~~Glossary~~ (v0.3.0).
+3. ~~Flashcards~~ (v0.4.0).
 4. **Treino content**: verb tables and practice sentences for every lesson. The mode itself is done (phase 3a); it
    could also weigh tags with a high error rate (`TAGSTAT`), not only single items.
 5. **Speaking** (later): read the sentence aloud and compare with the Web Speech recognition result.
-6. **Weak-spots panel**: error rate per grammar tag (the API already records it in `TAGSTAT`), suggestions of what to
-   review, links to the grammar sections.
-7. **My mistakes**: a page to redo only what was answered wrong (the API already keeps the `MISTAKE` list).
+6. ~~Weak-spots panel~~ (v0.4.0).
+7. ~~My mistakes~~ (v0.4.0).
 
 ### Later
 

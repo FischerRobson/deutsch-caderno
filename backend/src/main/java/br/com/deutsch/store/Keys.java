@@ -11,6 +11,8 @@ public final class Keys {
     public static final String ATTEMPT = "ATTEMPT#";
     public static final String TAG_STAT = "TAGSTAT#";
     public static final String MISTAKE = "MISTAKE#";
+    public static final String CARD = "CARD#";
+    public static final String REVIEW = "REVIEW#";
 
     private Keys() {
     }

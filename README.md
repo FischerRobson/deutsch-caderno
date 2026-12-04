@@ -49,6 +49,18 @@ Browser ── React + Vite (frontend/) ── /api/* ──► Quarkus (backend
   - known mistakes get a reason and a link to the grammar section of their tag (wrong article, word order, unit
     before ten, `sechs`/`sieben` shortening, `dreißig`, `ein`/`eins`).
 - Score: correct 1, almost 0.5, wrong 0. Open answers do not count.
+- Flashcards (`/flashcards`, `src/lib/flashcards.ts`): the vocabulary of every lesson plus the glossary words that
+  are in no lesson (numbers stay out), two cards per word (DE→PT and PT→DE). Scheduling is FSRS with `ts-fsrs` in
+  the browser; the API stores each card's state. Decks per lesson plus Glossar, a daily limit of new cards (5 to 30,
+  default 10), and the PT→DE card of a word is only introduced on a later day than its DE→PT card. Cards in the
+  learning steps come back in the same session. Keys: space shows the answer, 1 to 4 rate it.
+- Meus erros (`/erros`): the open mistake list. Lesson exercise items are redone right there with the same exercise
+  cards (an `order` exercise comes back whole) and saved as scope `mistakes`; Treino items open the Treino with
+  `?foco=erros`. Items that no longer exist in the content can be taken off the list. `?tema=<tag>` filters by tag.
+- Pontos fracos (`/pontos-fracos`): error rate per tag from `TAGSTAT` ("quase" counts half), tags with fewer than 5
+  answers listed apart, the three worst above 20 % suggested first. Each tag links to its rule, to the Treino with
+  only that tag (`/treino?tema=<tag>`) and to its open mistakes.
+- The home page shows flashcards due today and open mistakes.
 - Zahlen-Trainer: endless numbers from 0 to 1.000.000 (digits to words, words to digits, listening), with the
   lesson 1 rules, plus a years mode (`neunzehnhundert…`).
 - Audio uses the browser German voice (Web Speech API).
@@ -67,6 +79,9 @@ Every endpoint except `/api/version` belongs to the signed-in user. Locally `deu
 | `GET /api/progress/timeline?scope=` | Attempt scores in time order |
 | `GET /api/stats/tags` | Seen, wrong and almost per grammar tag, with error rate |
 | `GET /api/mistakes?tag=`, `DELETE /api/mistakes/{itemId}` | Open mistakes (an item leaves the list when answered correctly) |
+| `GET /api/cards` | Flashcard states (FSRS), earliest due first |
+| `PUT /api/cards/{cardId}` | Saves one review: the new FSRS state and the rating; appends to the review log |
+| `DELETE /api/cards/{cardId}` | Forgets a card (it becomes new again); the log stays |
 
 ### DynamoDB (single table)
 
@@ -76,6 +91,8 @@ Every endpoint except `/api/version` belongs to the signed-in user. Locally `deu
 | GSI `gsi1` | `USER#{sub}#SCOPE#{scope}` | `{id}` | attempts of one lesson in order |
 | Tag stat | `USER#{sub}` | `TAGSTAT#{tag}` | `seen`, `wrong`, `almost` counters (`ADD`) |
 | Mistake | `USER#{sub}` | `MISTAKE#{itemId}` | last answer, count, tags |
+| Card | `USER#{sub}` | `CARD#{cardId}` | FSRS state (`due`, `stability`, `difficulty`, …) and `firstReview` |
+| Review | `USER#{sub}` | `REVIEW#{time}#{cardId}` | rating and the state after it; written with the card in one transaction |
 
 Number trainer answers feed tag stats but not the mistake list.
 
@@ -162,6 +179,19 @@ When the PDF changes:
 `npm run build` runs the content check first.
 
 ## Patch notes
+
+### 0.4.0
+
+- Flashcards with spaced repetition (FSRS) for the whole vocabulary, both directions, with audio, decks per lesson
+  and a daily limit of new cards.
+- Meus erros: redo only what was answered wrong, lesson exercises in place and Treino items in a Treino session.
+- Pontos fracos: error rate per grammar tag with links to the rule, a Treino on that tag and its mistakes.
+- Treino can focus on the mistake list (`?foco=erros`) or on one tag (`?tema=`).
+- Home page shows what is due today.
+
+### 0.3.0
+
+- Lessons 2 to 12, Konjugation tab, Treino mode, Glossar and the free translation (Übersetzer).
 
 ### 0.2.0
 

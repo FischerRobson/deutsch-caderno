@@ -3,12 +3,17 @@ import { Link } from 'react-router'
 import { api, type AttemptSummary } from '../api'
 import { lessonScope, lessons } from '../content'
 import { dateTime, percent } from '../lib/format'
+import { flashcardsToday } from './FlashcardsPage'
 
 export function HomePage() {
   const [attempts, setAttempts] = useState<AttemptSummary[] | null>(null)
+  const [cardsToday, setCardsToday] = useState<number | null>(null)
+  const [mistakes, setMistakes] = useState<number | null>(null)
 
   useEffect(() => {
     api.attempts(undefined, 50).then(setAttempts, () => setAttempts([]))
+    api.cards().then(list => setCardsToday(flashcardsToday(list)), () => undefined)
+    api.mistakes().then(list => setMistakes(list.length), () => undefined)
   }, [])
 
   const lastFor = (scope: string) => attempts?.find(a => a.scope === scope)
@@ -19,6 +24,21 @@ export function HomePage() {
         <h1 className="display">Deutsch</h1>
         <p className="lead">Caderno de estudos de alemão: leia, ouça, faça os exercícios e acompanhe sua evolução.</p>
       </header>
+
+      <section className="today-cards" aria-label="Para hoje">
+        <Link to="/flashcards" className="today-card">
+          <span className="today-value">{cardsToday ?? '–'}</span>
+          <span className="today-label">{cardsToday === 0 ? 'Flashcards em dia' : 'flashcards para hoje'}</span>
+        </Link>
+        <Link to="/erros" className="today-card">
+          <span className="today-value">{mistakes ?? '–'}</span>
+          <span className="today-label">{mistakes === 1 ? 'erro para refazer' : 'erros para refazer'}</span>
+        </Link>
+        <Link to="/pontos-fracos" className="today-card">
+          <span className="today-value">%</span>
+          <span className="today-label">Pontos fracos</span>
+        </Link>
+      </section>
 
       <section className="lesson-cards">
         {lessons.map(lesson => {

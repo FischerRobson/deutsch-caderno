@@ -49,6 +49,8 @@ export type Candidate = {
   lessonId: string
   /** Tasks with the same source (both directions of one sentence...) are not drawn twice in a session. */
   source: string
+  /** Same tags as the built task, to filter before the draw (weak-spots training). */
+  tags: string[]
   build: (rng: Rng) => Task
 }
 
@@ -200,6 +202,7 @@ function translateCandidates(src: SentenceSource, all: SentenceSource[], setting
     kind: 'translate' as const,
     lessonId: src.lessonId,
     source: src.id,
+    tags: src.tags,
     build: rng => {
       const toPt = direction === 'de-pt'
       const accepted = toPt ? [src.pt, ...src.altPt] : [src.de, ...src.altDe]
@@ -263,6 +266,7 @@ function gapCandidate(src: SentenceSource, all: SentenceSource[], settings: Prac
       kind: 'gap',
       lessonId: src.lessonId,
       source: src.id,
+      tags: src.tags,
       build: rng => {
         const plain = plainText(src.de)
         const word = pick(gapWords(src), rng)
@@ -297,6 +301,7 @@ function articleCandidate(entry: VocabSource): Candidate[] {
       kind: 'article',
       lessonId: entry.lessonId,
       source: entry.id,
+      tags: ['artigos', ...entry.tags],
       build: () => ({
         id: `${entry.id}.art`,
         exerciseId: 'practice.article',
@@ -324,6 +329,7 @@ function wordCandidates(entry: VocabSource, all: VocabSource[], settings: Practi
     kind: 'word' as const,
     lessonId: entry.lessonId,
     source: entry.id,
+    tags: entry.article ? ['artigos', ...entry.tags] : entry.tags,
     build: rng => {
       const toPt = direction === 'de-pt'
       const accepted = toPt ? ptAlternatives(entry.pt) : [withArticle(entry)]
@@ -363,6 +369,7 @@ function conjugateCandidates(lesson: Lesson, settings: PracticeSettings): Candid
             kind: 'conjugate' as const,
             lessonId: lesson.id,
             source: id,
+            tags: verb.tags,
             build: (rng: Rng): Task => {
               const otherForms = tense.forms.map(f => plainText(f).trim()).filter(f => f && f !== answer)
               return {
@@ -401,6 +408,25 @@ export function buildCandidates(lessons: Lesson[], settings: PracticeSettings): 
     ...(kinds.has('article') ? vocab.flatMap(articleCandidate) : []),
     ...(kinds.has('conjugate') ? chosen.flatMap(lesson => conjugateCandidates(lesson, settings)) : []),
   ]
+}
+
+/** Every task of every lesson, both directions and all kinds: used to find a task by id or by tag. */
+export function allCandidates(lessons: Lesson[], difficulty: Difficulty): Candidate[] {
+  return buildCandidates(lessons, {
+    lessonIds: lessons.map(l => l.id),
+    difficulty,
+    directions: ['de-pt', 'pt-de'],
+    kinds: TASK_KINDS.map(k => k.id),
+    size: 0,
+  })
+}
+
+/** Treino focus: only the items in the mistake list, or only the items about one tag. */
+export type Focus = { kind: 'mistakes' } | { kind: 'tag'; tag: string }
+
+export function focusCandidates(candidates: Candidate[], focus: Focus, mistakes: Map<string, number>): Candidate[] {
+  if (focus.kind === 'mistakes') return candidates.filter(c => mistakes.has(c.id))
+  return candidates.filter(c => c.tags.includes(focus.tag))
 }
 
 // ---------- draw ----------

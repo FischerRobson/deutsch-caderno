@@ -62,6 +62,33 @@ export type Mistake = {
   lastSeen: string
 }
 
+export type TagStat = {
+  tag: string
+  seen: number
+  wrong: number
+  almost: number
+  /** Percent, "quase" counts half. */
+  errorRate: number
+  lastSeen: string
+}
+
+/** FSRS state of a flashcard, as the API stores it. */
+export type StoredCard = {
+  cardId: string
+  due: string
+  stability: number
+  difficulty: number
+  scheduledDays: number
+  learningSteps: number
+  reps: number
+  lapses: number
+  state: number
+  lastReview: string
+  firstReview: string
+}
+
+export type CardReview = Omit<StoredCard, 'cardId' | 'firstReview'> & { rating: number }
+
 export type Language = 'de' | 'pt'
 
 export type TranslationResult = {
@@ -108,6 +135,12 @@ export const api = {
   attempts: (scope?: string, limit?: number) => request<AttemptSummary[]>(`/api/attempts${query({ scope, limit })}`),
   attempt: (id: string) => request<Attempt>(`/api/attempts/${encodeURIComponent(id)}`),
   mistakes: (tag?: string) => request<Mistake[]>(`/api/mistakes${query({ tag })}`),
+  dismissMistake: (itemId: string) => request<void>(`/api/mistakes/${encodeURIComponent(itemId)}`, { method: 'DELETE' }),
+  tagStats: () => request<TagStat[]>('/api/stats/tags'),
+  cards: () => request<StoredCard[]>('/api/cards'),
+  reviewCard: (cardId: string, review: CardReview) =>
+    request<StoredCard>(`/api/cards/${encodeURIComponent(cardId)}`, { method: 'PUT', body: JSON.stringify(review) }),
+  resetCard: (cardId: string) => request<void>(`/api/cards/${encodeURIComponent(cardId)}`, { method: 'DELETE' }),
   timeline: (scope?: string) => request<TimelinePoint[]>(`/api/progress/timeline${query({ scope })}`),
   translate: (text: string, from: Language, to: Language) =>
     request<TranslationResult>('/api/translate', { method: 'POST', body: JSON.stringify({ text, from, to }) }),
