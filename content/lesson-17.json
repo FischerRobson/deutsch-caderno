@@ -1,0 +1,1043 @@
+{
+  "id": "l17",
+  "number": 17,
+  "title": "Einkaufen",
+  "subtitle": "Roupas, tamanhos e gostos",
+  "navLabel": "Compras",
+  "goal": "Ao final desta lição você vai comprar roupa, pedir outro tamanho, dizer se algo serve ou agrada (mir, dir) e apontar com dieser, diese, dieses.",
+  "lesetext": {
+    "intro": "Lena vai comprar uma jaqueta. Repare em quem aparece como mir e Ihnen.",
+    "blocks": [
+      {
+        "id": "l17.b1",
+        "heading": "Im Geschäft",
+        "sentences": [
+          {
+            "id": "l17.s01",
+            "speaker": "Verkäufer",
+            "de": "Kann ich Ihnen helfen?",
+            "pt": "Posso ajudar o senhor?",
+            "notes": [
+              {
+                "anchor": "Ihnen",
+                "term": "Ihnen",
+                "text": "ao senhor, à senhora (dativo)"
+              }
+            ],
+            "tags": [
+              "dativ-pronomen"
+            ]
+          },
+          {
+            "id": "l17.s02",
+            "speaker": "Lena",
+            "de": "Ja, ich suche eine Jacke.",
+            "pt": "Sim, estou procurando uma jaqueta.",
+            "notes": [
+              {
+                "anchor": "suche",
+                "term": "suchen",
+                "text": "procurar"
+              }
+            ],
+            "tags": [
+              "roupa"
+            ]
+          },
+          {
+            "id": "l17.s03",
+            "speaker": "Verkäufer",
+            "de": "Welche Größe haben Sie?",
+            "pt": "Qual é o seu tamanho?",
+            "notes": [
+              {
+                "anchor": "Größe",
+                "term": "die Größe",
+                "text": "tamanho"
+              }
+            ],
+            "tags": [
+              "roupa"
+            ]
+          },
+          {
+            "id": "l17.s04",
+            "speaker": "Lena",
+            "de": "Ich habe Größe M.",
+            "pt": "Meu tamanho é M.",
+            "notes": [
+              {
+                "anchor": "Größe",
+                "term": "die Größe",
+                "text": "tamanho"
+              }
+            ],
+            "tags": [
+              "roupa"
+            ]
+          },
+          {
+            "id": "l17.s05",
+            "speaker": "Verkäufer",
+            "de": "Wie gefällt Ihnen diese Jacke?",
+            "pt": "O que o senhor acha desta jaqueta?",
+            "notes": [
+              {
+                "anchor": "gefällt",
+                "term": "gefallen",
+                "text": "agradar"
+              },
+              {
+                "anchor": "diese",
+                "term": "dieser, diese, dieses",
+                "text": "este, esta"
+              }
+            ],
+            "tags": [
+              "gefallen",
+              "dieser"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "l17.b2",
+        "heading": "Anprobieren",
+        "sentences": [
+          {
+            "id": "l17.s06",
+            "speaker": "Lena",
+            "de": "Die Jacke gefällt mir sehr.",
+            "pt": "Gosto muito da jaqueta.",
+            "notes": [
+              {
+                "anchor": "mir",
+                "term": "mir",
+                "text": "a mim"
+              }
+            ],
+            "tags": [
+              "gefallen",
+              "dativ-pronomen"
+            ]
+          },
+          {
+            "id": "l17.s07",
+            "speaker": "Lena",
+            "de": "Kann ich sie anprobieren?",
+            "pt": "Posso experimentá-la?",
+            "notes": [
+              {
+                "anchor": "anprobieren",
+                "term": "anprobieren",
+                "text": "experimentar roupa"
+              }
+            ],
+            "tags": [
+              "anprobieren"
+            ]
+          },
+          {
+            "id": "l17.s08",
+            "speaker": "Verkäufer",
+            "de": "Natürlich, die Kabine ist dort.",
+            "pt": "Claro, o provador fica ali.",
+            "notes": [
+              {
+                "anchor": "Kabine",
+                "term": "die Kabine",
+                "text": "provador"
+              }
+            ],
+            "tags": [
+              "roupa"
+            ]
+          },
+          {
+            "id": "l17.s09",
+            "speaker": "Lena",
+            "de": "Sie ist mir zu groß.",
+            "pt": "Ela está grande demais para mim.",
+            "notes": [
+              {
+                "anchor": "zu",
+                "term": "zu",
+                "text": "demais"
+              }
+            ],
+            "tags": [
+              "passen"
+            ]
+          },
+          {
+            "id": "l17.s10",
+            "speaker": "Lena",
+            "de": "Haben Sie die Jacke eine Nummer kleiner?",
+            "pt": "Tem a jaqueta um número menor?",
+            "notes": [
+              {
+                "anchor": "kleiner",
+                "term": "klein, kleiner",
+                "text": "pequeno, menor"
+              }
+            ],
+            "tags": [
+              "roupa"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "l17.b3",
+        "heading": "An der Kasse",
+        "sentences": [
+          {
+            "id": "l17.s11",
+            "speaker": "Lena",
+            "de": "Diese passt mir gut.",
+            "pt": "Esta me serve bem.",
+            "notes": [
+              {
+                "anchor": "passt",
+                "term": "passen",
+                "text": "servir (roupa)"
+              }
+            ],
+            "tags": [
+              "passen"
+            ]
+          },
+          {
+            "id": "l17.s12",
+            "speaker": "Lena",
+            "de": "Dann nehme ich sie.",
+            "pt": "Então vou levá-la.",
+            "practice": false,
+            "notes": [
+              {
+                "anchor": "nehme",
+                "term": "nehmen",
+                "text": "pegar, levar"
+              }
+            ],
+            "tags": [
+              "roupa"
+            ]
+          },
+          {
+            "id": "l17.s13",
+            "speaker": "Verkäufer",
+            "de": "Sie kostet vierzig Euro.",
+            "pt": "Ela custa quarenta euros.",
+            "notes": [
+              {
+                "anchor": "kostet",
+                "term": "kosten",
+                "text": "custar"
+              }
+            ],
+            "tags": [
+              "roupa"
+            ]
+          },
+          {
+            "id": "l17.s14",
+            "speaker": "Lena",
+            "de": "Kann ich mit Karte zahlen?",
+            "pt": "Posso pagar com cartão?",
+            "notes": [
+              {
+                "anchor": "mit Karte",
+                "term": "mit Karte",
+                "text": "com cartão"
+              }
+            ],
+            "tags": [
+              "roupa"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "vocabulary": {
+    "intro": "Roupas, a loja e os verbos de experimentar e servir.",
+    "groups": [
+      {
+        "id": "kleidung",
+        "kind": "entries",
+        "title": "Die Kleidung",
+        "entries": [
+          {
+            "id": "v.hose",
+            "de": "Hose",
+            "article": "die",
+            "plural": "Hosen",
+            "pos": "noun",
+            "pronunciation": "[hôze]",
+            "pt": "calça",
+            "lessons": [
+              "l17"
+            ]
+          },
+          {
+            "id": "v.hemd",
+            "de": "Hemd",
+            "article": "das",
+            "plural": "Hemden",
+            "pos": "noun",
+            "pronunciation": "[hemt]",
+            "pt": "camisa",
+            "lessons": [
+              "l17"
+            ]
+          },
+          {
+            "id": "v.kleid",
+            "de": "Kleid",
+            "article": "das",
+            "plural": "Kleider",
+            "pos": "noun",
+            "pronunciation": "[klait]",
+            "pt": "vestido",
+            "lessons": [
+              "l17"
+            ]
+          },
+          {
+            "id": "v.pullover",
+            "de": "Pullover",
+            "article": "der",
+            "plural": "Pullover",
+            "pos": "noun",
+            "pronunciation": "[pulôva]",
+            "pt": "suéter",
+            "lessons": [
+              "l17"
+            ]
+          },
+          {
+            "id": "v.schuh",
+            "de": "Schuh",
+            "article": "der",
+            "plural": "Schuhe",
+            "pos": "noun",
+            "pronunciation": "[chu]",
+            "pt": "sapato",
+            "lessons": [
+              "l17"
+            ]
+          },
+          {
+            "id": "v.mantel",
+            "de": "Mantel",
+            "article": "der",
+            "plural": "Mäntel",
+            "pos": "noun",
+            "pronunciation": "[mántel]",
+            "pt": "casaco longo",
+            "lessons": [
+              "l17"
+            ]
+          },
+          {
+            "id": "v.rock",
+            "de": "Rock",
+            "article": "der",
+            "plural": "Röcke",
+            "pos": "noun",
+            "pronunciation": "[rok]",
+            "pt": "saia",
+            "lessons": [
+              "l17"
+            ]
+          },
+          {
+            "id": "v.groesse",
+            "de": "Größe",
+            "article": "die",
+            "plural": "Größen",
+            "pos": "noun",
+            "pronunciation": "[grêsse]",
+            "pt": "tamanho",
+            "lessons": [
+              "l17"
+            ]
+          },
+          {
+            "id": "v.kabine",
+            "de": "Kabine",
+            "article": "die",
+            "plural": "Kabinen",
+            "pos": "noun",
+            "pronunciation": "[kabíne]",
+            "pt": "provador",
+            "lessons": [
+              "l17"
+            ]
+          },
+          {
+            "id": "v.kasse",
+            "de": "Kasse",
+            "article": "die",
+            "plural": "Kassen",
+            "pos": "noun",
+            "pronunciation": "[kásse]",
+            "pt": "caixa",
+            "lessons": [
+              "l17"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "kaufverben",
+        "kind": "entries",
+        "title": "Verben",
+        "entries": [
+          {
+            "id": "v.suchen",
+            "de": "suchen",
+            "pos": "verb",
+            "pronunciation": "[zúchen]",
+            "pt": "procurar",
+            "lessons": [
+              "l17"
+            ]
+          },
+          {
+            "id": "v.anprobieren",
+            "de": "anprobieren",
+            "pos": "verb",
+            "pronunciation": "[án-probíren]",
+            "pt": "experimentar",
+            "lessons": [
+              "l17"
+            ]
+          },
+          {
+            "id": "v.gefallen",
+            "de": "gefallen",
+            "pos": "verb",
+            "pronunciation": "[guefálen]",
+            "pt": "agradar",
+            "lessons": [
+              "l17"
+            ]
+          },
+          {
+            "id": "v.passen",
+            "de": "passen",
+            "pos": "verb",
+            "pronunciation": "[pássen]",
+            "pt": "servir, caber",
+            "lessons": [
+              "l17"
+            ]
+          },
+          {
+            "id": "v.tragen",
+            "de": "tragen",
+            "pos": "verb",
+            "pronunciation": "[tráguen]",
+            "pt": "vestir, usar; carregar",
+            "lessons": [
+              "l17"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "grammar": {
+    "intro": "Dizer a quem agrada e a quem serve, e apontar com dieser.",
+    "sections": [
+      {
+        "id": "mir-dir",
+        "title": "mir, dir, Ihnen",
+        "blocks": [
+          {
+            "type": "table",
+            "columns": [
+              "Pessoa",
+              "Dativo",
+              "Exemplo"
+            ],
+            "rows": [
+              [
+                "ich",
+                "**mir**",
+                "Das gefällt mir."
+              ],
+              [
+                "du",
+                "**dir**",
+                "Gefällt dir das?"
+              ],
+              [
+                "Sie",
+                "**Ihnen**",
+                "Passt Ihnen die Hose?"
+              ],
+              [
+                "er",
+                "**ihm**",
+                "Das passt ihm."
+              ],
+              [
+                "sie",
+                "**ihr**",
+                "Das gefällt ihr."
+              ]
+            ],
+            "germanColumns": [
+              2
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "important",
+            "paragraphs": [
+              "Com **gefallen** a coisa é o sujeito: **Die Schuhe gefallen mir** (os sapatos me agradam)."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "dieser",
+        "title": "dieser, diese, dieses",
+        "blocks": [
+          {
+            "type": "table",
+            "columns": [
+              "Gênero",
+              "Nominativo",
+              "Acusativo"
+            ],
+            "rows": [
+              [
+                "der",
+                "dieser Rock",
+                "diesen Rock"
+              ],
+              [
+                "die",
+                "diese Hose",
+                "diese Hose"
+              ],
+              [
+                "das",
+                "dieses Hemd",
+                "dieses Hemd"
+              ],
+              [
+                "plural",
+                "diese Schuhe",
+                "diese Schuhe"
+              ]
+            ],
+            "germanColumns": [
+              1,
+              2
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "tip",
+            "paragraphs": [
+              "As terminações são as mesmas de der, die, das."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "verbs": {
+    "tables": [
+      {
+        "id": "l17.k.gefallen",
+        "infinitive": "gefallen",
+        "pt": "agradar",
+        "kind": "irregular",
+        "participle": "gefallen",
+        "auxiliary": "haben",
+        "tenses": [
+          {
+            "id": "praesens",
+            "label": "Präsens",
+            "forms": [
+              "gefalle",
+              "gef[[ä]]llst",
+              "gef[[ä]]llt",
+              "gefallen",
+              "gefallt",
+              "gefallen"
+            ]
+          }
+        ],
+        "examples": [
+          {
+            "de": "Das Kleid gefällt mir.",
+            "pt": "Gosto do vestido."
+          }
+        ],
+        "tags": [
+          "gefallen-verb"
+        ]
+      },
+      {
+        "id": "l17.k.tragen",
+        "infinitive": "tragen",
+        "pt": "vestir, usar",
+        "kind": "irregular",
+        "participle": "getragen",
+        "auxiliary": "haben",
+        "tenses": [
+          {
+            "id": "praesens",
+            "label": "Präsens",
+            "forms": [
+              "trage",
+              "tr[[ä]]gst",
+              "tr[[ä]]gt",
+              "tragen",
+              "tragt",
+              "tragen"
+            ]
+          }
+        ],
+        "examples": [
+          {
+            "de": "Er trägt ein Hemd.",
+            "pt": "Ele usa uma camisa."
+          }
+        ],
+        "tags": [
+          "tragen"
+        ]
+      },
+      {
+        "id": "l17.k.anprobieren",
+        "infinitive": "anprobieren",
+        "pt": "experimentar",
+        "kind": "separable",
+        "participle": "anprobiert",
+        "auxiliary": "haben",
+        "tenses": [
+          {
+            "id": "praesens",
+            "label": "Präsens",
+            "forms": [
+              "probiere [[an]]",
+              "probierst [[an]]",
+              "probiert [[an]]",
+              "probieren [[an]]",
+              "probiert [[an]]",
+              "probieren [[an]]"
+            ]
+          }
+        ],
+        "examples": [
+          {
+            "de": "Ich probiere die Hose an.",
+            "pt": "Eu experimento a calça."
+          }
+        ],
+        "tags": [
+          "anprobieren"
+        ]
+      }
+    ]
+  },
+  "practice": {
+    "sentences": [
+      {
+        "id": "l17.p01",
+        "de": "Ich suche eine Hose.",
+        "pt": "Estou procurando uma calça.",
+        "gaps": [
+          "suche",
+          "Hose"
+        ],
+        "tags": [
+          "roupa"
+        ]
+      },
+      {
+        "id": "l17.p02",
+        "de": "Das Kleid gefällt mir.",
+        "pt": "Gosto do vestido.",
+        "gaps": [
+          "gefällt",
+          "mir"
+        ],
+        "tags": [
+          "gefallen"
+        ]
+      },
+      {
+        "id": "l17.p03",
+        "de": "Die Schuhe passen mir nicht.",
+        "pt": "Os sapatos não me servem.",
+        "gaps": [
+          "passen",
+          "mir"
+        ],
+        "tags": [
+          "passen"
+        ]
+      },
+      {
+        "id": "l17.p04",
+        "de": "Gefällt dir dieser Rock?",
+        "pt": "Você gosta desta saia?",
+        "gaps": [
+          "Gefällt",
+          "dieser"
+        ],
+        "tags": [
+          "gefallen",
+          "dieser"
+        ]
+      },
+      {
+        "id": "l17.p05",
+        "de": "Ich nehme dieses Hemd.",
+        "pt": "Vou levar esta camisa.",
+        "gaps": [
+          "nehme",
+          "dieses"
+        ],
+        "tags": [
+          "dieser"
+        ]
+      },
+      {
+        "id": "l17.p06",
+        "de": "Er trägt einen Mantel.",
+        "pt": "Ele usa um casaco.",
+        "gaps": [
+          "trägt",
+          "einen"
+        ],
+        "tags": [
+          "tragen"
+        ]
+      },
+      {
+        "id": "l17.p07",
+        "de": "Wo ist die Kasse?",
+        "pt": "Onde fica o caixa?",
+        "gaps": [
+          "Wo",
+          "Kasse"
+        ],
+        "tags": [
+          "roupa"
+        ]
+      },
+      {
+        "id": "l17.p08",
+        "de": "Ich probiere den Pullover an.",
+        "pt": "Eu experimento o suéter.",
+        "gaps": [
+          "probiere",
+          "an"
+        ],
+        "tags": [
+          "anprobieren"
+        ]
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "l17.A",
+      "letter": "A",
+      "title": "dieser, diese, dieses",
+      "instruction": "Escolha",
+      "kind": "choice",
+      "tags": [
+        "dieser"
+      ],
+      "items": [
+        {
+          "id": "l17.A.1",
+          "prompt": "___ Hose ist neu.",
+          "answers": [
+            [
+              "Diese"
+            ]
+          ],
+          "options": [
+            "Dieser",
+            "Diese",
+            "Dieses"
+          ]
+        },
+        {
+          "id": "l17.A.2",
+          "prompt": "___ Hemd ist alt.",
+          "answers": [
+            [
+              "Dieses"
+            ]
+          ],
+          "options": [
+            "Dieser",
+            "Diese",
+            "Dieses"
+          ]
+        },
+        {
+          "id": "l17.A.3",
+          "prompt": "___ Rock ist schön.",
+          "answers": [
+            [
+              "Dieser"
+            ]
+          ],
+          "options": [
+            "Dieser",
+            "Diese",
+            "Dieses"
+          ]
+        },
+        {
+          "id": "l17.A.4",
+          "prompt": "___ Schuhe sind teuer.",
+          "answers": [
+            [
+              "Diese"
+            ]
+          ],
+          "options": [
+            "Dieser",
+            "Diese",
+            "Dieses"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l17.B",
+      "letter": "B",
+      "title": "mir, dir, Ihnen",
+      "instruction": "Complete com o pronome",
+      "kind": "fill",
+      "tags": [
+        "dativ-pronomen"
+      ],
+      "items": [
+        {
+          "id": "l17.B.1",
+          "prompt": "Die Jacke gefällt ___ . (a mim)",
+          "answers": [
+            [
+              "mir"
+            ]
+          ]
+        },
+        {
+          "id": "l17.B.2",
+          "prompt": "Passt ___ die Hose? (a você)",
+          "answers": [
+            [
+              "dir"
+            ]
+          ]
+        },
+        {
+          "id": "l17.B.3",
+          "prompt": "Wie gefällt ___ das Kleid? (ao senhor)",
+          "answers": [
+            [
+              "Ihnen"
+            ]
+          ]
+        },
+        {
+          "id": "l17.B.4",
+          "prompt": "Der Mantel passt ___ . (a ele)",
+          "answers": [
+            [
+              "ihm"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l17.C",
+      "letter": "C",
+      "title": "gefallen und tragen",
+      "instruction": "Conjugue",
+      "kind": "fill",
+      "tags": [
+        "gefallen-verb",
+        "tragen"
+      ],
+      "items": [
+        {
+          "id": "l17.C.1",
+          "prompt": "Das Hemd ___ mir. (gefallen)",
+          "answers": [
+            [
+              "gefällt"
+            ]
+          ]
+        },
+        {
+          "id": "l17.C.2",
+          "prompt": "Die Schuhe ___ mir. (gefallen)",
+          "answers": [
+            [
+              "gefallen"
+            ]
+          ]
+        },
+        {
+          "id": "l17.C.3",
+          "prompt": "Du ___ heute ein Kleid. (tragen)",
+          "answers": [
+            [
+              "trägst"
+            ]
+          ]
+        },
+        {
+          "id": "l17.C.4",
+          "prompt": "Er ___ eine Jacke. (tragen)",
+          "answers": [
+            [
+              "trägt"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l17.D",
+      "letter": "D",
+      "title": "Richtig / falsch",
+      "instruction": "Sobre o texto",
+      "kind": "truefalse",
+      "tags": [],
+      "items": [
+        {
+          "id": "l17.D.1",
+          "prompt": "Lena sucht eine Hose.",
+          "answers": [
+            [
+              "F"
+            ]
+          ],
+          "ref": "l17.s02"
+        },
+        {
+          "id": "l17.D.2",
+          "prompt": "Lena hat Größe M.",
+          "answers": [
+            [
+              "R"
+            ]
+          ],
+          "ref": "l17.s04"
+        },
+        {
+          "id": "l17.D.3",
+          "prompt": "Die erste Jacke ist zu klein.",
+          "answers": [
+            [
+              "F"
+            ]
+          ],
+          "ref": "l17.s09"
+        },
+        {
+          "id": "l17.D.4",
+          "prompt": "Die Jacke kostet vierzig Euro.",
+          "answers": [
+            [
+              "R"
+            ]
+          ],
+          "ref": "l17.s13"
+        }
+      ]
+    },
+    {
+      "id": "l17.E",
+      "letter": "E",
+      "title": "Übersetzen",
+      "instruction": "Escreva em alemão",
+      "kind": "translate",
+      "tags": [
+        "roupa"
+      ],
+      "items": [
+        {
+          "id": "l17.E.1",
+          "prompt": "Estou procurando uma jaqueta.",
+          "answers": [
+            [
+              "Ich suche eine Jacke."
+            ]
+          ]
+        },
+        {
+          "id": "l17.E.2",
+          "prompt": "Gosto do vestido.",
+          "answers": [
+            [
+              "Das Kleid gefällt mir."
+            ]
+          ]
+        },
+        {
+          "id": "l17.E.3",
+          "prompt": "Posso pagar com cartão?",
+          "answers": [
+            [
+              "Kann ich mit Karte zahlen?"
+            ]
+          ]
+        },
+        {
+          "id": "l17.E.4",
+          "prompt": "A calça me serve bem.",
+          "answers": [
+            [
+              "Die Hose passt mir gut."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l17.F",
+      "letter": "F",
+      "title": "Und du?",
+      "instruction": "Responda em alemão",
+      "kind": "open",
+      "tags": [],
+      "items": [
+        {
+          "id": "l17.F.1",
+          "prompt": "Was trägst du heute?",
+          "answers": []
+        },
+        {
+          "id": "l17.F.2",
+          "prompt": "Welche Farbe gefällt dir?",
+          "answers": []
+        },
+        {
+          "id": "l17.F.3",
+          "prompt": "Wo kaufst du Kleidung?",
+          "answers": []
+        }
+      ]
+    }
+  ]
+}
