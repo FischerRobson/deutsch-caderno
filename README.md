@@ -142,6 +142,15 @@ Requirements: Java 21 and Node 24 (the content check runs TypeScript directly).
 
 The first run downloads DynamoDB Local into `.dynamodb/`. Backend tests start their own in-memory DynamoDB Local.
 
+End-to-end tests (`e2e/`, Playwright): they start their own in-memory DynamoDB Local (:8791), the API jar with the
+login open and the local user as admin (:8790) and the built site with `vite preview` (:4190), so `./run.sh` can keep
+running. AWS calls get fake credentials and never reach the account.
+
+```bash
+./mvnw -pl backend -am package -DskipTests && (cd frontend && npm run build)
+cd e2e && npm ci && npx playwright install chromium && npx playwright test
+```
+
 ## AWS
 
 ```
@@ -186,8 +195,9 @@ deploys the `deutsch-github` role (bound to the repository's OIDC subject and en
   and creates the `vX.Y.Z` release. The version in `pom.xml` must not have been released yet.
 - From this machine: `OWNER_EMAIL=you@example.com ./deploy.sh && ./check-deploy.sh`.
 
-CI runs on every pull request to `master`: version bump check, content check and frontend tests, backend tests and
-Lambda package, and `cdk synth`.
+CI runs on every pull request to `master`: version bump check, content check and frontend tests, TypeScript types,
+backend tests and Lambda package, end-to-end tests in the browser (desktop and phone) and `cdk synth`. `master` is
+protected: changes only arrive by pull request, with every check green and the branch up to date.
 
 ## Content
 
@@ -217,6 +227,12 @@ When the PDF changes:
 `npm run build` runs the content check first.
 
 ## Patch notes
+
+### 0.5.2
+
+- End-to-end tests with Playwright (first visit, lesson lock, exercises, every page, admin area and lesson release,
+  phone navigation) and a separate TypeScript check in CI; both are required checks on `master`.
+- The repository is public and `master` is protected: changes only by pull request with every check green.
 
 ### 0.5.1
 
