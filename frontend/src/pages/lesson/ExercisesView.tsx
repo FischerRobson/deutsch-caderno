@@ -3,6 +3,8 @@ import { Link } from 'react-router'
 import { api, ApiError, type AttemptSummary } from '../../api'
 import { lessonScope, type Lesson } from '../../content'
 import { AttemptComparison } from '../../components/AttemptComparison'
+import { useProgression } from '../../components/ProgressionContext'
+import { PASS_PERCENT } from '../../lib/progression'
 import { ExerciseCard } from '../../exercises/ExerciseCard'
 import { graded, toRecords, type ExerciseState, type ItemState } from '../../exercises/model'
 import { dateTime, percent } from '../../lib/format'
@@ -15,6 +17,8 @@ export function ExercisesView({ lesson }: { lesson: Lesson }) {
   const [saved, setSaved] = useState<{ current: AttemptSummary; previous?: AttemptSummary } | null>(null)
   const [saving, setSaving] = useState(false)
   const [error, setError] = useState<string | null>(null)
+  const { progression, refresh } = useProgression()
+  const [unlocked, setUnlocked] = useState<{ number: number; title: string } | 'last' | null>(null)
 
   const loadHistory = useCallback(() => {
     api.attempts(scope, 10).then(setHistory, () => setHistory([]))
@@ -44,6 +48,10 @@ export function ExercisesView({ lesson }: { lesson: Lesson }) {
       })
       setSaved({ current, previous })
       loadHistory()
+      const wasDone = progression.byLesson.get(lesson.id)?.status === 'done'
+      const next = await refresh()
+      if (!wasDone && next.byLesson.get(lesson.id)?.status === 'done') setUnlocked(next.current ?? 'last')
+      else setUnlocked(null)
       window.scrollTo({ top: 0, behavior: 'smooth' })
     } catch (e) {
       setError(e instanceof ApiError ? e.message : 'Não foi possível salvar a tentativa.')
@@ -76,6 +84,30 @@ export function ExercisesView({ lesson }: { lesson: Lesson }) {
       </div>
 
       {error && <p className="error-text">{error}</p>}
+
+      {saved && unlocked && (
+        <div className="unlock-banner" role="status">
+          <strong>Lição concluída!</strong>
+          {unlocked === 'last' ? (
+            <span>Você concluiu todas as lições do caderno.</span>
+          ) : (
+            <>
+              <span>
+                A lição {unlocked.number} · {unlocked.title} foi liberada, e esta lição entrou no Treino.
+              </span>
+              <Link to={`/lessons/${unlocked.number}`} className="button primary small">
+                Ir para a lição {unlocked.number}
+              </Link>
+            </>
+          )}
+        </div>
+      )}
+
+      {saved && !unlocked && progression.byLesson.get(lesson.id)?.status !== 'done' && (
+        <p className="pass-note">
+          Faltou pouco? Você precisa de {PASS_PERCENT}% para concluir a lição. Revise os erros e tente de novo.
+        </p>
+      )}
 
       {saved && (
         <>

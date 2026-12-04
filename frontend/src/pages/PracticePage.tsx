@@ -1,23 +1,29 @@
 import { Fragment, useEffect, useMemo, useRef, useState } from 'react'
+import { LockIcon } from '../components/LockIcon'
 import { Link, useSearchParams } from 'react-router'
 import { api, ApiError, type AnswerRecord, type AttemptSummary } from '../api'
+import { useProgression } from '../components/ProgressionContext'
 import { SpeakButton } from '../components/SpeakButton'
 import { TagLinks } from '../components/TagLinks'
-import { GAP, lessons } from '../content'
+import { GAP, lessons, tags as tagIndex } from '../content'
 import { percent } from '../lib/format'
 import type { GradeResult } from '../lib/grading'
 import {
+  allCandidates,
   buildCandidates,
   drawSession,
+  focusCandidates,
   gradeTask,
   PRACTICE_SCOPE,
   TASK_KINDS,
   toRecord,
   type Difficulty,
   type Direction,
+  type Focus,
   type PracticeSettings,
   type Task,
 } from '../lib/practice'
+import { PASS_PERCENT } from '../lib/progression'
 import { explain, reasonTags } from '../lib/reasons'
 
 const STORAGE_KEY = 'deutsch.practice'
@@ -57,36 +63,81 @@ function defaultSettings(lessonParam: string | null): PracticeSettings {
   return base
 }
 
+/** `?foco=erros` trains only the mistake list, `?tema=<tag>` only one grammar tag (from Pontos fracos). */
+function focusFrom(params: URLSearchParams): Focus | null {
+  if (params.get('foco') === 'erros') return { kind: 'mistakes' }
+  const tag = params.get('tema')
+  return tag ? { kind: 'tag', tag } : null
+}
+
+export function focusLabel(focus: Focus): string {
+  return focus.kind === 'mistakes' ? 'Só os seus erros do Treino' : `Só o tema: ${tagIndex[focus.tag]?.label ?? focus.tag}`
+}
+
 const toggle = <T,>(list: T[], value: T) => (list.includes(value) ? list.filter(v => v !== value) : [...list, value])
 
 // ---------- setup ----------
 
-function Setup({ settings, onChange, onStart }: { settings: PracticeSettings; onChange: (s: PracticeSettings) => void; onStart: () => void }) {
+type SetupProps = {
+  settings: PracticeSettings
+  onChange: (s: PracticeSettings) => void
+  onStart: () => void
+  focus: Focus | null
+  focusCount: number
+  onClearFocus: () => void
+  /** Lessons already completed: only these can be trained. */
+  allowed: string[]
+}
+
+function Setup({ settings, onChange, onStart, focus, focusCount, onClearFocus, allowed }: SetupProps) {
   const available = useMemo(() => {
     const all = buildCandidates(lessons, { ...settings, kinds: TASK_KINDS.map(k => k.id) })
     return new Map(TASK_KINDS.map(k => [k.id, all.filter(c => c.kind === k.id).length]))
   }, [settings])
-  const total = settings.kinds.reduce((sum, kind) => sum + (available.get(kind) ?? 0), 0)
+  const total = focus ? focusCount : settings.kinds.reduce((sum, kind) => sum + (available.get(kind) ?? 0), 0)
   const direction = DIRECTIONS.find(d => d.value.join() === settings.directions.join()) ?? DIRECTIONS[0]
 
   return (
     <div className="practice-setup">
+      {focus && (
+        <div className="focus-banner">
+          <span>
+            <strong>{focusLabel(focus)}</strong>
+            <span className="muted"> · todas as lições, as duas direções e todos os tipos</span>
+          </span>
+          <button type="button" className="button small ghost" onClick={onClearFocus}>
+            Treinar tudo
+          </button>
+        </div>
+      )}
+
+      {!focus && (
+      <>
       <fieldset className="setup-group">
         <legend>Lições</legend>
         <div className="chips">
-          {lessons.map(lesson => (
-            <button
-              key={lesson.id}
-              type="button"
-              className={`chip${settings.lessonIds.includes(lesson.id) ? ' active' : ''}`}
-              aria-pressed={settings.lessonIds.includes(lesson.id)}
-              onClick={() => onChange({ ...settings, lessonIds: toggle(settings.lessonIds, lesson.id) })}
-            >
-              {lesson.number} · {lesson.title}
-            </button>
-          ))}
+          {lessons.map(lesson =>
+            allowed.includes(lesson.id) ? (
+              <button
+                key={lesson.id}
+                type="button"
+                className={`chip${settings.lessonIds.includes(lesson.id) ? ' active' : ''}`}
+                aria-pressed={settings.lessonIds.includes(lesson.id)}
+                onClick={() => onChange({ ...settings, lessonIds: toggle(settings.lessonIds, lesson.id) })}
+              >
+                {lesson.number} · {lesson.title}
+              </button>
+            ) : (
+              <button key={lesson.id} type="button" className="chip locked" disabled title={`Conclua a lição ${lesson.number} com ${PASS_PERCENT}% para treinar`}>
+                <LockIcon /> {lesson.number} · {lesson.title}
+              </button>
+            ),
+          )}
         </div>
       </fieldset>
+
+      </>
+      )}
 
       <fieldset className="setup-group">
         <legend>Nível</legend>
@@ -106,6 +157,8 @@ function Setup({ settings, onChange, onStart }: { settings: PracticeSettings; on
         </div>
       </fieldset>
 
+      {!focus && (
+      <>
       <fieldset className="setup-group">
         <legend>Direção da tradução</legend>
         <div className="chips">
@@ -139,6 +192,8 @@ function Setup({ settings, onChange, onStart }: { settings: PracticeSettings; on
           })}
         </div>
       </fieldset>
+      </>
+      )}
 
       <fieldset className="setup-group">
         <legend>Tamanho</legend>
@@ -155,7 +210,15 @@ function Setup({ settings, onChange, onStart }: { settings: PracticeSettings; on
         <button type="button" className="button primary big" disabled={total === 0} onClick={onStart}>
           Começar
         </button>
-        <span className="muted">{total === 0 ? 'Escolha ao menos uma lição e um tipo com conteúdo.' : `${total} exercícios possíveis`}</span>
+        <span className="muted">
+          {total > 0
+            ? `${total} exercícios possíveis`
+            : focus?.kind === 'mistakes'
+              ? 'Nenhum erro do Treino na lista. Muito bem!'
+              : focus
+                ? 'Nenhum exercício do Treino sobre este tema.'
+                : 'Escolha ao menos uma lição e um tipo com conteúdo.'}
+        </span>
       </div>
     </div>
   )
@@ -440,26 +503,45 @@ function Summary({ answered, saved, error, onAgain, onSetup }: { answered: Answe
 type Phase = { name: 'setup' } | { name: 'run'; steps: Step[]; key: number } | { name: 'done'; answered: Answered[] }
 
 export function PracticePage() {
-  const [params] = useSearchParams()
-  const [settings, setSettings] = useState(() => defaultSettings(params.get('lessons')))
+  const [params, setParams] = useSearchParams()
+  const focus = useMemo(() => focusFrom(params), [params])
+  const [mistakesVersion, setMistakesVersion] = useState(0)
+  const [stored, setSettings] = useState(() => defaultSettings(params.get('lessons')))
+  const { progression, loaded } = useProgression()
+  const allowed = progression.completed
+  const allowedLessons = useMemo(() => lessons.filter(l => allowed.includes(l.id)), [allowed])
+  // Only completed lessons count; with none of the chosen ones completed, all completed lessons are used.
+  const settings = useMemo(() => {
+    const chosen = stored.lessonIds.filter(id => allowed.includes(id))
+    return { ...stored, lessonIds: chosen.length ? chosen : allowed }
+  }, [stored, allowed])
   const [phase, setPhase] = useState<Phase>({ name: 'setup' })
   const [saved, setSaved] = useState<AttemptSummary | null>(null)
   const [error, setError] = useState<string | null>(null)
   const mistakes = useRef(new Map<string, number>())
 
   useEffect(() => {
-    localStorage.setItem(STORAGE_KEY, JSON.stringify({ ...settings, lessonIds: settings.lessonIds }))
-  }, [settings])
+    localStorage.setItem(STORAGE_KEY, JSON.stringify(stored))
+  }, [stored])
 
   useEffect(() => {
     api.mistakes().then(
-      list => (mistakes.current = new Map(list.map(m => [m.itemId, m.count]))),
+      list => {
+        mistakes.current = new Map(list.map(m => [m.itemId, m.count]))
+        setMistakesVersion(v => v + 1)
+      },
       () => undefined,
     )
   }, [])
 
+  const focusCount = useMemo(
+    () => (focus ? focusCandidates(allCandidates(allowedLessons, settings.difficulty), focus, mistakes.current).length : 0),
+    // mistakesVersion: the mistake list lives in a ref and changes after loading and after each session.
+    [focus, settings.difficulty, mistakesVersion, allowedLessons],
+  )
+
   const start = () => {
-    const candidates = buildCandidates(lessons, settings)
+    const candidates = focus ? focusCandidates(allCandidates(allowedLessons, settings.difficulty), focus, mistakes.current) : buildCandidates(allowedLessons, settings)
     const drawn = drawSession(candidates, settings.size, mistakes.current, Math.random)
     if (!drawn.length) return
     setSaved(null)
@@ -471,10 +553,16 @@ export function PracticePage() {
     setPhase({ name: 'done', answered })
     const records = answered.map(a => a.record)
     if (!records.length) return
-    for (const r of records) if (r.verdict === 'wrong') mistakes.current.set(r.itemId, (mistakes.current.get(r.itemId) ?? 0) + 1)
+    // Same rule as the API: a wrong answer adds to the mistake list, a correct one takes the item off it.
+    for (const r of records) {
+      if (r.verdict === 'wrong') mistakes.current.set(r.itemId, (mistakes.current.get(r.itemId) ?? 0) + 1)
+      else if (r.verdict === 'correct') mistakes.current.delete(r.itemId)
+    }
+    setMistakesVersion(v => v + 1)
     try {
       const level = DIFFICULTIES.find(d => d.id === settings.difficulty)?.label ?? ''
-      setSaved(await api.saveAttempt({ scope: PRACTICE_SCOPE, title: `Treino · ${level}`, startedAt, finishedAt: new Date().toISOString(), answers: records }))
+      const title = focus ? `Treino · ${level} · ${focus.kind === 'mistakes' ? 'erros' : (tagIndex[focus.tag]?.label ?? focus.tag)}` : `Treino · ${level}`
+      setSaved(await api.saveAttempt({ scope: PRACTICE_SCOPE, title: title.slice(0, 120), startedAt, finishedAt: new Date().toISOString(), answers: records }))
     } catch (e) {
       setError(e instanceof ApiError ? e.message : 'Não foi possível salvar a sessão.')
     }
@@ -485,10 +573,34 @@ export function PracticePage() {
       {phase.name === 'setup' && (
         <header className="page-header">
           <h1 className="display">Treino</h1>
-          <p className="lead">Frases e palavras das lições para traduzir e completar. O sorteio puxa mais o que você já errou.</p>
+          <p className="lead">
+            Frases e palavras das lições para traduzir e completar. O sorteio puxa mais o que você já errou.
+          </p>
         </header>
       )}
-      {phase.name === 'setup' && <Setup settings={settings} onChange={setSettings} onStart={start} />}
+      {phase.name === 'setup' && !loaded && <p className="muted">Carregando…</p>}
+      {phase.name === 'setup' && loaded && allowed.length === 0 && (
+        <div className="focus-banner">
+          <span>
+            <LockIcon /> O Treino usa as lições que você já concluiu. Conclua a lição 1 com pelo menos {PASS_PERCENT}% nos exercícios para
+            começar.
+          </span>
+          <Link to="/lessons/1/uebungen" className="button small primary">
+            Ir para a lição 1
+          </Link>
+        </div>
+      )}
+      {phase.name === 'setup' && loaded && allowed.length > 0 && (
+        <Setup
+          settings={settings}
+          onChange={setSettings}
+          onStart={start}
+          focus={focus}
+          focusCount={focusCount}
+          onClearFocus={() => setParams({})}
+          allowed={allowed}
+        />
+      )}
       {phase.name === 'run' && <Session key={phase.key} steps={phase.steps} onFinish={finish} onQuit={() => setPhase({ name: 'setup' })} />}
       {phase.name === 'done' && <Summary answered={phase.answered} saved={saved} error={error} onAgain={start} onSetup={() => setPhase({ name: 'setup' })} />}
     </div>

@@ -2,8 +2,10 @@ import { describe, expect, it } from 'vitest'
 import type { Lesson } from '../content'
 import {
   blankWord,
+  allCandidates,
   buildCandidates,
   drawSession,
+  focusCandidates,
   gradeTask,
   ptAlternatives,
   type Candidate,
@@ -118,6 +120,29 @@ describe('buildCandidates', () => {
 
   it('ignores lessons that were not chosen', () => {
     expect(buildCandidates([lesson], settings({ lessonIds: ['l01'] }))).toEqual([])
+  })
+})
+
+describe('focusCandidates', () => {
+  const all = allCandidates([lesson], 'easy')
+
+  it('keeps candidate tags equal to the built task tags', () => {
+    for (const c of all) expect(c.build(seeded()).tags).toEqual(c.tags)
+  })
+
+  it('keeps only items in the mistake list', () => {
+    const mistakes = new Map([
+      ['l99.s01.tr-de-pt', 2],
+      ['lesson-only-item', 1],
+    ])
+    expect(focusCandidates(all, { kind: 'mistakes' }, mistakes).map(c => c.id)).toEqual(['l99.s01.tr-de-pt'])
+  })
+
+  it('keeps only items about one tag', () => {
+    const articles = focusCandidates(all, { kind: 'tag', tag: 'artigos' }, new Map())
+    expect(articles.length).toBeGreaterThan(0)
+    expect(articles.every(c => c.tags.includes('artigos'))).toBe(true)
+    expect(articles.some(c => c.kind === 'article')).toBe(true)
   })
 })
 

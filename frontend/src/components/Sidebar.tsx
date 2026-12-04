@@ -1,19 +1,28 @@
 import { NavLink, useLocation } from 'react-router'
+import { LockIcon } from './LockIcon'
 import { logout, type AuthState } from '../auth'
 import { lessonParts, lessons } from '../content'
+import { useProgression } from './ProgressionContext'
 import { VoiceSettings } from './VoiceSettings'
 
 const TOOLS = [
+  { to: '/como-estudar', label: 'Como estudar', hint: 'O método e como praticar' },
+  { to: '/flashcards', label: 'Flashcards', hint: 'Vocabulário com repetição espaçada' },
   { to: '/treino', label: 'Treino', hint: 'Traduzir e completar' },
+  { to: '/erros', label: 'Meus erros', hint: 'Refazer o que errou' },
+  { to: '/pontos-fracos', label: 'Pontos fracos', hint: 'Temas com mais erro' },
   { to: '/numbers', label: 'Zahlen-Trainer', hint: 'Números sem fim' },
   { to: '/progress', label: 'Fortschritt', hint: 'Progresso' },
   { to: '/glossario', label: 'Glossar', hint: 'Glossário alemão · português' },
   { to: '/uebersetzer', label: 'Übersetzer', hint: 'Tradução livre' },
 ]
 
-export function Sidebar({ onNavigate, auth }: { onNavigate: () => void; auth: AuthState }) {
+const ADMIN_TOOL = { to: '/config', label: 'Configurações', hint: 'Usuários, métricas e custos' }
+
+export function Sidebar({ onNavigate, auth, admin }: { onNavigate: () => void; auth: AuthState; admin: boolean }) {
   const location = useLocation()
   const active = /^\/lessons\/(\d+)/.exec(location.pathname)?.[1]
+  const { progression } = useProgression()
 
   return (
     <nav className="sidebar-nav" aria-label="Lições">
@@ -25,6 +34,20 @@ export function Sidebar({ onNavigate, auth }: { onNavigate: () => void; auth: Au
       <ul className="lesson-list">
         {lessons.map(lesson => {
           const isActive = active === String(lesson.number)
+          const status = progression.byLesson.get(lesson.id)?.status
+          if (status === 'locked')
+            return (
+              <li key={lesson.id}>
+                <span className="lesson-link locked" aria-disabled="true" title="Conclua a lição anterior para liberar">
+                  <span className="lesson-number">{lesson.number}</span>
+                  <span className="lesson-names">
+                    <span className="lesson-title">{lesson.title}</span>
+                    <span className="lesson-label">{lesson.navLabel}</span>
+                  </span>
+                  <span className="lesson-state"><LockIcon label="bloqueada" /></span>
+                </span>
+              </li>
+            )
           return (
             <li key={lesson.id}>
               <NavLink to={`/lessons/${lesson.number}`} className={`lesson-link${isActive ? ' active' : ''}`} onClick={onNavigate}>
@@ -33,6 +56,11 @@ export function Sidebar({ onNavigate, auth }: { onNavigate: () => void; auth: Au
                   <span className="lesson-title">{lesson.title}</span>
                   <span className="lesson-label">{lesson.navLabel}</span>
                 </span>
+                {status === 'done' && (
+                  <span className="lesson-state done" aria-label="concluída">
+                    ✓
+                  </span>
+                )}
               </NavLink>
               {isActive && (
                 <ul className="part-list">
@@ -51,7 +79,7 @@ export function Sidebar({ onNavigate, auth }: { onNavigate: () => void; auth: Au
       </ul>
 
       <ul className="tool-list">
-        {TOOLS.map(tool => (
+        {(admin ? [...TOOLS, ADMIN_TOOL] : TOOLS).map(tool => (
           <li key={tool.to}>
             <NavLink to={tool.to} className="lesson-link" onClick={onNavigate}>
               <span className="lesson-number">·</span>

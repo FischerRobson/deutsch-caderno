@@ -42,8 +42,18 @@ class UserIsolationTest {
     }
 
     @Test
+    @TestSecurity(user = "alice")
+    void aliceSeesHerBestScorePerScope() {
+        given().contentType(ContentType.JSON).body(attempt()).when().post("/api/attempts").then().statusCode(201);
+        given().when().get("/api/progress/scopes").then().statusCode(200)
+                .body("find { it.scope == 'lesson:isolation' }.attempts", org.hamcrest.Matchers.greaterThanOrEqualTo(2))
+                .body("find { it.scope == 'lesson:isolation' }.bestPercent", org.hamcrest.Matchers.equalTo(100.0f));
+    }
+
+    @Test
     @TestSecurity(user = "bob")
     void bobDoesNotSeeOtherUsersAttempts() {
         given().queryParam("scope", SCOPE).when().get("/api/attempts").then().statusCode(200).body("$", empty());
+        given().when().get("/api/progress/scopes").then().statusCode(200).body("scope", org.hamcrest.Matchers.not(org.hamcrest.Matchers.hasItem(SCOPE)));
     }
 }

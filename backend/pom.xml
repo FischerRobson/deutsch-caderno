@@ -5,7 +5,7 @@
     <parent>
         <groupId>br.com.deutsch</groupId>
         <artifactId>deutsch-caderno</artifactId>
-        <version>0.3.0</version>
+        <version>0.5.0</version>
         <relativePath>../pom.xml</relativePath>
     </parent>
     <artifactId>backend</artifactId>
@@ -66,6 +66,18 @@
         <dependency>
             <groupId>software.amazon.awssdk</groupId>
             <artifactId>translate</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>software.amazon.awssdk</groupId>
+            <artifactId>cognitoidentityprovider</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>software.amazon.awssdk</groupId>
+            <artifactId>cloudwatch</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>software.amazon.awssdk</groupId>
+            <artifactId>costexplorer</artifactId>
         </dependency>
         <dependency>
             <groupId>io.quarkus</groupId>

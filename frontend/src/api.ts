@@ -62,6 +62,40 @@ export type Mistake = {
   lastSeen: string
 }
 
+export type ScopeProgress = {
+  scope: string
+  attempts: number
+  bestPercent: number
+  lastFinishedAt: string
+}
+
+export type TagStat = {
+  tag: string
+  seen: number
+  wrong: number
+  almost: number
+  /** Percent, "quase" counts half. */
+  errorRate: number
+  lastSeen: string
+}
+
+/** FSRS state of a flashcard, as the API stores it. */
+export type StoredCard = {
+  cardId: string
+  due: string
+  stability: number
+  difficulty: number
+  scheduledDays: number
+  learningSteps: number
+  reps: number
+  lapses: number
+  state: number
+  lastReview: string
+  firstReview: string
+}
+
+export type CardReview = Omit<StoredCard, 'cardId' | 'firstReview'> & { rating: number }
+
 export type Language = 'de' | 'pt'
 
 export type TranslationResult = {
@@ -69,6 +103,37 @@ export type TranslationResult = {
   from: Language
   to: Language
   translation: string
+}
+
+export type Me = { userId: string; admin: boolean }
+
+/** Lessons the admin released on top of the progression: all of them, or the listed lesson ids. */
+export type Unlocks = { all: boolean; lessons: string[] }
+
+/** Cognito status: FORCE_CHANGE_PASSWORD until the first sign-in, then CONFIRMED. LOCAL when running without Cognito. */
+export type AdminUser = {
+  username: string
+  userId: string | null
+  email: string | null
+  status: string
+  enabled: boolean
+  admin: boolean
+  you: boolean
+  created: string | null
+  firstSeen: string | null
+  lastSeen: string | null
+  attempts: number
+  cards: number
+  reviews: number
+  translations: number
+  unlocks: Unlocks
+}
+
+export type MetricValue = { id: string; label: string; value: number; unit: 'count' | 'ms' | 'units' }
+
+export type CostReport = {
+  months: { month: string; total: number; currency: string; estimated: boolean; services: { service: string; amount: number }[] }[]
+  fetchedAt: string
 }
 
 export class ApiError extends Error {
@@ -108,7 +173,28 @@ export const api = {
   attempts: (scope?: string, limit?: number) => request<AttemptSummary[]>(`/api/attempts${query({ scope, limit })}`),
   attempt: (id: string) => request<Attempt>(`/api/attempts/${encodeURIComponent(id)}`),
   mistakes: (tag?: string) => request<Mistake[]>(`/api/mistakes${query({ tag })}`),
+  dismissMistake: (itemId: string) => request<void>(`/api/mistakes/${encodeURIComponent(itemId)}`, { method: 'DELETE' }),
+  progressScopes: () => request<ScopeProgress[]>('/api/progress/scopes'),
+  tagStats: () => request<TagStat[]>('/api/stats/tags'),
+  cards: () => request<StoredCard[]>('/api/cards'),
+  reviewCard: (cardId: string, review: CardReview) =>
+    request<StoredCard>(`/api/cards/${encodeURIComponent(cardId)}`, { method: 'PUT', body: JSON.stringify(review) }),
+  resetCard: (cardId: string) => request<void>(`/api/cards/${encodeURIComponent(cardId)}`, { method: 'DELETE' }),
   timeline: (scope?: string) => request<TimelinePoint[]>(`/api/progress/timeline${query({ scope })}`),
+  me: () => request<Me>('/api/me'),
+  unlocks: () => request<Unlocks>('/api/me/unlocks'),
+  admin: {
+    users: () => request<AdminUser[]>('/api/admin/users'),
+    invite: (email: string) => request<AdminUser>('/api/admin/users', { method: 'POST', body: JSON.stringify({ email }) }),
+    resend: (username: string) => request<void>(`/api/admin/users/${encodeURIComponent(username)}/resend`, { method: 'POST' }),
+    setEnabled: (username: string, enabled: boolean) =>
+      request<void>(`/api/admin/users/${encodeURIComponent(username)}/${enabled ? 'enable' : 'disable'}`, { method: 'POST' }),
+    remove: (username: string) => request<void>(`/api/admin/users/${encodeURIComponent(username)}`, { method: 'DELETE' }),
+    setUnlocks: (userId: string, unlocks: Unlocks) =>
+      request<Unlocks>(`/api/admin/users/${encodeURIComponent(userId)}/unlocks`, { method: 'PUT', body: JSON.stringify(unlocks) }),
+    metrics: (days: number) => request<MetricValue[]>(`/api/admin/metrics${query({ days })}`),
+    costs: (refresh = false) => request<CostReport>(`/api/admin/costs${query({ refresh: refresh ? 'true' : undefined })}`),
+  },
   translate: (text: string, from: Language, to: Language) =>
     request<TranslationResult>('/api/translate', { method: 'POST', body: JSON.stringify({ text, from, to }) }),
 }
