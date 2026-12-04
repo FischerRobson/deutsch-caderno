@@ -25,6 +25,9 @@ Browser ── React + Vite (frontend/) ── /api/* ──► Quarkus (backend
 
 ### Frontend
 
+- Como estudar (`/como-estudar`): a step by step presentation of the natural method and of each study mode. It opens
+  by itself on the first visit of someone with no attempts (remembered per account in the browser) and stays in the
+  menu and on the home page.
 - Lessons are discovered from `content/lesson-*.json`, so a new lesson file shows up in the sidebar after a build.
 - Progression (`src/lib/progression.ts`): lesson 1 is open; a lesson is completed when its best attempt in the
   Übungen reaches 80 % (a lower attempt later does not undo it), and that opens the next lesson. Locked lessons show
@@ -189,6 +192,7 @@ When the PDF changes:
 
 ### 0.4.0
 
+- Como estudar: a presentation of the method and the study modes on the first visit.
 - Flashcards with spaced repetition (FSRS) for the whole vocabulary, both directions, with audio, decks per lesson
   and a daily limit of new cards.
 - Meus erros: redo only what was answered wrong, lesson exercises in place and Treino items in a Treino session.

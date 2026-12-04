@@ -15,6 +15,7 @@ import { MistakesPage } from './pages/MistakesPage'
 import { NumbersPage } from './pages/NumbersPage'
 import { PracticePage } from './pages/PracticePage'
 import { ProgressPage } from './pages/ProgressPage'
+import { TourPage } from './pages/TourPage'
 import { TranslatePage } from './pages/TranslatePage'
 import { WeakSpotsPage } from './pages/WeakSpotsPage'
 
@@ -51,6 +52,7 @@ function topbarTitle(pathname: string): string {
   if (pathname.startsWith('/erros')) return 'Meus erros'
   if (pathname.startsWith('/pontos-fracos')) return 'Pontos fracos'
   if (pathname.startsWith('/uebersetzer')) return 'Übersetzer'
+  if (pathname.startsWith('/como-estudar')) return 'Como estudar'
   return 'Deutsch'
 }
 
@@ -84,7 +86,8 @@ export function App() {
       <div className="scrim" onClick={() => setMenuOpen(false)} />
       <main className="main">
         <Routes>
-          <Route path="/" element={<HomePage />} />
+          <Route path="/" element={<HomePage email={auth.email} />} />
+          <Route path="/como-estudar" element={<TourPage email={auth.email} />} />
           <Route path="/lessons/:number" element={<LessonPage />} />
           <Route path="/lessons/:number/:part" element={<LessonPage />} />
           <Route path="/numbers" element={<NumbersPage />} />

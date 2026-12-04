@@ -6,6 +6,7 @@ import { useProgression } from './ProgressionContext'
 import { VoiceSettings } from './VoiceSettings'
 
 const TOOLS = [
+  { to: '/como-estudar', label: 'Como estudar', hint: 'O método e como praticar' },
   { to: '/flashcards', label: 'Flashcards', hint: 'Vocabulário com repetição espaçada' },
   { to: '/treino', label: 'Treino', hint: 'Traduzir e completar' },
   { to: '/erros', label: 'Meus erros', hint: 'Refazer o que errou' },

@@ -1,14 +1,16 @@
 import { useEffect, useState } from 'react'
 import { LockIcon } from '../components/LockIcon'
-import { Link } from 'react-router'
+import { Link, useNavigate } from 'react-router'
 import { api, type AttemptSummary, type StoredCard } from '../api'
 import { useProgression } from '../components/ProgressionContext'
 import { PASS_PERCENT } from '../lib/progression'
 import { lessonScope, lessons } from '../content'
 import { dateTime, percent } from '../lib/format'
+import { tourSeen } from '../lib/onboarding'
 import { flashcardsToday } from './FlashcardsPage'
 
-export function HomePage() {
+export function HomePage({ email }: { email: string }) {
+  const navigate = useNavigate()
   const [attempts, setAttempts] = useState<AttemptSummary[] | null>(null)
   const [cards, setCards] = useState<StoredCard[] | null>(null)
   const { progression, loaded } = useProgression()
@@ -16,10 +18,22 @@ export function HomePage() {
   const [mistakes, setMistakes] = useState<number | null>(null)
 
   useEffect(() => {
-    api.attempts(undefined, 50).then(setAttempts, () => setAttempts([]))
+    let active = true
+    api.attempts(undefined, 50).then(
+      list => {
+        if (!active) return
+        setAttempts(list)
+        // First visit of someone who has not studied yet: show how the site teaches.
+        if (list.length === 0 && !tourSeen(email)) navigate('/como-estudar', { replace: true })
+      },
+      () => setAttempts([]),
+    )
     api.cards().then(setCards, () => undefined)
     api.mistakes().then(list => setMistakes(list.length), () => undefined)
-  }, [])
+    return () => {
+      active = false
+    }
+  }, [email, navigate])
 
   const lastFor = (scope: string) => attempts?.find(a => a.scope === scope)
 
@@ -28,6 +42,9 @@ export function HomePage() {
       <header className="page-header">
         <h1 className="display">Deutsch</h1>
         <p className="lead">Caderno de estudos de alemão: leia, ouça, faça os exercícios e acompanhe sua evolução.</p>
+        <Link to="/como-estudar" className="text-link">
+          Como estudar por aqui
+        </Link>
       </header>
 
       <section className="today-cards" aria-label="Para hoje">

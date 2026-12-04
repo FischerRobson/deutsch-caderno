@@ -3139,3 +3139,71 @@ a.button {
   vertical-align: -0.1em;
   flex: none;
 }
+
+/* ---------- presentation of the study method ---------- */
+
+.tour {
+  max-width: 720px;
+}
+
+.tour-top,
+.tour-actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.tour-dots {
+  display: flex;
+  gap: 4px;
+  margin: 8px 0 24px;
+}
+
+.tour-dots button {
+  flex: 1;
+  height: 18px;
+  padding: 0;
+  border: none;
+  background: linear-gradient(var(--line), var(--line)) center / 100% 6px no-repeat;
+  cursor: pointer;
+}
+
+.tour-dots button.seen {
+  background-image: linear-gradient(var(--red), var(--red));
+}
+
+.tour-slide h1:focus {
+  outline: none;
+}
+
+.tour-example {
+  font-size: 22px;
+  margin: 20px 0;
+  padding: 14px 18px;
+  background: var(--gold-soft);
+  border-left: 6px solid var(--gold);
+  border-radius: var(--radius);
+}
+
+.tour-points {
+  margin: 20px 0 28px;
+}
+
+.tour-points > div {
+  padding: 10px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.tour-points dt {
+  font-weight: 700;
+}
+
+.tour-points dd {
+  margin: 0;
+  color: var(--ink-2);
+}
+
+a.button.primary {
+  text-decoration: none;
+}
