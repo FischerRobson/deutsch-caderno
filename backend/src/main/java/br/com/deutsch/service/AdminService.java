@@ -94,7 +94,8 @@ public class AdminService {
         if (!"FORCE_CHANGE_PASSWORD".equals(user.status())) {
             throw new BadRequestException("Esse usuário já entrou no site: não há convite para reenviar.");
         }
-        directory.resendInvite(username);
+        // Cognito only resends by the sign-in name (the email), not by the internal username.
+        directory.resendInvite(user.email());
     }
 
     public void setEnabled(String username, boolean enabled, String currentUserId) {
