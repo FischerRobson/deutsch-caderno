@@ -1,0 +1,1006 @@
+{
+  "id": "l18",
+  "number": 18,
+  "title": "Arbeit und Studium",
+  "subtitle": "Profissões, obrigações e motivos",
+  "navLabel": "Trabalho e estudo",
+  "goal": "Ao final desta lição você vai falar da sua profissão (als), do que precisa fazer (müssen), do que quer ser (werden) e explicar o motivo com weil.",
+  "lesetext": {
+    "intro": "Jonas e Mia conversam sobre trabalho e estudo. Repare onde fica o verbo depois de weil.",
+    "blocks": [
+      {
+        "id": "l18.b1",
+        "heading": "Was machst du beruflich?",
+        "sentences": [
+          {
+            "id": "l18.s01",
+            "speaker": "Mia",
+            "de": "Was machst du beruflich?",
+            "pt": "O que você faz profissionalmente?",
+            "notes": [
+              {
+                "anchor": "beruflich",
+                "term": "beruflich",
+                "text": "profissionalmente"
+              }
+            ],
+            "tags": [
+              "beruf"
+            ]
+          },
+          {
+            "id": "l18.s02",
+            "speaker": "Jonas",
+            "de": "Ich arbeite als Krankenpfleger.",
+            "pt": "Trabalho como enfermeiro.",
+            "notes": [
+              {
+                "anchor": "als",
+                "term": "als",
+                "text": "como (profissão)"
+              }
+            ],
+            "tags": [
+              "als-beruf"
+            ]
+          },
+          {
+            "id": "l18.s03",
+            "speaker": "Jonas",
+            "de": "Ich arbeite in einem Krankenhaus.",
+            "pt": "Trabalho em um hospital.",
+            "notes": [
+              {
+                "anchor": "Krankenhaus",
+                "term": "das Krankenhaus",
+                "text": "hospital"
+              }
+            ],
+            "tags": [
+              "beruf"
+            ]
+          },
+          {
+            "id": "l18.s04",
+            "speaker": "Jonas",
+            "de": "Und du? Studierst du noch?",
+            "pt": "E você? Ainda estuda?",
+            "practice": false,
+            "notes": [
+              {
+                "anchor": "noch",
+                "term": "noch",
+                "text": "ainda"
+              }
+            ],
+            "tags": [
+              "beruf"
+            ]
+          },
+          {
+            "id": "l18.s05",
+            "speaker": "Mia",
+            "de": "Ja, ich studiere Informatik.",
+            "pt": "Sim, eu estudo informática.",
+            "notes": [
+              {
+                "anchor": "Informatik",
+                "term": "die Informatik",
+                "text": "informática"
+              }
+            ],
+            "tags": [
+              "beruf"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "l18.b2",
+        "heading": "Ein langer Tag",
+        "sentences": [
+          {
+            "id": "l18.s06",
+            "speaker": "Jonas",
+            "de": "Ich muss früh aufstehen.",
+            "pt": "Preciso levantar cedo.",
+            "notes": [
+              {
+                "anchor": "muss",
+                "term": "müssen",
+                "text": "precisar, ter que"
+              }
+            ],
+            "tags": [
+              "muessen"
+            ]
+          },
+          {
+            "id": "l18.s07",
+            "speaker": "Jonas",
+            "de": "Heute muss ich bis acht Uhr arbeiten.",
+            "pt": "Hoje tenho que trabalhar até as oito.",
+            "notes": [
+              {
+                "anchor": "muss",
+                "term": "müssen",
+                "text": "ter que"
+              }
+            ],
+            "tags": [
+              "muessen"
+            ]
+          },
+          {
+            "id": "l18.s08",
+            "speaker": "Mia",
+            "de": "Am Freitag habe ich eine Prüfung.",
+            "pt": "Na sexta tenho uma prova.",
+            "notes": [
+              {
+                "anchor": "Prüfung",
+                "term": "die Prüfung",
+                "text": "prova"
+              }
+            ],
+            "tags": [
+              "beruf"
+            ]
+          },
+          {
+            "id": "l18.s09",
+            "speaker": "Mia",
+            "de": "Deshalb muss ich viel lernen.",
+            "pt": "Por isso preciso estudar muito.",
+            "notes": [
+              {
+                "anchor": "Deshalb",
+                "term": "deshalb",
+                "text": "por isso"
+              }
+            ],
+            "tags": [
+              "muessen"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "l18.b3",
+        "heading": "Pläne",
+        "sentences": [
+          {
+            "id": "l18.s10",
+            "speaker": "Mia",
+            "de": "Ich lerne Deutsch, weil ich in Deutschland arbeiten will.",
+            "pt": "Aprendo alemão porque quero trabalhar na Alemanha.",
+            "notes": [
+              {
+                "anchor": "weil",
+                "term": "weil",
+                "text": "porque"
+              }
+            ],
+            "tags": [
+              "weil-verbo"
+            ]
+          },
+          {
+            "id": "l18.s11",
+            "speaker": "Jonas",
+            "de": "Was willst du werden?",
+            "pt": "O que você quer ser?",
+            "notes": [
+              {
+                "anchor": "werden",
+                "term": "werden",
+                "text": "tornar-se"
+              }
+            ],
+            "tags": [
+              "werden"
+            ]
+          },
+          {
+            "id": "l18.s12",
+            "speaker": "Mia",
+            "de": "Ich will Programmiererin werden.",
+            "pt": "Quero ser programadora.",
+            "notes": [
+              {
+                "anchor": "Programmiererin",
+                "term": "die Programmiererin",
+                "text": "programadora"
+              }
+            ],
+            "tags": [
+              "werden"
+            ]
+          },
+          {
+            "id": "l18.s13",
+            "speaker": "Mia",
+            "de": "Der Beruf gefällt mir, weil er interessant ist.",
+            "pt": "Gosto da profissão porque ela é interessante.",
+            "notes": [
+              {
+                "anchor": "weil",
+                "term": "weil",
+                "text": "porque"
+              }
+            ],
+            "tags": [
+              "weil-verbo"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "vocabulary": {
+    "intro": "Profissões, o local de trabalho e os verbos do dia a dia.",
+    "groups": [
+      {
+        "id": "berufe",
+        "kind": "entries",
+        "title": "Die Berufe",
+        "entries": [
+          {
+            "id": "v.beruf",
+            "de": "Beruf",
+            "article": "der",
+            "plural": "Berufe",
+            "pos": "noun",
+            "pronunciation": "[berúf]",
+            "pt": "profissão",
+            "lessons": [
+              "l18"
+            ]
+          },
+          {
+            "id": "v.arzt",
+            "de": "Arzt",
+            "article": "der",
+            "plural": "Ärzte",
+            "pos": "noun",
+            "pronunciation": "[artst]",
+            "pt": "médico",
+            "lessons": [
+              "l18"
+            ]
+          },
+          {
+            "id": "v.aerztin",
+            "de": "Ärztin",
+            "article": "die",
+            "plural": "Ärztinnen",
+            "pos": "noun",
+            "pronunciation": "[értstin]",
+            "pt": "médica",
+            "lessons": [
+              "l18"
+            ]
+          },
+          {
+            "id": "v.krankenpfleger",
+            "de": "Krankenpfleger",
+            "article": "der",
+            "plural": "Krankenpfleger",
+            "pos": "noun",
+            "pronunciation": "[kránken-pflêga]",
+            "pt": "enfermeiro",
+            "lessons": [
+              "l18"
+            ]
+          },
+          {
+            "id": "v.ingenieur",
+            "de": "Ingenieur",
+            "article": "der",
+            "plural": "Ingenieure",
+            "pos": "noun",
+            "pronunciation": "[injeniôr]",
+            "pt": "engenheiro",
+            "lessons": [
+              "l18"
+            ]
+          },
+          {
+            "id": "v.programmiererin",
+            "de": "Programmiererin",
+            "article": "die",
+            "plural": "Programmiererinnen",
+            "pos": "noun",
+            "pronunciation": "[programírerin]",
+            "pt": "programadora",
+            "lessons": [
+              "l18"
+            ]
+          },
+          {
+            "id": "v.koch",
+            "de": "Koch",
+            "article": "der",
+            "plural": "Köche",
+            "pos": "noun",
+            "pronunciation": "[kóch]",
+            "pt": "cozinheiro",
+            "lessons": [
+              "l18"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "arbeitsplatz",
+        "kind": "entries",
+        "title": "Arbeit und Studium",
+        "entries": [
+          {
+            "id": "v.buero",
+            "de": "Büro",
+            "article": "das",
+            "plural": "Büros",
+            "pos": "noun",
+            "pronunciation": "[bürô]",
+            "pt": "escritório",
+            "lessons": [
+              "l18"
+            ]
+          },
+          {
+            "id": "v.firma",
+            "de": "Firma",
+            "article": "die",
+            "plural": "Firmen",
+            "pos": "noun",
+            "pronunciation": "[fírma]",
+            "pt": "empresa",
+            "lessons": [
+              "l18"
+            ]
+          },
+          {
+            "id": "v.krankenhaus",
+            "de": "Krankenhaus",
+            "article": "das",
+            "plural": "Krankenhäuser",
+            "pos": "noun",
+            "pronunciation": "[kránken-haus]",
+            "pt": "hospital",
+            "lessons": [
+              "l18"
+            ]
+          },
+          {
+            "id": "v.kollege",
+            "de": "Kollege",
+            "article": "der",
+            "plural": "Kollegen",
+            "pos": "noun",
+            "pronunciation": "[kolêgue]",
+            "pt": "colega",
+            "lessons": [
+              "l18"
+            ]
+          },
+          {
+            "id": "v.informatik",
+            "de": "Informatik",
+            "article": "die",
+            "plural": null,
+            "pos": "noun",
+            "pronunciation": "[informátik]",
+            "pt": "informática",
+            "lessons": [
+              "l18"
+            ]
+          },
+          {
+            "id": "v.muessen",
+            "de": "müssen",
+            "pos": "verb",
+            "pronunciation": "[müssen]",
+            "pt": "precisar, ter que",
+            "lessons": [
+              "l18"
+            ]
+          },
+          {
+            "id": "v.werden",
+            "de": "werden",
+            "pos": "verb",
+            "pronunciation": "[vêrden]",
+            "pt": "tornar-se",
+            "lessons": [
+              "l18"
+            ]
+          },
+          {
+            "id": "v.deshalb",
+            "de": "deshalb",
+            "pos": "adv",
+            "pronunciation": "[des-halp]",
+            "pt": "por isso",
+            "lessons": [
+              "l18"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "grammar": {
+    "intro": "Profissão sem artigo, obrigação com müssen e o motivo com weil.",
+    "sections": [
+      {
+        "id": "als-beruf",
+        "title": "Profissão: sem artigo",
+        "blocks": [
+          {
+            "type": "table",
+            "columns": [
+              "Alemão",
+              "Português"
+            ],
+            "rows": [
+              [
+                "Ich bin **Arzt**.",
+                "Sou médico."
+              ],
+              [
+                "Sie ist **Ärztin**.",
+                "Ela é médica."
+              ],
+              [
+                "Ich arbeite **als** Koch.",
+                "Trabalho como cozinheiro."
+              ]
+            ],
+            "germanColumns": [
+              0
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "important",
+            "paragraphs": [
+              "Em alemão não se diz \"ich bin **ein** Arzt\" para informar a profissão."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "muessen",
+        "title": "müssen: obrigação",
+        "blocks": [
+          {
+            "type": "text",
+            "rich": "Como os outros modais, o segundo verbo vai para o **fim**."
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Alemão",
+              "Português"
+            ],
+            "rows": [
+              [
+                "Ich **muss** heute arbeiten.",
+                "Tenho que trabalhar hoje."
+              ],
+              [
+                "Du **musst** nicht kommen.",
+                "Você não precisa vir."
+              ]
+            ],
+            "germanColumns": [
+              0
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "tip",
+            "paragraphs": [
+              "**nicht müssen** é não precisar. Para proibição use **nicht dürfen** (lição 16)."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "weil",
+        "title": "weil: o verbo vai para o fim",
+        "blocks": [
+          {
+            "type": "table",
+            "columns": [
+              "Frase normal",
+              "Com weil"
+            ],
+            "rows": [
+              [
+                "Ich **habe** eine Prüfung.",
+                "..., weil ich eine Prüfung **habe**."
+              ],
+              [
+                "Er **ist** interessant.",
+                "..., weil er interessant **ist**."
+              ],
+              [
+                "Ich **will** reisen.",
+                "..., weil ich reisen **will**."
+              ]
+            ],
+            "germanColumns": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "verbs": {
+    "tables": [
+      {
+        "id": "l18.k.muessen",
+        "infinitive": "müssen",
+        "pt": "precisar, ter que",
+        "kind": "modal",
+        "participle": "gemusst",
+        "auxiliary": "haben",
+        "tenses": [
+          {
+            "id": "praesens",
+            "label": "Präsens",
+            "forms": [
+              "[[muss]]",
+              "[[musst]]",
+              "[[muss]]",
+              "müssen",
+              "müsst",
+              "müssen"
+            ]
+          }
+        ],
+        "examples": [
+          {
+            "de": "Ich muss jetzt gehen.",
+            "pt": "Tenho que ir agora."
+          }
+        ],
+        "tags": [
+          "muessen-verb"
+        ]
+      },
+      {
+        "id": "l18.k.werden",
+        "infinitive": "werden",
+        "pt": "tornar-se",
+        "kind": "irregular",
+        "participle": "geworden",
+        "auxiliary": "sein",
+        "tenses": [
+          {
+            "id": "praesens",
+            "label": "Präsens",
+            "forms": [
+              "werde",
+              "[[wirst]]",
+              "[[wird]]",
+              "werden",
+              "werdet",
+              "werden"
+            ]
+          }
+        ],
+        "examples": [
+          {
+            "de": "Er wird Arzt.",
+            "pt": "Ele vai ser médico."
+          }
+        ],
+        "tags": [
+          "werden"
+        ]
+      },
+      {
+        "id": "l18.k.arbeiten",
+        "infinitive": "arbeiten",
+        "pt": "trabalhar",
+        "kind": "regular",
+        "participle": "gearbeitet",
+        "auxiliary": "haben",
+        "note": "O radical termina em t: entra um e antes de st e t.",
+        "tenses": [
+          {
+            "id": "praesens",
+            "label": "Präsens",
+            "forms": [
+              "arbeite",
+              "arbeitest",
+              "arbeitet",
+              "arbeiten",
+              "arbeitet",
+              "arbeiten"
+            ]
+          }
+        ],
+        "examples": [
+          {
+            "de": "Wir arbeiten in einem Büro.",
+            "pt": "Trabalhamos em um escritório."
+          }
+        ],
+        "tags": [
+          "arbeiten"
+        ]
+      }
+    ]
+  },
+  "practice": {
+    "sentences": [
+      {
+        "id": "l18.p01",
+        "de": "Ich bin Ingenieur.",
+        "pt": "Sou engenheiro.",
+        "gaps": [
+          "bin",
+          "Ingenieur"
+        ],
+        "tags": [
+          "als-beruf"
+        ]
+      },
+      {
+        "id": "l18.p02",
+        "de": "Sie arbeitet als Ärztin.",
+        "pt": "Ela trabalha como médica.",
+        "gaps": [
+          "arbeitet",
+          "als"
+        ],
+        "tags": [
+          "als-beruf",
+          "arbeiten"
+        ]
+      },
+      {
+        "id": "l18.p03",
+        "de": "Ich muss heute arbeiten.",
+        "pt": "Tenho que trabalhar hoje.",
+        "gaps": [
+          "muss",
+          "arbeiten"
+        ],
+        "tags": [
+          "muessen"
+        ]
+      },
+      {
+        "id": "l18.p04",
+        "de": "Musst du viel lernen?",
+        "pt": "Você precisa estudar muito?",
+        "gaps": [
+          "Musst",
+          "lernen"
+        ],
+        "tags": [
+          "muessen"
+        ]
+      },
+      {
+        "id": "l18.p05",
+        "de": "Er arbeitet in einer Firma.",
+        "pt": "Ele trabalha em uma empresa.",
+        "gaps": [
+          "arbeitet",
+          "Firma"
+        ],
+        "tags": [
+          "beruf"
+        ]
+      },
+      {
+        "id": "l18.p06",
+        "de": "Mein Kollege ist sehr nett.",
+        "pt": "Meu colega é muito simpático.",
+        "gaps": [
+          "Kollege",
+          "ist"
+        ],
+        "tags": [
+          "beruf"
+        ]
+      },
+      {
+        "id": "l18.p07",
+        "de": "Ich lerne, weil ich eine Prüfung habe.",
+        "pt": "Estudo porque tenho uma prova.",
+        "gaps": [
+          "weil",
+          "habe"
+        ],
+        "tags": [
+          "weil-verbo"
+        ]
+      },
+      {
+        "id": "l18.p08",
+        "de": "Sie will Ärztin werden.",
+        "pt": "Ela quer ser médica.",
+        "gaps": [
+          "will",
+          "werden"
+        ],
+        "tags": [
+          "werden"
+        ]
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "l18.A",
+      "letter": "A",
+      "title": "müssen oder dürfen?",
+      "instruction": "Escolha",
+      "kind": "choice",
+      "tags": [
+        "muessen"
+      ],
+      "items": [
+        {
+          "id": "l18.A.1",
+          "prompt": "Ich habe eine Prüfung. Ich ___ lernen.",
+          "answers": [
+            [
+              "muss"
+            ]
+          ],
+          "options": [
+            "muss",
+            "darf"
+          ]
+        },
+        {
+          "id": "l18.A.2",
+          "prompt": "Hier ___ man nicht rauchen.",
+          "answers": [
+            [
+              "darf"
+            ]
+          ],
+          "options": [
+            "muss",
+            "darf"
+          ]
+        },
+        {
+          "id": "l18.A.3",
+          "prompt": "Der Kurs beginnt um acht. Wir ___ früh aufstehen.",
+          "answers": [
+            [
+              "müssen"
+            ]
+          ],
+          "options": [
+            "müssen",
+            "dürfen"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l18.B",
+      "letter": "B",
+      "title": "müssen und werden",
+      "instruction": "Conjugue",
+      "kind": "fill",
+      "tags": [
+        "muessen-verb",
+        "werden"
+      ],
+      "items": [
+        {
+          "id": "l18.B.1",
+          "prompt": "Du ___ heute arbeiten. (müssen)",
+          "answers": [
+            [
+              "musst"
+            ]
+          ]
+        },
+        {
+          "id": "l18.B.2",
+          "prompt": "Er ___ viel lernen. (müssen)",
+          "answers": [
+            [
+              "muss"
+            ]
+          ]
+        },
+        {
+          "id": "l18.B.3",
+          "prompt": "Sie ___ Ärztin. (werden)",
+          "answers": [
+            [
+              "wird"
+            ]
+          ]
+        },
+        {
+          "id": "l18.B.4",
+          "prompt": "Was ___ du? (werden)",
+          "answers": [
+            [
+              "wirst"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l18.C",
+      "letter": "C",
+      "title": "weil",
+      "instruction": "Complete com o verbo no fim",
+      "kind": "fill",
+      "tags": [
+        "weil-verbo"
+      ],
+      "items": [
+        {
+          "id": "l18.C.1",
+          "prompt": "Ich bleibe zu Hause, weil ich krank ___ . (sein)",
+          "answers": [
+            [
+              "bin"
+            ]
+          ]
+        },
+        {
+          "id": "l18.C.2",
+          "prompt": "Er lernt viel, weil er eine Prüfung ___ . (haben)",
+          "answers": [
+            [
+              "hat"
+            ]
+          ]
+        },
+        {
+          "id": "l18.C.3",
+          "prompt": "Sie lernt Deutsch, weil sie in Wien arbeiten ___ . (wollen)",
+          "answers": [
+            [
+              "will"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l18.D",
+      "letter": "D",
+      "title": "Richtig / falsch",
+      "instruction": "Sobre o texto",
+      "kind": "truefalse",
+      "tags": [],
+      "items": [
+        {
+          "id": "l18.D.1",
+          "prompt": "Jonas arbeitet als Krankenpfleger.",
+          "answers": [
+            [
+              "R"
+            ]
+          ],
+          "ref": "l18.s02"
+        },
+        {
+          "id": "l18.D.2",
+          "prompt": "Mia studiert Medizin.",
+          "answers": [
+            [
+              "F"
+            ]
+          ],
+          "ref": "l18.s05"
+        },
+        {
+          "id": "l18.D.3",
+          "prompt": "Am Freitag gibt es eine Prüfung.",
+          "answers": [
+            [
+              "R"
+            ]
+          ],
+          "ref": "l18.s08"
+        },
+        {
+          "id": "l18.D.4",
+          "prompt": "Mia will Ärztin werden.",
+          "answers": [
+            [
+              "F"
+            ]
+          ],
+          "ref": "l18.s12"
+        }
+      ]
+    },
+    {
+      "id": "l18.E",
+      "letter": "E",
+      "title": "Übersetzen",
+      "instruction": "Escreva em alemão",
+      "kind": "translate",
+      "tags": [
+        "beruf"
+      ],
+      "items": [
+        {
+          "id": "l18.E.1",
+          "prompt": "O que você faz profissionalmente?",
+          "answers": [
+            [
+              "Was machst du beruflich?"
+            ]
+          ]
+        },
+        {
+          "id": "l18.E.2",
+          "prompt": "Sou engenheiro.",
+          "answers": [
+            [
+              "Ich bin Ingenieur."
+            ]
+          ]
+        },
+        {
+          "id": "l18.E.3",
+          "prompt": "Preciso levantar cedo.",
+          "answers": [
+            [
+              "Ich muss früh aufstehen."
+            ]
+          ]
+        },
+        {
+          "id": "l18.E.4",
+          "prompt": "Quero ser programadora.",
+          "answers": [
+            [
+              "Ich will Programmiererin werden."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l18.F",
+      "letter": "F",
+      "title": "Und du?",
+      "instruction": "Responda em alemão",
+      "kind": "open",
+      "tags": [],
+      "items": [
+        {
+          "id": "l18.F.1",
+          "prompt": "Was machst du beruflich?",
+          "answers": []
+        },
+        {
+          "id": "l18.F.2",
+          "prompt": "Was musst du heute machen?",
+          "answers": []
+        },
+        {
+          "id": "l18.F.3",
+          "prompt": "Warum lernst du Deutsch? (weil ...)",
+          "answers": []
+        }
+      ]
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 # deutsch-caderno
 
 Personal German study site built from the study notebook `content/source/Deutsch_Caderno.pdf` (lessons 1 to 12),
-plus lessons 13 to 15 written outside the notebook.
+plus lessons 13 to 18 written outside the notebook.
 Every lesson has a reading text with notes, vocabulary, grammar, verb conjugation tables and exercises that are
 corrected on the spot. The Treino mode draws Duolingo-style tasks from the lessons.
 Attempts are saved so you can redo a lesson and compare it with earlier tries.
@@ -234,7 +234,7 @@ When the PDF changes:
 
 ### 0.6.0
 
-- Lessons 13 (Termine), 14 (Unterwegs) and 15 (Auf Reisen), with text, vocabulary, grammar, verb tables, Treino
+- Lessons 13 (Termine), 14 (Unterwegs), 15 (Auf Reisen), 16 (Im Hotel), 17 (Einkaufen) and 18 (Arbeit und Studium), with text, vocabulary, grammar, verb tables, Treino
   sentences and exercises. They are not in the notebook PDF and their German still needs review.
 
 ### 0.5.2

@@ -47,8 +47,8 @@
 
 ### Phase 5: lessons beyond the notebook (v0.6.0)
 
-- Lessons 13 Termine, 14 Unterwegs and 15 Auf Reisen, to be reviewed and then added to the notebook.
-- Still planned: 16 Im Hotel, 17 Einkaufen, 18 Arbeit und Studium, 19 Gesundheit, 20 Zu Hause, 21
+- Lessons 13 Termine, 14 Unterwegs, 15 Auf Reisen, 16 Im Hotel, 17 Einkaufen and 18 Arbeit und Studium, to be reviewed and then added to the notebook.
+- Still planned: 19 Gesundheit, 20 Zu Hause, 21
   Dienstleistungen, 22 Freizeit (Perfekt). None of the new words is in the Glossar yet.
 
 ## Next

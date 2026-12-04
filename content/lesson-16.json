@@ -1,0 +1,968 @@
+{
+  "id": "l16",
+  "number": 16,
+  "title": "Im Hotel",
+  "subtitle": "Reservar, chegar e pedir ajuda",
+  "navLabel": "No hotel",
+  "goal": "Ao final desta lição você vai reservar um quarto, fazer o check-in, perguntar o que pode (dürfen) e avisar que algo não funciona.",
+  "lesetext": {
+    "intro": "Anna chega a um hotel em Hamburgo. Repare em como se diz por quantas noites (für) e como se pede permissão.",
+    "blocks": [
+      {
+        "id": "l16.b1",
+        "heading": "An der Rezeption",
+        "sentences": [
+          {
+            "id": "l16.s01",
+            "speaker": "Anna",
+            "de": "Guten Abend, ich habe eine Reservierung.",
+            "pt": "Boa noite, eu tenho uma reserva.",
+            "notes": [
+              {
+                "anchor": "Reservierung",
+                "term": "die Reservierung",
+                "text": "reserva"
+              }
+            ],
+            "tags": [
+              "hotel"
+            ]
+          },
+          {
+            "id": "l16.s02",
+            "speaker": "Rezeption",
+            "de": "Für wie viele Nächte?",
+            "pt": "Para quantas noites?",
+            "notes": [
+              {
+                "anchor": "Nächte",
+                "term": "die Nacht, die Nächte",
+                "text": "noite, noites"
+              }
+            ],
+            "tags": [
+              "fuer"
+            ]
+          },
+          {
+            "id": "l16.s03",
+            "speaker": "Anna",
+            "de": "Für drei Nächte, bitte.",
+            "pt": "Para três noites, por favor.",
+            "notes": [
+              {
+                "anchor": "Für",
+                "term": "für",
+                "text": "para, por (duração)"
+              }
+            ],
+            "tags": [
+              "fuer"
+            ]
+          },
+          {
+            "id": "l16.s04",
+            "speaker": "Rezeption",
+            "de": "Hier ist Ihr Schlüssel.",
+            "pt": "Aqui está a sua chave.",
+            "notes": [
+              {
+                "anchor": "Ihr",
+                "term": "Ihr",
+                "text": "seu, sua (formal)"
+              }
+            ],
+            "tags": [
+              "hotel"
+            ]
+          },
+          {
+            "id": "l16.s05",
+            "speaker": "Rezeption",
+            "de": "Das Zimmer ist im zweiten Stock.",
+            "pt": "O quarto fica no segundo andar.",
+            "notes": [
+              {
+                "anchor": "im zweiten Stock",
+                "term": "der Stock",
+                "text": "andar"
+              }
+            ],
+            "tags": [
+              "hotel"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "l16.b2",
+        "heading": "Fragen an der Rezeption",
+        "sentences": [
+          {
+            "id": "l16.s06",
+            "speaker": "Anna",
+            "de": "Gibt es hier WLAN?",
+            "pt": "Tem wi-fi aqui?",
+            "notes": [
+              {
+                "anchor": "Gibt es",
+                "term": "es gibt",
+                "text": "há, tem"
+              }
+            ],
+            "tags": [
+              "hotel"
+            ]
+          },
+          {
+            "id": "l16.s07",
+            "speaker": "Anna",
+            "de": "Wann gibt es Frühstück?",
+            "pt": "Quando é servido o café da manhã?",
+            "notes": [
+              {
+                "anchor": "Frühstück",
+                "term": "das Frühstück",
+                "text": "café da manhã"
+              }
+            ],
+            "tags": [
+              "hotel"
+            ]
+          },
+          {
+            "id": "l16.s08",
+            "speaker": "Rezeption",
+            "de": "Von sieben bis zehn Uhr.",
+            "pt": "Das sete às dez.",
+            "practice": false,
+            "notes": [
+              {
+                "anchor": "Von",
+                "term": "von ... bis",
+                "text": "de ... até"
+              }
+            ],
+            "tags": [
+              "hotel"
+            ]
+          },
+          {
+            "id": "l16.s09",
+            "speaker": "Anna",
+            "de": "Darf ich hier rauchen?",
+            "pt": "Posso fumar aqui?",
+            "notes": [
+              {
+                "anchor": "Darf",
+                "term": "dürfen",
+                "text": "poder (ter permissão)"
+              }
+            ],
+            "tags": [
+              "duerfen"
+            ]
+          },
+          {
+            "id": "l16.s10",
+            "speaker": "Rezeption",
+            "de": "Nein, hier dürfen Sie nicht rauchen.",
+            "pt": "Não, aqui o senhor não pode fumar.",
+            "notes": [
+              {
+                "anchor": "dürfen",
+                "term": "dürfen",
+                "text": "poder, ter permissão"
+              }
+            ],
+            "tags": [
+              "duerfen"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "l16.b3",
+        "heading": "Ein Problem",
+        "sentences": [
+          {
+            "id": "l16.s11",
+            "speaker": "Anna",
+            "de": "Entschuldigung, die Dusche funktioniert nicht.",
+            "pt": "Com licença, o chuveiro não funciona.",
+            "notes": [
+              {
+                "anchor": "funktioniert",
+                "term": "funktionieren",
+                "text": "funcionar"
+              }
+            ],
+            "tags": [
+              "problema"
+            ]
+          },
+          {
+            "id": "l16.s12",
+            "speaker": "Anna",
+            "de": "Es gibt kein warmes Wasser.",
+            "pt": "Não tem água quente.",
+            "notes": [
+              {
+                "anchor": "kein",
+                "term": "kein",
+                "text": "nenhum, não tem"
+              }
+            ],
+            "tags": [
+              "problema"
+            ]
+          },
+          {
+            "id": "l16.s13",
+            "speaker": "Rezeption",
+            "de": "Wir schicken sofort jemanden.",
+            "pt": "Vamos mandar alguém imediatamente.",
+            "notes": [
+              {
+                "anchor": "sofort",
+                "term": "sofort",
+                "text": "imediatamente"
+              }
+            ],
+            "tags": [
+              "problema"
+            ]
+          },
+          {
+            "id": "l16.s14",
+            "speaker": "Rezeption",
+            "de": "Wie lange bleiben Sie?",
+            "pt": "Quanto tempo o senhor vai ficar?",
+            "notes": [
+              {
+                "anchor": "bleiben",
+                "term": "bleiben",
+                "text": "ficar"
+              }
+            ],
+            "tags": [
+              "bleiben"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "vocabulary": {
+    "intro": "Reserva, quarto, serviços e problemas no hotel.",
+    "groups": [
+      {
+        "id": "hotelwoerter",
+        "kind": "entries",
+        "title": "Im Hotel",
+        "entries": [
+          {
+            "id": "v.hotel",
+            "de": "Hotel",
+            "article": "das",
+            "plural": "Hotels",
+            "pos": "noun",
+            "pronunciation": "[hotél]",
+            "pt": "hotel",
+            "lessons": [
+              "l16"
+            ]
+          },
+          {
+            "id": "v.rezeption",
+            "de": "Rezeption",
+            "article": "die",
+            "plural": "Rezeptionen",
+            "pos": "noun",
+            "pronunciation": "[retsep-tsiôn]",
+            "pt": "recepção",
+            "lessons": [
+              "l16"
+            ]
+          },
+          {
+            "id": "v.reservierung",
+            "de": "Reservierung",
+            "article": "die",
+            "plural": "Reservierungen",
+            "pos": "noun",
+            "pronunciation": "[rezervírung]",
+            "pt": "reserva",
+            "lessons": [
+              "l16"
+            ]
+          },
+          {
+            "id": "v.einzelzimmer",
+            "de": "Einzelzimmer",
+            "article": "das",
+            "plural": "Einzelzimmer",
+            "pos": "noun",
+            "pronunciation": "[áintsel-tsima]",
+            "pt": "quarto individual",
+            "lessons": [
+              "l16"
+            ]
+          },
+          {
+            "id": "v.doppelzimmer",
+            "de": "Doppelzimmer",
+            "article": "das",
+            "plural": "Doppelzimmer",
+            "pos": "noun",
+            "pronunciation": "[dópel-tsima]",
+            "pt": "quarto duplo",
+            "lessons": [
+              "l16"
+            ]
+          },
+          {
+            "id": "v.stock",
+            "de": "Stock",
+            "article": "der",
+            "plural": "Stockwerke",
+            "pos": "noun",
+            "pronunciation": "[chtók]",
+            "pt": "andar",
+            "lessons": [
+              "l16"
+            ]
+          },
+          {
+            "id": "v.aufzug",
+            "de": "Aufzug",
+            "article": "der",
+            "plural": "Aufzüge",
+            "pos": "noun",
+            "pronunciation": "[áuf-tsúk]",
+            "pt": "elevador",
+            "lessons": [
+              "l16"
+            ]
+          },
+          {
+            "id": "v.handtuch",
+            "de": "Handtuch",
+            "article": "das",
+            "plural": "Handtücher",
+            "pos": "noun",
+            "pronunciation": "[hánt-tuch]",
+            "pt": "toalha",
+            "lessons": [
+              "l16"
+            ]
+          },
+          {
+            "id": "v.wlan",
+            "de": "WLAN",
+            "article": "das",
+            "plural": "WLANs",
+            "pos": "noun",
+            "pronunciation": "[vê-lan]",
+            "pt": "wi-fi",
+            "lessons": [
+              "l16"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "hotelverben",
+        "kind": "entries",
+        "title": "Verben",
+        "entries": [
+          {
+            "id": "v.reservieren",
+            "de": "reservieren",
+            "pos": "verb",
+            "pronunciation": "[rezervíren]",
+            "pt": "reservar",
+            "lessons": [
+              "l16"
+            ]
+          },
+          {
+            "id": "v.bleiben",
+            "de": "bleiben",
+            "pos": "verb",
+            "pronunciation": "[bláiben]",
+            "pt": "ficar",
+            "lessons": [
+              "l16"
+            ]
+          },
+          {
+            "id": "v.duerfen",
+            "de": "dürfen",
+            "pos": "verb",
+            "pronunciation": "[dürfen]",
+            "pt": "poder, ter permissão",
+            "lessons": [
+              "l16"
+            ]
+          },
+          {
+            "id": "v.rauchen",
+            "de": "rauchen",
+            "pos": "verb",
+            "pronunciation": "[ráuchen]",
+            "pt": "fumar",
+            "lessons": [
+              "l16"
+            ]
+          },
+          {
+            "id": "v.funktionieren",
+            "de": "funktionieren",
+            "pos": "verb",
+            "pronunciation": "[funk-tsioníren]",
+            "pt": "funcionar",
+            "lessons": [
+              "l16"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "grammar": {
+    "intro": "Duração com für, permissão com dürfen e o que há no hotel.",
+    "sections": [
+      {
+        "id": "fuer",
+        "title": "für: por quanto tempo",
+        "blocks": [
+          {
+            "type": "table",
+            "columns": [
+              "Alemão",
+              "Português"
+            ],
+            "rows": [
+              [
+                "für **eine** Nacht",
+                "por uma noite"
+              ],
+              [
+                "für **zwei** Nächte",
+                "por duas noites"
+              ],
+              [
+                "für **einen** Tag",
+                "por um dia"
+              ],
+              [
+                "für **eine** Person",
+                "para uma pessoa"
+              ]
+            ],
+            "germanColumns": [
+              0
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "important",
+            "paragraphs": [
+              "Depois de **für** vem o acusativo: der → **den**, ein → **einen**."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "duerfen-erlaubnis",
+        "title": "dürfen: permissão",
+        "blocks": [
+          {
+            "type": "text",
+            "rich": "**dürfen** é poder no sentido de ter permissão. O outro verbo vai para o fim."
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Alemão",
+              "Português"
+            ],
+            "rows": [
+              [
+                "**Darf** ich hier parken?",
+                "Posso estacionar aqui?"
+              ],
+              [
+                "Hier **darf** man nicht rauchen.",
+                "Não se pode fumar aqui."
+              ]
+            ],
+            "germanColumns": [
+              0
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "tip",
+            "paragraphs": [
+              "**können** (lição 13) é conseguir ou ter possibilidade; **dürfen** é ter permissão."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "verbs": {
+    "tables": [
+      {
+        "id": "l16.k.duerfen",
+        "infinitive": "dürfen",
+        "pt": "poder, ter permissão",
+        "kind": "modal",
+        "participle": "gedurft",
+        "auxiliary": "haben",
+        "tenses": [
+          {
+            "id": "praesens",
+            "label": "Präsens",
+            "forms": [
+              "[[darf]]",
+              "[[darfst]]",
+              "[[darf]]",
+              "dürfen",
+              "dürft",
+              "dürfen"
+            ]
+          }
+        ],
+        "examples": [
+          {
+            "de": "Darf ich hier sitzen?",
+            "pt": "Posso sentar aqui?"
+          }
+        ],
+        "tags": [
+          "duerfen-verb"
+        ]
+      },
+      {
+        "id": "l16.k.bleiben",
+        "infinitive": "bleiben",
+        "pt": "ficar",
+        "kind": "irregular",
+        "participle": "geblieben",
+        "auxiliary": "sein",
+        "tenses": [
+          {
+            "id": "praesens",
+            "label": "Präsens",
+            "forms": [
+              "bleibe",
+              "bleibst",
+              "bleibt",
+              "bleiben",
+              "bleibt",
+              "bleiben"
+            ]
+          }
+        ],
+        "examples": [
+          {
+            "de": "Ich bleibe zwei Nächte.",
+            "pt": "Fico duas noites."
+          }
+        ],
+        "tags": [
+          "bleiben"
+        ]
+      }
+    ]
+  },
+  "practice": {
+    "sentences": [
+      {
+        "id": "l16.p01",
+        "de": "Ich möchte ein Zimmer reservieren.",
+        "pt": "Eu gostaria de reservar um quarto.",
+        "gaps": [
+          "Zimmer",
+          "reservieren"
+        ],
+        "tags": [
+          "hotel"
+        ]
+      },
+      {
+        "id": "l16.p02",
+        "de": "Ich bleibe für zwei Nächte.",
+        "pt": "Eu fico por duas noites.",
+        "gaps": [
+          "bleibe",
+          "für"
+        ],
+        "tags": [
+          "bleiben",
+          "fuer"
+        ]
+      },
+      {
+        "id": "l16.p03",
+        "de": "Haben Sie ein Doppelzimmer?",
+        "pt": "O senhor tem um quarto duplo?",
+        "gaps": [
+          "Haben",
+          "Doppelzimmer"
+        ],
+        "tags": [
+          "hotel"
+        ]
+      },
+      {
+        "id": "l16.p04",
+        "de": "Darf ich hier parken?",
+        "pt": "Posso estacionar aqui?",
+        "gaps": [
+          "Darf"
+        ],
+        "tags": [
+          "duerfen"
+        ]
+      },
+      {
+        "id": "l16.p05",
+        "de": "Der Aufzug funktioniert nicht.",
+        "pt": "O elevador não funciona.",
+        "gaps": [
+          "funktioniert",
+          "nicht"
+        ],
+        "tags": [
+          "problema"
+        ]
+      },
+      {
+        "id": "l16.p06",
+        "de": "Wo ist der Aufzug?",
+        "pt": "Onde fica o elevador?",
+        "gaps": [
+          "Wo",
+          "Aufzug"
+        ],
+        "tags": [
+          "hotel"
+        ]
+      },
+      {
+        "id": "l16.p07",
+        "de": "Ich brauche ein Handtuch.",
+        "pt": "Preciso de uma toalha.",
+        "gaps": [
+          "brauche",
+          "Handtuch"
+        ],
+        "tags": [
+          "hotel"
+        ]
+      },
+      {
+        "id": "l16.p08",
+        "de": "Wie lange bleibst du?",
+        "pt": "Quanto tempo você vai ficar?",
+        "gaps": [
+          "lange",
+          "bleibst"
+        ],
+        "tags": [
+          "bleiben"
+        ]
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "l16.A",
+      "letter": "A",
+      "title": "können oder dürfen?",
+      "instruction": "Escolha",
+      "kind": "choice",
+      "tags": [
+        "duerfen"
+      ],
+      "items": [
+        {
+          "id": "l16.A.1",
+          "prompt": "Hier ___ man nicht rauchen. (proibido)",
+          "answers": [
+            [
+              "darf"
+            ]
+          ],
+          "options": [
+            "darf",
+            "kann"
+          ]
+        },
+        {
+          "id": "l16.A.2",
+          "prompt": "Ich ___ gut kochen. (sei fazer)",
+          "answers": [
+            [
+              "kann"
+            ]
+          ],
+          "options": [
+            "darf",
+            "kann"
+          ]
+        },
+        {
+          "id": "l16.A.3",
+          "prompt": "___ ich hier parken? (permissão)",
+          "answers": [
+            [
+              "Darf"
+            ]
+          ],
+          "options": [
+            "Darf",
+            "Kann"
+          ]
+        },
+        {
+          "id": "l16.A.4",
+          "prompt": "Er ___ sehr schnell lesen. (consegue)",
+          "answers": [
+            [
+              "kann"
+            ]
+          ],
+          "options": [
+            "darf",
+            "kann"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l16.B",
+      "letter": "B",
+      "title": "dürfen",
+      "instruction": "Conjugue",
+      "kind": "fill",
+      "tags": [
+        "duerfen-verb"
+      ],
+      "items": [
+        {
+          "id": "l16.B.1",
+          "prompt": "___ ich hier sitzen?",
+          "answers": [
+            [
+              "Darf"
+            ]
+          ]
+        },
+        {
+          "id": "l16.B.2",
+          "prompt": "Du ___ hier nicht rauchen.",
+          "answers": [
+            [
+              "darfst"
+            ]
+          ]
+        },
+        {
+          "id": "l16.B.3",
+          "prompt": "Wir ___ bis elf Uhr bleiben.",
+          "answers": [
+            [
+              "dürfen"
+            ]
+          ]
+        },
+        {
+          "id": "l16.B.4",
+          "prompt": "Ihr ___ hier parken.",
+          "answers": [
+            [
+              "dürft"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l16.C",
+      "letter": "C",
+      "title": "für ...",
+      "instruction": "Complete com ein, eine ou einen",
+      "kind": "fill",
+      "tags": [
+        "fuer"
+      ],
+      "items": [
+        {
+          "id": "l16.C.1",
+          "prompt": "Ein Zimmer für ___ Nacht.",
+          "answers": [
+            [
+              "eine"
+            ]
+          ]
+        },
+        {
+          "id": "l16.C.2",
+          "prompt": "Ein Zimmer für ___ Tag.",
+          "answers": [
+            [
+              "einen"
+            ]
+          ]
+        },
+        {
+          "id": "l16.C.3",
+          "prompt": "Ein Tisch für ___ Person.",
+          "answers": [
+            [
+              "eine"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l16.D",
+      "letter": "D",
+      "title": "Richtig / falsch",
+      "instruction": "Sobre o texto",
+      "kind": "truefalse",
+      "tags": [],
+      "items": [
+        {
+          "id": "l16.D.1",
+          "prompt": "Anna hat eine Reservierung.",
+          "answers": [
+            [
+              "R"
+            ]
+          ],
+          "ref": "l16.s01"
+        },
+        {
+          "id": "l16.D.2",
+          "prompt": "Anna bleibt zwei Nächte.",
+          "answers": [
+            [
+              "F"
+            ]
+          ],
+          "ref": "l16.s03"
+        },
+        {
+          "id": "l16.D.3",
+          "prompt": "Das Zimmer ist im zweiten Stock.",
+          "answers": [
+            [
+              "R"
+            ]
+          ],
+          "ref": "l16.s05"
+        },
+        {
+          "id": "l16.D.4",
+          "prompt": "Im Hotel darf man rauchen.",
+          "answers": [
+            [
+              "F"
+            ]
+          ],
+          "ref": "l16.s10"
+        },
+        {
+          "id": "l16.D.5",
+          "prompt": "Die Dusche funktioniert.",
+          "answers": [
+            [
+              "F"
+            ]
+          ],
+          "ref": "l16.s11"
+        }
+      ]
+    },
+    {
+      "id": "l16.E",
+      "letter": "E",
+      "title": "Übersetzen",
+      "instruction": "Escreva em alemão",
+      "kind": "translate",
+      "tags": [
+        "hotel"
+      ],
+      "items": [
+        {
+          "id": "l16.E.1",
+          "prompt": "Eu tenho uma reserva.",
+          "answers": [
+            [
+              "Ich habe eine Reservierung."
+            ]
+          ]
+        },
+        {
+          "id": "l16.E.2",
+          "prompt": "Tem wi-fi aqui?",
+          "answers": [
+            [
+              "Gibt es hier WLAN?"
+            ]
+          ]
+        },
+        {
+          "id": "l16.E.3",
+          "prompt": "O chuveiro não funciona.",
+          "answers": [
+            [
+              "Die Dusche funktioniert nicht."
+            ]
+          ]
+        },
+        {
+          "id": "l16.E.4",
+          "prompt": "Posso fumar aqui?",
+          "answers": [
+            [
+              "Darf ich hier rauchen?"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l16.F",
+      "letter": "F",
+      "title": "Und du?",
+      "instruction": "Responda em alemão",
+      "kind": "open",
+      "tags": [],
+      "items": [
+        {
+          "id": "l16.F.1",
+          "prompt": "Wie lange bleibst du im Hotel?",
+          "answers": []
+        },
+        {
+          "id": "l16.F.2",
+          "prompt": "Was darf man in deinem Haus nicht machen?",
+          "answers": []
+        },
+        {
+          "id": "l16.F.3",
+          "prompt": "Was brauchst du im Hotelzimmer?",
+          "answers": []
+        }
+      ]
+    }
+  ]
+}
