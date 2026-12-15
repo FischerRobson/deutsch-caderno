@@ -1,0 +1,1203 @@
+{
+  "id": "l20",
+  "number": 20,
+  "title": "Zu Hause",
+  "subtitle": "Tarefas de casa e onde as coisas estão",
+  "navLabel": "Tarefas de casa",
+  "goal": "Ao final desta lição você vai falar das tarefas de casa, contar a ordem (zuerst, dann, danach), dizer onde as coisas estão (auf dem Tisch, unter dem Bett) e pedir ajuda (helfen).",
+  "lesetext": {
+    "intro": "Sábado é dia de faxina para Lena e Paul. Repare em dem e der depois de auf, unter e neben.",
+    "blocks": [
+      {
+        "id": "l20.b1",
+        "heading": "Samstag ist Putztag",
+        "sentences": [
+          {
+            "id": "l20.s01",
+            "speaker": "Lena",
+            "de": "Heute räumen wir die Wohnung auf.",
+            "pt": "Hoje vamos arrumar o apartamento.",
+            "altPt": [
+              "Hoje arrumamos o apartamento."
+            ],
+            "notes": [
+              {
+                "anchor": "räumen",
+                "term": "aufräumen",
+                "text": "arrumar (verbo separável: o auf vai para o fim)"
+              }
+            ],
+            "tags": [
+              "aufraeumen"
+            ]
+          },
+          {
+            "id": "l20.s02",
+            "speaker": "Paul",
+            "de": "Oh nein! Ich habe keine Lust.",
+            "pt": "Ah, não! Não estou com vontade.",
+            "practice": false,
+            "notes": [
+              {
+                "anchor": "keine Lust",
+                "term": "keine Lust haben",
+                "text": "não estar com vontade"
+              }
+            ],
+            "tags": [
+              "hausarbeit"
+            ]
+          },
+          {
+            "id": "l20.s03",
+            "speaker": "Lena",
+            "de": "Zuerst putze ich das Bad.",
+            "pt": "Primeiro eu limpo o banheiro.",
+            "notes": [
+              {
+                "anchor": "Zuerst",
+                "term": "zuerst",
+                "text": "primeiro"
+              },
+              {
+                "anchor": "putze",
+                "term": "putzen",
+                "text": "limpar"
+              }
+            ],
+            "tags": [
+              "reihenfolge"
+            ]
+          },
+          {
+            "id": "l20.s04",
+            "speaker": "Lena",
+            "de": "Dann wäschst du die Wäsche.",
+            "pt": "Depois você lava a roupa.",
+            "notes": [
+              {
+                "anchor": "wäschst",
+                "term": "waschen",
+                "text": "lavar (a vira ä: du wäschst, er wäscht)"
+              },
+              {
+                "anchor": "Wäsche",
+                "term": "die Wäsche",
+                "text": "a roupa para lavar"
+              }
+            ],
+            "tags": [
+              "reihenfolge",
+              "waschen"
+            ]
+          },
+          {
+            "id": "l20.s05",
+            "speaker": "Paul",
+            "de": "Und danach koche ich.",
+            "pt": "E depois eu cozinho.",
+            "notes": [
+              {
+                "anchor": "danach",
+                "term": "danach",
+                "text": "depois disso"
+              }
+            ],
+            "tags": [
+              "reihenfolge"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "l20.b2",
+        "heading": "Wo ist ...?",
+        "sentences": [
+          {
+            "id": "l20.s06",
+            "speaker": "Paul",
+            "de": "Wo ist der Staubsauger?",
+            "pt": "Onde está o aspirador?",
+            "notes": [
+              {
+                "anchor": "Staubsauger",
+                "term": "der Staubsauger",
+                "text": "aspirador de pó"
+              }
+            ],
+            "tags": [
+              "hausarbeit"
+            ]
+          },
+          {
+            "id": "l20.s07",
+            "speaker": "Lena",
+            "de": "Er steht im Flur, neben dem Schrank.",
+            "pt": "Está no corredor, ao lado do armário.",
+            "notes": [
+              {
+                "anchor": "neben dem",
+                "term": "neben dem Schrank",
+                "text": "ao lado do armário: der vira dem"
+              }
+            ],
+            "tags": [
+              "wo-dativ"
+            ]
+          },
+          {
+            "id": "l20.s08",
+            "speaker": "Paul",
+            "de": "Und wo sind meine Socken?",
+            "pt": "E onde estão minhas meias?",
+            "notes": [
+              {
+                "anchor": "Socken",
+                "term": "die Socke",
+                "text": "meia"
+              }
+            ],
+            "tags": [
+              "hausarbeit"
+            ]
+          },
+          {
+            "id": "l20.s09",
+            "speaker": "Lena",
+            "de": "Unter dem Bett!",
+            "pt": "Debaixo da cama!",
+            "practice": false,
+            "notes": [
+              {
+                "anchor": "Unter dem",
+                "term": "unter dem Bett",
+                "text": "debaixo da cama: das vira dem"
+              }
+            ],
+            "tags": [
+              "wo-dativ"
+            ]
+          },
+          {
+            "id": "l20.s10",
+            "speaker": "Lena",
+            "de": "Und dein Buch liegt auf dem Boden.",
+            "pt": "E seu livro está no chão.",
+            "notes": [
+              {
+                "anchor": "liegt",
+                "term": "liegen",
+                "text": "estar (deitado); para coisas planas"
+              },
+              {
+                "anchor": "Boden",
+                "term": "der Boden",
+                "text": "chão"
+              }
+            ],
+            "tags": [
+              "wo-dativ"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "l20.b3",
+        "heading": "Fertig!",
+        "sentences": [
+          {
+            "id": "l20.s11",
+            "speaker": "Paul",
+            "de": "Kannst du mir helfen?",
+            "pt": "Você pode me ajudar?",
+            "notes": [
+              {
+                "anchor": "helfen",
+                "term": "helfen",
+                "text": "ajudar (com mir, dir, Ihnen)"
+              }
+            ],
+            "tags": [
+              "helfen"
+            ]
+          },
+          {
+            "id": "l20.s12",
+            "speaker": "Lena",
+            "de": "Klar, ich helfe dir.",
+            "pt": "Claro, eu te ajudo.",
+            "altPt": [
+              "Claro, eu ajudo você."
+            ],
+            "notes": [
+              {
+                "anchor": "helfe dir",
+                "term": "ich helfe dir",
+                "text": "eu te ajudo"
+              }
+            ],
+            "tags": [
+              "helfen"
+            ]
+          },
+          {
+            "id": "l20.s13",
+            "speaker": "Lena",
+            "de": "Jetzt ist alles sauber.",
+            "pt": "Agora está tudo limpo.",
+            "notes": [
+              {
+                "anchor": "sauber",
+                "term": "sauber",
+                "text": "limpo"
+              }
+            ],
+            "tags": [
+              "hausarbeit"
+            ]
+          },
+          {
+            "id": "l20.s14",
+            "speaker": "Paul",
+            "de": "Endlich! Jetzt machen wir eine Pause.",
+            "pt": "Finalmente! Agora vamos fazer uma pausa.",
+            "altPt": [
+              "Finalmente! Agora fazemos uma pausa."
+            ],
+            "notes": [
+              {
+                "anchor": "Endlich",
+                "term": "endlich",
+                "text": "finalmente"
+              },
+              {
+                "anchor": "Pause",
+                "term": "die Pause",
+                "text": "pausa"
+              }
+            ],
+            "tags": [
+              "hausarbeit"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "vocabulary": {
+    "intro": "As tarefas de casa e as palavras para dizer onde as coisas estão.",
+    "groups": [
+      {
+        "id": "hausarbeit",
+        "kind": "entries",
+        "title": "Die Hausarbeit",
+        "entries": [
+          {
+            "id": "v.hausarbeit",
+            "de": "Hausarbeit",
+            "article": "die",
+            "plural": null,
+            "pos": "noun",
+            "pronunciation": "[háus-arbait]",
+            "pt": "tarefas de casa",
+            "lessons": [
+              "l20"
+            ]
+          },
+          {
+            "id": "v.aufraeumen",
+            "de": "aufräumen",
+            "pos": "verb",
+            "pronunciation": "[áuf-róimen]",
+            "pt": "arrumar",
+            "lessons": [
+              "l20"
+            ]
+          },
+          {
+            "id": "v.putzen",
+            "de": "putzen",
+            "pos": "verb",
+            "pronunciation": "[pútsen]",
+            "pt": "limpar",
+            "lessons": [
+              "l20"
+            ]
+          },
+          {
+            "id": "v.waschen",
+            "de": "waschen",
+            "pos": "verb",
+            "pronunciation": "[váchen]",
+            "pt": "lavar",
+            "lessons": [
+              "l20"
+            ]
+          },
+          {
+            "id": "v.kochen",
+            "de": "kochen",
+            "pos": "verb",
+            "pronunciation": "[kórren]",
+            "pt": "cozinhar",
+            "lessons": [
+              "l20"
+            ]
+          },
+          {
+            "id": "v.spuelen",
+            "de": "spülen",
+            "pos": "verb",
+            "pronunciation": "[chpülen]",
+            "pt": "lavar a louça",
+            "lessons": [
+              "l20"
+            ]
+          },
+          {
+            "id": "v.helfen",
+            "de": "helfen",
+            "pos": "verb",
+            "pronunciation": "[hélfen]",
+            "pt": "ajudar",
+            "lessons": [
+              "l20"
+            ]
+          },
+          {
+            "id": "v.waesche",
+            "de": "Wäsche",
+            "article": "die",
+            "plural": null,
+            "pos": "noun",
+            "pronunciation": "[véche]",
+            "pt": "roupa para lavar",
+            "lessons": [
+              "l20"
+            ]
+          },
+          {
+            "id": "v.staubsauger",
+            "de": "Staubsauger",
+            "article": "der",
+            "plural": "Staubsauger",
+            "pos": "noun",
+            "pronunciation": "[chtáup-zauga]",
+            "pt": "aspirador de pó",
+            "lessons": [
+              "l20"
+            ]
+          },
+          {
+            "id": "v.pause",
+            "de": "Pause",
+            "article": "die",
+            "plural": "Pausen",
+            "pos": "noun",
+            "pronunciation": "[páuze]",
+            "pt": "pausa",
+            "lessons": [
+              "l20"
+            ]
+          },
+          {
+            "id": "v.keine-lust",
+            "de": "keine Lust haben",
+            "pos": "phrase",
+            "pronunciation": "[káine lust háben]",
+            "pt": "não estar com vontade",
+            "lessons": [
+              "l20"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "wo-im-haus",
+        "kind": "entries",
+        "title": "Wo ist das?",
+        "entries": [
+          {
+            "id": "v.boden",
+            "de": "Boden",
+            "article": "der",
+            "plural": "Böden",
+            "pos": "noun",
+            "pronunciation": "[bôden]",
+            "pt": "chão",
+            "lessons": [
+              "l20"
+            ]
+          },
+          {
+            "id": "v.wand",
+            "de": "Wand",
+            "article": "die",
+            "plural": "Wände",
+            "pos": "noun",
+            "pronunciation": "[vant]",
+            "pt": "parede",
+            "lessons": [
+              "l20"
+            ]
+          },
+          {
+            "id": "v.socke",
+            "de": "Socke",
+            "article": "die",
+            "plural": "Socken",
+            "pos": "noun",
+            "pronunciation": "[zóke]",
+            "pt": "meia",
+            "lessons": [
+              "l20"
+            ]
+          },
+          {
+            "id": "v.auf",
+            "de": "auf",
+            "pos": "other",
+            "pronunciation": "[áuf]",
+            "pt": "sobre, em cima de",
+            "lessons": [
+              "l20"
+            ]
+          },
+          {
+            "id": "v.unter",
+            "de": "unter",
+            "pos": "other",
+            "pronunciation": "[únta]",
+            "pt": "debaixo de",
+            "lessons": [
+              "l20"
+            ]
+          },
+          {
+            "id": "v.liegen",
+            "de": "liegen",
+            "pos": "verb",
+            "pronunciation": "[lígen]",
+            "pt": "estar (deitado)",
+            "lessons": [
+              "l20"
+            ]
+          },
+          {
+            "id": "v.haengen",
+            "de": "hängen",
+            "pos": "verb",
+            "pronunciation": "[héngen]",
+            "pt": "estar pendurado",
+            "lessons": [
+              "l20"
+            ]
+          },
+          {
+            "id": "v.sauber",
+            "de": "sauber",
+            "pos": "adj",
+            "pronunciation": "[záuba]",
+            "pt": "limpo",
+            "lessons": [
+              "l20"
+            ]
+          },
+          {
+            "id": "v.schmutzig",
+            "de": "schmutzig",
+            "pos": "adj",
+            "pronunciation": "[chmútsich]",
+            "pt": "sujo",
+            "lessons": [
+              "l20"
+            ]
+          },
+          {
+            "id": "v.zuerst",
+            "de": "zuerst",
+            "pos": "adv",
+            "pronunciation": "[tsu-êrst]",
+            "pt": "primeiro",
+            "lessons": [
+              "l20"
+            ]
+          },
+          {
+            "id": "v.dann",
+            "de": "dann",
+            "pos": "adv",
+            "pronunciation": "[dan]",
+            "pt": "depois, então",
+            "lessons": [
+              "l20"
+            ]
+          },
+          {
+            "id": "v.danach",
+            "de": "danach",
+            "pos": "adv",
+            "pronunciation": "[da-nárr]",
+            "pt": "depois disso",
+            "lessons": [
+              "l20"
+            ]
+          },
+          {
+            "id": "v.endlich",
+            "de": "endlich",
+            "pos": "adv",
+            "pronunciation": "[éntlich]",
+            "pt": "finalmente",
+            "lessons": [
+              "l20"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "grammar": {
+    "intro": "Onde as coisas estão, a ordem das tarefas e o verbo helfen.",
+    "sections": [
+      {
+        "id": "wo-dativ",
+        "title": "Wo? auf, unter, neben, an + dem / der",
+        "blocks": [
+          {
+            "type": "text",
+            "rich": "Para dizer **onde** uma coisa está, o artigo muda: **der** e **das** viram **dem**, **die** vira **der**."
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Wo?",
+              "Português"
+            ],
+            "rows": [
+              [
+                "auf **dem** Tisch",
+                "sobre a mesa"
+              ],
+              [
+                "unter **dem** Bett",
+                "debaixo da cama"
+              ],
+              [
+                "neben **dem** Schrank",
+                "ao lado do armário"
+              ],
+              [
+                "an **der** Wand",
+                "na parede"
+              ],
+              [
+                "in **der** Küche",
+                "na cozinha"
+              ]
+            ],
+            "germanColumns": [
+              0
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "tip",
+            "paragraphs": [
+              "in + dem = **im**, como na lição 12: im Flur, im Bad, im Bett."
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "important",
+            "paragraphs": [
+              "**liegen** para coisas deitadas (o livro no chão), **stehen** para coisas em pé (o aspirador no corredor), **hängen** para coisas penduradas (o espelho na parede)."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "zuerst-dann",
+        "title": "zuerst, dann, danach: o verbo continua em 2º lugar",
+        "blocks": [
+          {
+            "type": "table",
+            "columns": [
+              "1º lugar",
+              "Verbo",
+              "Resto"
+            ],
+            "rows": [
+              [
+                "Zuerst",
+                "**putze**",
+                "ich das Bad."
+              ],
+              [
+                "Dann",
+                "**wäschst**",
+                "du die Wäsche."
+              ],
+              [
+                "Danach",
+                "**koche**",
+                "ich."
+              ]
+            ],
+            "germanColumns": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "important",
+            "paragraphs": [
+              "Depois de zuerst, dann ou danach o sujeito vem **depois** do verbo: Dann koche ich, e não Dann ich koche (lição 7)."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "helfen-dativ",
+        "title": "helfen + mir, dir, Ihnen",
+        "blocks": [
+          {
+            "type": "table",
+            "columns": [
+              "Alemão",
+              "Português"
+            ],
+            "rows": [
+              [
+                "Ich helfe **dir**.",
+                "Eu te ajudo."
+              ],
+              [
+                "**Hilfst** du **mir**?",
+                "Você me ajuda?"
+              ],
+              [
+                "Ich helfe **Ihnen** gern.",
+                "Ajudo o senhor com prazer."
+              ]
+            ],
+            "germanColumns": [
+              0
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "tip",
+            "paragraphs": [
+              "Como gefallen e passen (lição 17), helfen usa **mir, dir, Ihnen**, e não mich, dich, Sie."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "verbs": {
+    "tables": [
+      {
+        "id": "l20.k.aufraeumen",
+        "infinitive": "aufräumen",
+        "pt": "arrumar",
+        "kind": "separable",
+        "participle": "aufgeräumt",
+        "auxiliary": "haben",
+        "note": "O prefixo **auf** vai para o fim da frase.",
+        "tenses": [
+          {
+            "id": "praesens",
+            "label": "Präsens",
+            "forms": [
+              "räume [[auf]]",
+              "räumst [[auf]]",
+              "räumt [[auf]]",
+              "räumen [[auf]]",
+              "räumt [[auf]]",
+              "räumen [[auf]]"
+            ]
+          }
+        ],
+        "examples": [
+          {
+            "de": "Wann räumst du dein Zimmer auf?",
+            "pt": "Quando você arruma seu quarto?"
+          }
+        ],
+        "tags": [
+          "aufraeumen"
+        ]
+      },
+      {
+        "id": "l20.k.waschen",
+        "infinitive": "waschen",
+        "pt": "lavar",
+        "kind": "irregular",
+        "participle": "gewaschen",
+        "auxiliary": "haben",
+        "note": "Com du e er/sie/es o **a** vira **ä**, como em fahren.",
+        "tenses": [
+          {
+            "id": "praesens",
+            "label": "Präsens",
+            "forms": [
+              "wasche",
+              "[[wäschst]]",
+              "[[wäscht]]",
+              "waschen",
+              "wascht",
+              "waschen"
+            ]
+          }
+        ],
+        "examples": [
+          {
+            "de": "Er wäscht das Auto.",
+            "pt": "Ele lava o carro."
+          }
+        ],
+        "tags": [
+          "waschen"
+        ]
+      },
+      {
+        "id": "l20.k.helfen",
+        "infinitive": "helfen",
+        "pt": "ajudar",
+        "kind": "irregular",
+        "participle": "geholfen",
+        "auxiliary": "haben",
+        "note": "Com du e er/sie/es o **e** vira **i**, como em nehmen.",
+        "tenses": [
+          {
+            "id": "praesens",
+            "label": "Präsens",
+            "forms": [
+              "helfe",
+              "[[hilfst]]",
+              "[[hilft]]",
+              "helfen",
+              "helft",
+              "helfen"
+            ]
+          }
+        ],
+        "examples": [
+          {
+            "de": "Sie hilft mir in der Küche.",
+            "pt": "Ela me ajuda na cozinha."
+          }
+        ],
+        "tags": [
+          "helfen-verb"
+        ]
+      }
+    ]
+  },
+  "practice": {
+    "sentences": [
+      {
+        "id": "l20.p01",
+        "de": "Das Buch liegt auf dem Tisch.",
+        "pt": "O livro está sobre a mesa.",
+        "altPt": [
+          "O livro está na mesa."
+        ],
+        "gaps": [
+          "liegt",
+          "dem"
+        ],
+        "tags": [
+          "wo-dativ"
+        ]
+      },
+      {
+        "id": "l20.p02",
+        "de": "Die Lampe steht neben dem Sofa.",
+        "pt": "A luminária está ao lado do sofá.",
+        "gaps": [
+          "neben",
+          "dem"
+        ],
+        "tags": [
+          "wo-dativ"
+        ]
+      },
+      {
+        "id": "l20.p03",
+        "de": "Der Spiegel hängt an der Wand.",
+        "pt": "O espelho está pendurado na parede.",
+        "altPt": [
+          "O espelho está na parede."
+        ],
+        "gaps": [
+          "hängt",
+          "der"
+        ],
+        "tags": [
+          "wo-dativ"
+        ]
+      },
+      {
+        "id": "l20.p04",
+        "de": "Zuerst räume ich auf.",
+        "pt": "Primeiro eu arrumo.",
+        "gaps": [
+          "Zuerst",
+          "auf"
+        ],
+        "tags": [
+          "reihenfolge",
+          "aufraeumen"
+        ]
+      },
+      {
+        "id": "l20.p05",
+        "de": "Dann putzen wir die Küche.",
+        "pt": "Depois limpamos a cozinha.",
+        "altPt": [
+          "Depois nós limpamos a cozinha."
+        ],
+        "gaps": [
+          "Dann",
+          "putzen"
+        ],
+        "tags": [
+          "reihenfolge"
+        ]
+      },
+      {
+        "id": "l20.p06",
+        "de": "Er wäscht heute die Wäsche.",
+        "pt": "Ele lava a roupa hoje.",
+        "gaps": [
+          "wäscht",
+          "Wäsche"
+        ],
+        "tags": [
+          "waschen"
+        ]
+      },
+      {
+        "id": "l20.p07",
+        "de": "Hilfst du mir?",
+        "pt": "Você me ajuda?",
+        "gaps": [
+          "Hilfst",
+          "mir"
+        ],
+        "tags": [
+          "helfen"
+        ]
+      },
+      {
+        "id": "l20.p08",
+        "de": "Die Küche ist schmutzig.",
+        "pt": "A cozinha está suja.",
+        "gaps": [
+          "schmutzig"
+        ],
+        "tags": [
+          "hausarbeit"
+        ]
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "l20.A",
+      "letter": "A",
+      "title": "dem oder der?",
+      "instruction": "Escolha",
+      "kind": "choice",
+      "tags": [
+        "wo-dativ"
+      ],
+      "items": [
+        {
+          "id": "l20.A.1",
+          "prompt": "Das Handy liegt auf ___ Tisch.",
+          "answers": [
+            [
+              "dem"
+            ]
+          ],
+          "options": [
+            "dem",
+            "der"
+          ]
+        },
+        {
+          "id": "l20.A.2",
+          "prompt": "Der Schlüssel ist in ___ Tasche.",
+          "answers": [
+            [
+              "der"
+            ]
+          ],
+          "options": [
+            "dem",
+            "der"
+          ]
+        },
+        {
+          "id": "l20.A.3",
+          "prompt": "Die Schuhe stehen unter ___ Bett.",
+          "answers": [
+            [
+              "dem"
+            ]
+          ],
+          "options": [
+            "dem",
+            "der"
+          ]
+        },
+        {
+          "id": "l20.A.4",
+          "prompt": "Das Foto hängt an ___ Wand.",
+          "answers": [
+            [
+              "der"
+            ]
+          ],
+          "options": [
+            "dem",
+            "der"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l20.B",
+      "letter": "B",
+      "title": "waschen, helfen, aufräumen",
+      "instruction": "Conjugue",
+      "kind": "fill",
+      "tags": [
+        "waschen",
+        "helfen-verb",
+        "aufraeumen"
+      ],
+      "items": [
+        {
+          "id": "l20.B.1",
+          "prompt": "Du ___ die Wäsche. (waschen)",
+          "answers": [
+            [
+              "wäschst"
+            ]
+          ]
+        },
+        {
+          "id": "l20.B.2",
+          "prompt": "Er ___ mir in der Küche. (helfen)",
+          "answers": [
+            [
+              "hilft"
+            ]
+          ]
+        },
+        {
+          "id": "l20.B.3",
+          "prompt": "___ du mir? (helfen)",
+          "answers": [
+            [
+              "Hilfst"
+            ]
+          ]
+        },
+        {
+          "id": "l20.B.4",
+          "prompt": "Wir ___ die Wohnung ___ . (aufräumen)",
+          "answers": [
+            [
+              "räumen"
+            ],
+            [
+              "auf"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l20.C",
+      "letter": "C",
+      "title": "Zuerst, dann, danach",
+      "instruction": "Escolha a ordem certa",
+      "kind": "choice",
+      "tags": [
+        "reihenfolge"
+      ],
+      "items": [
+        {
+          "id": "l20.C.1",
+          "prompt": "Zuerst ___ das Bad.",
+          "answers": [
+            [
+              "putze ich"
+            ]
+          ],
+          "options": [
+            "putze ich",
+            "ich putze"
+          ]
+        },
+        {
+          "id": "l20.C.2",
+          "prompt": "Dann ___ die Wäsche.",
+          "answers": [
+            [
+              "wäschst du"
+            ]
+          ],
+          "options": [
+            "wäschst du",
+            "du wäschst"
+          ]
+        },
+        {
+          "id": "l20.C.3",
+          "prompt": "Danach ___ eine Pause.",
+          "answers": [
+            [
+              "machen wir"
+            ]
+          ],
+          "options": [
+            "machen wir",
+            "wir machen"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l20.D",
+      "letter": "D",
+      "title": "Richtig / falsch",
+      "instruction": "Sobre o texto",
+      "kind": "truefalse",
+      "tags": [],
+      "items": [
+        {
+          "id": "l20.D.1",
+          "prompt": "Paul hat keine Lust.",
+          "answers": [
+            [
+              "R"
+            ]
+          ],
+          "ref": "l20.s02"
+        },
+        {
+          "id": "l20.D.2",
+          "prompt": "Lena putzt zuerst die Küche.",
+          "answers": [
+            [
+              "F"
+            ]
+          ],
+          "ref": "l20.s03"
+        },
+        {
+          "id": "l20.D.3",
+          "prompt": "Die Socken sind unter dem Bett.",
+          "answers": [
+            [
+              "R"
+            ]
+          ],
+          "ref": "l20.s09"
+        },
+        {
+          "id": "l20.D.4",
+          "prompt": "Am Ende ist die Wohnung schmutzig.",
+          "answers": [
+            [
+              "F"
+            ]
+          ],
+          "ref": "l20.s13"
+        }
+      ]
+    },
+    {
+      "id": "l20.E",
+      "letter": "E",
+      "title": "Übersetzen",
+      "instruction": "Escreva em alemão",
+      "kind": "translate",
+      "tags": [
+        "hausarbeit"
+      ],
+      "items": [
+        {
+          "id": "l20.E.1",
+          "prompt": "Primeiro eu limpo o banheiro.",
+          "answers": [
+            [
+              "Zuerst putze ich das Bad."
+            ]
+          ]
+        },
+        {
+          "id": "l20.E.2",
+          "prompt": "Você pode me ajudar?",
+          "answers": [
+            [
+              "Kannst du mir helfen?"
+            ]
+          ]
+        },
+        {
+          "id": "l20.E.3",
+          "prompt": "O livro está no chão.",
+          "answers": [
+            [
+              "Das Buch liegt auf dem Boden."
+            ]
+          ]
+        },
+        {
+          "id": "l20.E.4",
+          "prompt": "Não estou com vontade.",
+          "answers": [
+            [
+              "Ich habe keine Lust."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l20.F",
+      "letter": "F",
+      "title": "Und du?",
+      "instruction": "Responda em alemão",
+      "kind": "open",
+      "tags": [],
+      "items": [
+        {
+          "id": "l20.F.1",
+          "prompt": "Was machst du am Samstag zu Hause?",
+          "answers": []
+        },
+        {
+          "id": "l20.F.2",
+          "prompt": "Wo ist dein Handy jetzt?",
+          "answers": []
+        },
+        {
+          "id": "l20.F.3",
+          "prompt": "Was machst du zuerst am Morgen? Und dann?",
+          "answers": []
+        }
+      ]
+    }
+  ]
+}

@@ -45,11 +45,12 @@
   counts per user, CloudWatch metrics of the API and the table, the account's costs from Cost Explorer.
 - Release lessons per user (all or some) on top of the progression.
 
-### Phase 5: lessons beyond the notebook (v0.6.0)
+### Phase 5: lessons beyond the notebook (v0.6.0, v0.8.0)
 
-- Lessons 13 Termine, 14 Unterwegs, 15 Auf Reisen, 16 Im Hotel, 17 Einkaufen and 18 Arbeit und Studium, to be reviewed and then added to the notebook.
-- Still planned: 19 Gesundheit, 20 Zu Hause, 21
-  Dienstleistungen, 22 Freizeit (Perfekt). None of the new words is in the Glossar yet.
+- Lessons 13 Termine, 14 Unterwegs, 15 Auf Reisen, 16 Im Hotel, 17 Einkaufen and 18 Arbeit und Studium (v0.6.0), 19
+  Gesundheit, 20 Zu Hause, 21 Dienstleistungen with the alphabet and 22 Freizeit with the Perfekt (v0.8.0), to be
+  reviewed and then added to the notebook.
+- None of the new words is in the Glossar yet.
 
 ## Next
 

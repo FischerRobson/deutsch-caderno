@@ -1,0 +1,1073 @@
+{
+  "id": "l21",
+  "number": 21,
+  "title": "Dienstleistungen",
+  "subtitle": "Correio, banco, cabeleireiro e o alfabeto",
+  "navLabel": "Serviços",
+  "goal": "Ao final desta lição você vai soletrar seu nome, mandar um pacote, abrir uma conta e fazer pedidos educados com könnten.",
+  "lesetext": {
+    "intro": "Mia resolve coisas no correio, no banco e marca um horário no cabeleireiro. Repare em como ela soletra o nome.",
+    "blocks": [
+      {
+        "id": "l21.b1",
+        "heading": "Auf der Post",
+        "sentences": [
+          {
+            "id": "l21.s01",
+            "speaker": "Mia",
+            "de": "Guten Tag, ich möchte dieses Paket nach Brasilien schicken.",
+            "pt": "Bom dia, quero mandar este pacote para o Brasil.",
+            "altPt": [
+              "Bom dia, eu queria mandar este pacote para o Brasil."
+            ],
+            "notes": [
+              {
+                "anchor": "Paket",
+                "term": "das Paket",
+                "text": "pacote"
+              },
+              {
+                "anchor": "schicken",
+                "term": "schicken",
+                "text": "mandar, enviar"
+              }
+            ],
+            "tags": [
+              "post-bank"
+            ]
+          },
+          {
+            "id": "l21.s02",
+            "speaker": "Angestellter",
+            "de": "Das kostet zwanzig Euro.",
+            "pt": "Isso custa vinte euros.",
+            "notes": [],
+            "tags": [
+              "post-bank"
+            ]
+          },
+          {
+            "id": "l21.s03",
+            "speaker": "Angestellter",
+            "de": "Wie ist Ihr Name, bitte?",
+            "pt": "Qual é o seu nome, por favor?",
+            "notes": [],
+            "tags": [
+              "buchstabieren"
+            ]
+          },
+          {
+            "id": "l21.s04",
+            "speaker": "Mia",
+            "de": "Mein Name ist Mia Lopes.",
+            "pt": "Meu nome é Mia Lopes.",
+            "practice": false,
+            "notes": [],
+            "tags": [
+              "buchstabieren"
+            ]
+          },
+          {
+            "id": "l21.s05",
+            "speaker": "Angestellter",
+            "de": "Können Sie das bitte buchstabieren?",
+            "pt": "A senhora pode soletrar, por favor?",
+            "altPt": [
+              "Pode soletrar, por favor?"
+            ],
+            "notes": [
+              {
+                "anchor": "buchstabieren",
+                "term": "buchstabieren",
+                "text": "soletrar"
+              }
+            ],
+            "tags": [
+              "buchstabieren"
+            ]
+          },
+          {
+            "id": "l21.s06",
+            "speaker": "Mia",
+            "de": "L – O – P – E – S.",
+            "pt": "L – O – P – E – S.",
+            "practice": false,
+            "notes": [
+              {
+                "anchor": "E",
+                "term": "E",
+                "text": "soa [ê]; o I soa [í]"
+              }
+            ],
+            "tags": [
+              "alphabet"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "l21.b2",
+        "heading": "Auf der Bank",
+        "sentences": [
+          {
+            "id": "l21.s07",
+            "speaker": "Mia",
+            "de": "Ich möchte ein Konto eröffnen.",
+            "pt": "Quero abrir uma conta.",
+            "altPt": [
+              "Eu queria abrir uma conta."
+            ],
+            "notes": [
+              {
+                "anchor": "Konto",
+                "term": "das Konto",
+                "text": "conta (no banco)"
+              },
+              {
+                "anchor": "eröffnen",
+                "term": "eröffnen",
+                "text": "abrir (conta, loja)"
+              }
+            ],
+            "tags": [
+              "post-bank"
+            ]
+          },
+          {
+            "id": "l21.s08",
+            "speaker": "Angestellte",
+            "de": "Haben Sie Ihren Ausweis dabei?",
+            "pt": "A senhora está com sua identidade?",
+            "practice": false,
+            "notes": [
+              {
+                "anchor": "Ausweis",
+                "term": "der Ausweis",
+                "text": "documento de identidade"
+              },
+              {
+                "anchor": "dabei",
+                "term": "dabei",
+                "text": "junto, consigo"
+              }
+            ],
+            "tags": [
+              "post-bank"
+            ]
+          },
+          {
+            "id": "l21.s09",
+            "speaker": "Mia",
+            "de": "Ja, hier ist mein Reisepass.",
+            "pt": "Sim, aqui está meu passaporte.",
+            "notes": [
+              {
+                "anchor": "Reisepass",
+                "term": "der Reisepass",
+                "text": "passaporte (lição 15)"
+              }
+            ],
+            "tags": [
+              "post-bank"
+            ]
+          },
+          {
+            "id": "l21.s10",
+            "speaker": "Angestellte",
+            "de": "Könnten Sie bitte hier unterschreiben?",
+            "pt": "Poderia assinar aqui, por favor?",
+            "notes": [
+              {
+                "anchor": "Könnten",
+                "term": "könnten",
+                "text": "poderia (mais educado que können)"
+              },
+              {
+                "anchor": "unterschreiben",
+                "term": "unterschreiben",
+                "text": "assinar"
+              }
+            ],
+            "tags": [
+              "koennten"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "l21.b3",
+        "heading": "Beim Friseur",
+        "sentences": [
+          {
+            "id": "l21.s11",
+            "speaker": "Mia",
+            "de": "Hallo, ich hätte gern einen Termin.",
+            "pt": "Olá, eu queria marcar um horário.",
+            "altPt": [
+              "Olá, eu gostaria de um horário."
+            ],
+            "notes": [
+              {
+                "anchor": "hätte gern",
+                "term": "ich hätte gern",
+                "text": "eu queria (lição 11)"
+              }
+            ],
+            "tags": [
+              "koennten"
+            ]
+          },
+          {
+            "id": "l21.s12",
+            "speaker": "Friseurin",
+            "de": "Geht es am Donnerstag um zehn?",
+            "pt": "Pode ser na quinta às dez?",
+            "practice": false,
+            "notes": [
+              {
+                "anchor": "Geht es",
+                "term": "Geht es?",
+                "text": "Dá? Pode ser?"
+              }
+            ],
+            "tags": [
+              "post-bank"
+            ]
+          },
+          {
+            "id": "l21.s13",
+            "speaker": "Mia",
+            "de": "Ja, das passt.",
+            "pt": "Sim, está bom.",
+            "altPt": [
+              "Sim, dá certo."
+            ],
+            "notes": [],
+            "tags": [
+              "post-bank"
+            ]
+          },
+          {
+            "id": "l21.s14",
+            "speaker": "Friseurin",
+            "de": "Wie schreibt man Ihren Namen?",
+            "pt": "Como se escreve o seu nome?",
+            "notes": [
+              {
+                "anchor": "schreibt man",
+                "term": "Wie schreibt man ...?",
+                "text": "Como se escreve ...?"
+              }
+            ],
+            "tags": [
+              "buchstabieren"
+            ]
+          },
+          {
+            "id": "l21.s15",
+            "speaker": "Mia",
+            "de": "Lopes, mit P wie Paula.",
+            "pt": "Lopes, com P de Paula.",
+            "practice": false,
+            "notes": [
+              {
+                "anchor": "wie",
+                "term": "P wie Paula",
+                "text": "P de Paula: a letra e um nome"
+              }
+            ],
+            "tags": [
+              "buchstabieren"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "vocabulary": {
+    "intro": "O alfabeto para soletrar e as palavras do correio, do banco e do cabeleireiro.",
+    "groups": [
+      {
+        "id": "alphabet",
+        "kind": "sounds",
+        "title": "Das Alphabet",
+        "subtitle": "como se diz cada letra",
+        "sounds": [
+          {
+            "letters": "A B C D E F G",
+            "text": "[á] [bê] [tsê] [dê] [ê] [éf] [guê]"
+          },
+          {
+            "letters": "H I J K L M N",
+            "text": "[há] [í] [iót] [ká] [él] [ém] [én]"
+          },
+          {
+            "letters": "O P Q R S T U",
+            "text": "[ô] [pê] [kú] [ér] [és] [tê] [ú]"
+          },
+          {
+            "letters": "V W X Y Z",
+            "text": "[fáu] [vê] [íks] [üpsilon] [tsét]"
+          },
+          {
+            "letters": "Ä Ö Ü ß",
+            "text": "[é] [ö] [ü] [és-tsét]"
+          },
+          {
+            "letters": "E e I",
+            "text": "**E** soa [ê] e **I** soa [í]: o contrário do inglês. Cuidado ao soletrar."
+          },
+          {
+            "letters": "V e W",
+            "text": "**V** soa [fáu] e **W** soa [vê]."
+          }
+        ]
+      },
+      {
+        "id": "post-bank",
+        "kind": "entries",
+        "title": "Post, Bank und Friseur",
+        "entries": [
+          {
+            "id": "v.paket",
+            "de": "Paket",
+            "article": "das",
+            "plural": "Pakete",
+            "pos": "noun",
+            "pronunciation": "[pakêt]",
+            "pt": "pacote",
+            "lessons": [
+              "l21"
+            ]
+          },
+          {
+            "id": "v.brief",
+            "de": "Brief",
+            "article": "der",
+            "plural": "Briefe",
+            "pos": "noun",
+            "pronunciation": "[brif]",
+            "pt": "carta",
+            "lessons": [
+              "l21"
+            ]
+          },
+          {
+            "id": "v.briefmarke",
+            "de": "Briefmarke",
+            "article": "die",
+            "plural": "Briefmarken",
+            "pos": "noun",
+            "pronunciation": "[bríf-marke]",
+            "pt": "selo",
+            "lessons": [
+              "l21"
+            ]
+          },
+          {
+            "id": "v.bank",
+            "de": "Bank",
+            "article": "die",
+            "plural": "Banken",
+            "pos": "noun",
+            "pronunciation": "[bank]",
+            "pt": "banco",
+            "lessons": [
+              "l21"
+            ]
+          },
+          {
+            "id": "v.konto",
+            "de": "Konto",
+            "article": "das",
+            "plural": "Konten",
+            "pos": "noun",
+            "pronunciation": "[kónto]",
+            "pt": "conta (no banco)",
+            "lessons": [
+              "l21"
+            ]
+          },
+          {
+            "id": "v.ausweis",
+            "de": "Ausweis",
+            "article": "der",
+            "plural": "Ausweise",
+            "pos": "noun",
+            "pronunciation": "[áus-vais]",
+            "pt": "documento de identidade",
+            "lessons": [
+              "l21"
+            ]
+          },
+          {
+            "id": "v.formular",
+            "de": "Formular",
+            "article": "das",
+            "plural": "Formulare",
+            "pos": "noun",
+            "pronunciation": "[formulár]",
+            "pt": "formulário",
+            "lessons": [
+              "l21"
+            ]
+          },
+          {
+            "id": "v.friseur",
+            "de": "Friseur",
+            "article": "der",
+            "plural": "Friseure",
+            "pos": "noun",
+            "pronunciation": "[frizör]",
+            "pt": "cabeleireiro",
+            "lessons": [
+              "l21"
+            ]
+          },
+          {
+            "id": "v.schicken",
+            "de": "schicken",
+            "pos": "verb",
+            "pronunciation": "[chíken]",
+            "pt": "mandar, enviar",
+            "lessons": [
+              "l21"
+            ]
+          },
+          {
+            "id": "v.eroeffnen",
+            "de": "eröffnen",
+            "pos": "verb",
+            "pronunciation": "[er-öfnen]",
+            "pt": "abrir (conta, loja)",
+            "lessons": [
+              "l21"
+            ]
+          },
+          {
+            "id": "v.unterschreiben",
+            "de": "unterschreiben",
+            "pos": "verb",
+            "pronunciation": "[únta-chraiben]",
+            "pt": "assinar",
+            "lessons": [
+              "l21"
+            ]
+          },
+          {
+            "id": "v.buchstabieren",
+            "de": "buchstabieren",
+            "pos": "verb",
+            "pronunciation": "[búrr-chtabíren]",
+            "pt": "soletrar",
+            "lessons": [
+              "l21"
+            ]
+          },
+          {
+            "id": "v.wie-schreibt-man-das",
+            "de": "Wie schreibt man das?",
+            "pos": "phrase",
+            "pronunciation": "[ví chraipt man das]",
+            "pt": "Como se escreve isso?",
+            "lessons": [
+              "l21"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "grammar": {
+    "intro": "Soletrar pelo telefone e pedir com educação.",
+    "sections": [
+      {
+        "id": "buchstabieren",
+        "title": "Soletrar: A wie Anna",
+        "blocks": [
+          {
+            "type": "text",
+            "rich": "Ao soletrar, principalmente ao telefone, diga a letra e um nome que começa com ela: **P wie Paula**, **M wie Martha**."
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Pergunta",
+              "Resposta"
+            ],
+            "rows": [
+              [
+                "Wie schreibt man das?",
+                "M – I – A."
+              ],
+              [
+                "Können Sie das buchstabieren?",
+                "L wie Ludwig, O wie Otto, P wie Paula ..."
+              ],
+              [
+                "Mit B oder mit P?",
+                "Mit P wie Paula."
+              ]
+            ],
+            "germanColumns": [
+              0,
+              1
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "important",
+            "paragraphs": [
+              "**E** se diz [ê] e **I** se diz [í]. O **J** é [iót] e o **V** é [fáu]."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "koennten",
+        "title": "Könnten Sie ...? o pedido educado",
+        "blocks": [
+          {
+            "type": "text",
+            "rich": "**könnten** é a forma educada de **können**, como **hätte gern** ao lado de habe (lição 11). O segundo verbo vai para o **fim**."
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Direto",
+              "Educado"
+            ],
+            "rows": [
+              [
+                "Können Sie mir helfen?",
+                "**Könnten** Sie mir helfen?"
+              ],
+              [
+                "Unterschreiben Sie hier.",
+                "**Könnten** Sie hier unterschreiben?"
+              ],
+              [
+                "Ich möchte einen Termin.",
+                "Ich **hätte gern** einen Termin."
+              ]
+            ],
+            "germanColumns": [
+              0,
+              1
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "tip",
+            "paragraphs": [
+              "No balcão, no banco e no telefone, **Könnten Sie ...?** com **bitte** soa sempre bem."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "verbs": {
+    "tables": [
+      {
+        "id": "l21.k.koennten",
+        "infinitive": "können",
+        "pt": "poder (educado: poderia)",
+        "kind": "modal",
+        "participle": "gekonnt",
+        "auxiliary": "haben",
+        "note": "O presente está na lição 13. Aqui a forma educada: poderia, poderíamos.",
+        "tenses": [
+          {
+            "id": "konjunktiv-2",
+            "label": "Konjunktiv II",
+            "forms": [
+              "[[könnte]]",
+              "[[könntest]]",
+              "[[könnte]]",
+              "[[könnten]]",
+              "[[könntet]]",
+              "[[könnten]]"
+            ]
+          }
+        ],
+        "examples": [
+          {
+            "de": "Könnten Sie das wiederholen?",
+            "pt": "Poderia repetir?"
+          }
+        ],
+        "tags": [
+          "koennten-verb"
+        ]
+      },
+      {
+        "id": "l21.k.schicken",
+        "infinitive": "schicken",
+        "pt": "mandar, enviar",
+        "kind": "regular",
+        "participle": "geschickt",
+        "auxiliary": "haben",
+        "tenses": [
+          {
+            "id": "praesens",
+            "label": "Präsens",
+            "forms": [
+              "schicke",
+              "schickst",
+              "schickt",
+              "schicken",
+              "schickt",
+              "schicken"
+            ]
+          }
+        ],
+        "examples": [
+          {
+            "de": "Ich schicke dir eine Nachricht.",
+            "pt": "Eu te mando uma mensagem."
+          }
+        ],
+        "tags": [
+          "schicken"
+        ]
+      },
+      {
+        "id": "l21.k.unterschreiben",
+        "infinitive": "unterschreiben",
+        "pt": "assinar",
+        "kind": "irregular",
+        "participle": "unterschrieben",
+        "auxiliary": "haben",
+        "note": "O **unter** não se separa: Ich unterschreibe hier.",
+        "tenses": [
+          {
+            "id": "praesens",
+            "label": "Präsens",
+            "forms": [
+              "unterschreibe",
+              "unterschreibst",
+              "unterschreibt",
+              "unterschreiben",
+              "unterschreibt",
+              "unterschreiben"
+            ]
+          }
+        ],
+        "examples": [
+          {
+            "de": "Bitte unterschreiben Sie hier.",
+            "pt": "Por favor, assine aqui."
+          }
+        ],
+        "tags": [
+          "unterschreiben"
+        ]
+      }
+    ]
+  },
+  "practice": {
+    "sentences": [
+      {
+        "id": "l21.p01",
+        "de": "Ich möchte einen Brief schicken.",
+        "pt": "Quero mandar uma carta.",
+        "altPt": [
+          "Eu queria mandar uma carta."
+        ],
+        "gaps": [
+          "Brief",
+          "schicken"
+        ],
+        "tags": [
+          "post-bank"
+        ]
+      },
+      {
+        "id": "l21.p02",
+        "de": "Wie schreibt man das?",
+        "pt": "Como se escreve isso?",
+        "gaps": [
+          "schreibt"
+        ],
+        "tags": [
+          "buchstabieren"
+        ]
+      },
+      {
+        "id": "l21.p03",
+        "de": "Könnten Sie das bitte buchstabieren?",
+        "pt": "Poderia soletrar isso, por favor?",
+        "gaps": [
+          "Könnten",
+          "buchstabieren"
+        ],
+        "tags": [
+          "koennten",
+          "buchstabieren"
+        ]
+      },
+      {
+        "id": "l21.p04",
+        "de": "Könnten Sie mir helfen?",
+        "pt": "Poderia me ajudar?",
+        "gaps": [
+          "Könnten",
+          "helfen"
+        ],
+        "tags": [
+          "koennten"
+        ]
+      },
+      {
+        "id": "l21.p05",
+        "de": "Ich brauche eine Briefmarke.",
+        "pt": "Preciso de um selo.",
+        "gaps": [
+          "Briefmarke"
+        ],
+        "tags": [
+          "post-bank"
+        ]
+      },
+      {
+        "id": "l21.p06",
+        "de": "Bitte unterschreiben Sie hier.",
+        "pt": "Por favor, assine aqui.",
+        "gaps": [
+          "unterschreiben"
+        ],
+        "tags": [
+          "unterschreiben"
+        ]
+      },
+      {
+        "id": "l21.p07",
+        "de": "Haben Sie einen Ausweis?",
+        "pt": "O senhor tem um documento de identidade?",
+        "altPt": [
+          "A senhora tem um documento de identidade?",
+          "Você tem um documento de identidade?"
+        ],
+        "gaps": [
+          "Ausweis"
+        ],
+        "tags": [
+          "post-bank"
+        ]
+      },
+      {
+        "id": "l21.p08",
+        "de": "Er schickt ein Paket nach Berlin.",
+        "pt": "Ele manda um pacote para Berlim.",
+        "gaps": [
+          "schickt",
+          "Paket"
+        ],
+        "tags": [
+          "schicken"
+        ]
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "l21.A",
+      "letter": "A",
+      "title": "Buchstabieren",
+      "instruction": "Escreva a palavra soletrada",
+      "kind": "write",
+      "tags": [
+        "alphabet"
+      ],
+      "items": [
+        {
+          "id": "l21.A.1",
+          "prompt": "B – U – C – H",
+          "answers": [
+            [
+              "Buch"
+            ]
+          ]
+        },
+        {
+          "id": "l21.A.2",
+          "prompt": "K – O – N – T – O",
+          "answers": [
+            [
+              "Konto"
+            ]
+          ]
+        },
+        {
+          "id": "l21.A.3",
+          "prompt": "P – O – S – T",
+          "answers": [
+            [
+              "Post"
+            ]
+          ]
+        },
+        {
+          "id": "l21.A.4",
+          "prompt": "B – R – I – E – F",
+          "answers": [
+            [
+              "Brief"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l21.B",
+      "letter": "B",
+      "title": "Wie sagt man das?",
+      "instruction": "Como se diz a letra?",
+      "kind": "choice",
+      "tags": [
+        "alphabet"
+      ],
+      "items": [
+        {
+          "id": "l21.B.1",
+          "prompt": "E",
+          "answers": [
+            [
+              "[ê]"
+            ]
+          ],
+          "options": [
+            "[ê]",
+            "[í]"
+          ]
+        },
+        {
+          "id": "l21.B.2",
+          "prompt": "I",
+          "answers": [
+            [
+              "[í]"
+            ]
+          ],
+          "options": [
+            "[ê]",
+            "[í]"
+          ]
+        },
+        {
+          "id": "l21.B.3",
+          "prompt": "J",
+          "answers": [
+            [
+              "[iót]"
+            ]
+          ],
+          "options": [
+            "[iót]",
+            "[djêi]"
+          ]
+        },
+        {
+          "id": "l21.B.4",
+          "prompt": "V",
+          "answers": [
+            [
+              "[fáu]"
+            ]
+          ],
+          "options": [
+            "[fáu]",
+            "[vê]"
+          ]
+        },
+        {
+          "id": "l21.B.5",
+          "prompt": "W",
+          "answers": [
+            [
+              "[vê]"
+            ]
+          ],
+          "options": [
+            "[vê]",
+            "[dâbliu]"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l21.C",
+      "letter": "C",
+      "title": "könnten, schicken, unterschreiben",
+      "instruction": "Conjugue",
+      "kind": "fill",
+      "tags": [
+        "koennten-verb",
+        "schicken",
+        "unterschreiben"
+      ],
+      "items": [
+        {
+          "id": "l21.C.1",
+          "prompt": "___ Sie mir helfen? (können, educado)",
+          "answers": [
+            [
+              "Könnten"
+            ]
+          ]
+        },
+        {
+          "id": "l21.C.2",
+          "prompt": "___ du das buchstabieren? (können, educado)",
+          "answers": [
+            [
+              "Könntest"
+            ]
+          ]
+        },
+        {
+          "id": "l21.C.3",
+          "prompt": "Ich ___ einen Brief. (schicken)",
+          "answers": [
+            [
+              "schicke"
+            ]
+          ]
+        },
+        {
+          "id": "l21.C.4",
+          "prompt": "Er ___ das Formular. (unterschreiben)",
+          "answers": [
+            [
+              "unterschreibt"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l21.D",
+      "letter": "D",
+      "title": "Richtig / falsch",
+      "instruction": "Sobre o texto",
+      "kind": "truefalse",
+      "tags": [],
+      "items": [
+        {
+          "id": "l21.D.1",
+          "prompt": "Mia schickt ein Paket nach Brasilien.",
+          "answers": [
+            [
+              "R"
+            ]
+          ],
+          "ref": "l21.s01"
+        },
+        {
+          "id": "l21.D.2",
+          "prompt": "Das Paket kostet zehn Euro.",
+          "answers": [
+            [
+              "F"
+            ]
+          ],
+          "ref": "l21.s02"
+        },
+        {
+          "id": "l21.D.3",
+          "prompt": "Mia hat ihren Reisepass dabei.",
+          "answers": [
+            [
+              "R"
+            ]
+          ],
+          "ref": "l21.s09"
+        },
+        {
+          "id": "l21.D.4",
+          "prompt": "Der Termin beim Friseur ist am Freitag.",
+          "answers": [
+            [
+              "F"
+            ]
+          ],
+          "ref": "l21.s12"
+        }
+      ]
+    },
+    {
+      "id": "l21.E",
+      "letter": "E",
+      "title": "Übersetzen",
+      "instruction": "Escreva em alemão",
+      "kind": "translate",
+      "tags": [
+        "post-bank"
+      ],
+      "items": [
+        {
+          "id": "l21.E.1",
+          "prompt": "Quero mandar um pacote.",
+          "answers": [
+            [
+              "Ich möchte ein Paket schicken."
+            ]
+          ]
+        },
+        {
+          "id": "l21.E.2",
+          "prompt": "Como se escreve isso?",
+          "answers": [
+            [
+              "Wie schreibt man das?"
+            ]
+          ]
+        },
+        {
+          "id": "l21.E.3",
+          "prompt": "Poderia assinar aqui?",
+          "answers": [
+            [
+              "Könnten Sie hier unterschreiben?"
+            ]
+          ]
+        },
+        {
+          "id": "l21.E.4",
+          "prompt": "Quero abrir uma conta.",
+          "answers": [
+            [
+              "Ich möchte ein Konto eröffnen."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l21.F",
+      "letter": "F",
+      "title": "Und du?",
+      "instruction": "Responda em alemão",
+      "kind": "open",
+      "tags": [],
+      "items": [
+        {
+          "id": "l21.F.1",
+          "prompt": "Buchstabiere deinen Namen. (A wie ...)",
+          "answers": []
+        },
+        {
+          "id": "l21.F.2",
+          "prompt": "Wie schreibt man deine Stadt?",
+          "answers": []
+        },
+        {
+          "id": "l21.F.3",
+          "prompt": "Was machst du auf der Post?",
+          "answers": []
+        }
+      ]
+    }
+  ]
+}

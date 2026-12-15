@@ -1,0 +1,1181 @@
+{
+  "id": "l19",
+  "number": 19,
+  "title": "Gesundheit",
+  "subtitle": "O corpo, a dor e o médico",
+  "navLabel": "Saúde",
+  "goal": "Ao final desta lição você vai dizer o que dói (mir tut ... weh), contar há quanto tempo está doente (seit) e entender o que o médico manda fazer (sollen).",
+  "lesetext": {
+    "intro": "Paul está doente e vai à médica. Repare em tut ... weh e no que a médica diz com sollen.",
+    "blocks": [
+      {
+        "id": "l19.b1",
+        "heading": "Paul ist krank",
+        "sentences": [
+          {
+            "id": "l19.s01",
+            "speaker": "Lena",
+            "de": "Was ist los, Paul?",
+            "pt": "O que houve, Paul?",
+            "notes": [
+              {
+                "anchor": "Was ist los",
+                "term": "Was ist los?",
+                "text": "O que houve? O que foi?"
+              }
+            ],
+            "tags": [
+              "gesundheit"
+            ]
+          },
+          {
+            "id": "l19.s02",
+            "speaker": "Paul",
+            "de": "Mir geht es nicht gut.",
+            "pt": "Não estou bem.",
+            "altPt": [
+              "Eu não estou bem."
+            ],
+            "notes": [
+              {
+                "anchor": "geht es",
+                "term": "Mir geht es ...",
+                "text": "eu estou ... (lição 10)"
+              }
+            ],
+            "tags": [
+              "gesundheit"
+            ]
+          },
+          {
+            "id": "l19.s03",
+            "speaker": "Paul",
+            "de": "Mir tut der Kopf weh.",
+            "pt": "Estou com dor de cabeça.",
+            "altPt": [
+              "Minha cabeça dói."
+            ],
+            "notes": [
+              {
+                "anchor": "weh",
+                "term": "wehtun",
+                "text": "doer: Mir tut ... weh = ... me dói"
+              },
+              {
+                "anchor": "Kopf",
+                "term": "der Kopf",
+                "text": "cabeça"
+              }
+            ],
+            "tags": [
+              "wehtun",
+              "koerper"
+            ]
+          },
+          {
+            "id": "l19.s04",
+            "speaker": "Paul",
+            "de": "Und ich habe Fieber.",
+            "pt": "E estou com febre.",
+            "altPt": [
+              "E eu tenho febre."
+            ],
+            "notes": [
+              {
+                "anchor": "Fieber",
+                "term": "das Fieber",
+                "text": "febre"
+              }
+            ],
+            "tags": [
+              "gesundheit"
+            ]
+          },
+          {
+            "id": "l19.s05",
+            "speaker": "Lena",
+            "de": "Du musst zum Arzt gehen.",
+            "pt": "Você precisa ir ao médico.",
+            "altPt": [
+              "Você tem que ir ao médico."
+            ],
+            "notes": [
+              {
+                "anchor": "zum Arzt",
+                "term": "zum Arzt",
+                "text": "ao médico (lição 14: zum, zur)"
+              }
+            ],
+            "tags": [
+              "gesundheit"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "l19.b2",
+        "heading": "Beim Arzt",
+        "sentences": [
+          {
+            "id": "l19.s06",
+            "speaker": "Ärztin",
+            "de": "Was fehlt Ihnen?",
+            "pt": "O que o senhor tem?",
+            "practice": false,
+            "notes": [
+              {
+                "anchor": "fehlt",
+                "term": "fehlen",
+                "text": "faltar; Was fehlt Ihnen? = o que o senhor está sentindo?"
+              }
+            ],
+            "tags": [
+              "gesundheit"
+            ]
+          },
+          {
+            "id": "l19.s07",
+            "speaker": "Paul",
+            "de": "Ich habe Halsschmerzen und Husten.",
+            "pt": "Estou com dor de garganta e tosse.",
+            "notes": [
+              {
+                "anchor": "Halsschmerzen",
+                "term": "die Halsschmerzen",
+                "text": "dor de garganta (só no plural)"
+              },
+              {
+                "anchor": "Husten",
+                "term": "der Husten",
+                "text": "tosse"
+              }
+            ],
+            "tags": [
+              "gesundheit"
+            ]
+          },
+          {
+            "id": "l19.s08",
+            "speaker": "Ärztin",
+            "de": "Seit wann haben Sie Fieber?",
+            "pt": "Desde quando o senhor está com febre?",
+            "notes": [
+              {
+                "anchor": "Seit wann",
+                "term": "seit wann?",
+                "text": "desde quando?"
+              }
+            ],
+            "tags": [
+              "seit"
+            ]
+          },
+          {
+            "id": "l19.s09",
+            "speaker": "Paul",
+            "de": "Seit zwei Tagen.",
+            "pt": "Há dois dias.",
+            "practice": false,
+            "notes": [
+              {
+                "anchor": "Seit",
+                "term": "seit",
+                "text": "há, desde"
+              }
+            ],
+            "tags": [
+              "seit"
+            ]
+          },
+          {
+            "id": "l19.s10",
+            "speaker": "Ärztin",
+            "de": "Sie haben eine Erkältung.",
+            "pt": "O senhor está resfriado.",
+            "altPt": [
+              "O senhor tem um resfriado."
+            ],
+            "notes": [
+              {
+                "anchor": "Erkältung",
+                "term": "die Erkältung",
+                "text": "resfriado"
+              }
+            ],
+            "tags": [
+              "gesundheit"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "l19.b3",
+        "heading": "Gute Besserung",
+        "sentences": [
+          {
+            "id": "l19.s11",
+            "speaker": "Ärztin",
+            "de": "Sie sollen drei Tage im Bett bleiben.",
+            "pt": "O senhor deve ficar três dias na cama.",
+            "notes": [
+              {
+                "anchor": "sollen",
+                "term": "sollen",
+                "text": "dever: o que outra pessoa manda ou aconselha"
+              }
+            ],
+            "tags": [
+              "sollen"
+            ]
+          },
+          {
+            "id": "l19.s12",
+            "speaker": "Ärztin",
+            "de": "Nehmen Sie die Tabletten dreimal am Tag.",
+            "pt": "Tome os comprimidos três vezes ao dia.",
+            "notes": [
+              {
+                "anchor": "Tabletten",
+                "term": "die Tablette",
+                "text": "comprimido"
+              },
+              {
+                "anchor": "dreimal",
+                "term": "dreimal",
+                "text": "três vezes"
+              }
+            ],
+            "tags": [
+              "gesundheit"
+            ]
+          },
+          {
+            "id": "l19.s13",
+            "speaker": "Lena",
+            "de": "Was sagt die Ärztin?",
+            "pt": "O que a médica diz?",
+            "notes": [],
+            "tags": [
+              "sollen"
+            ]
+          },
+          {
+            "id": "l19.s14",
+            "speaker": "Paul",
+            "de": "Ich soll viel Tee trinken und schlafen.",
+            "pt": "Devo tomar muito chá e dormir.",
+            "altPt": [
+              "Eu devo beber muito chá e dormir."
+            ],
+            "notes": [
+              {
+                "anchor": "soll",
+                "term": "ich soll",
+                "text": "eu devo (sem -t, como ich muss)"
+              }
+            ],
+            "tags": [
+              "sollen"
+            ]
+          },
+          {
+            "id": "l19.s15",
+            "speaker": "Lena",
+            "de": "Gute Besserung!",
+            "pt": "Melhoras!",
+            "practice": false,
+            "notes": [
+              {
+                "anchor": "Gute Besserung",
+                "term": "Gute Besserung!",
+                "text": "melhoras!"
+              }
+            ],
+            "tags": [
+              "gesundheit"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "vocabulary": {
+    "intro": "As partes do corpo, as doenças mais comuns e o que se diz no consultório.",
+    "groups": [
+      {
+        "id": "koerper",
+        "kind": "entries",
+        "title": "Der Körper",
+        "entries": [
+          {
+            "id": "v.koerper",
+            "de": "Körper",
+            "article": "der",
+            "plural": "Körper",
+            "pos": "noun",
+            "pronunciation": "[körpa]",
+            "pt": "corpo",
+            "lessons": [
+              "l19"
+            ]
+          },
+          {
+            "id": "v.kopf",
+            "de": "Kopf",
+            "article": "der",
+            "plural": "Köpfe",
+            "pos": "noun",
+            "pronunciation": "[kópf]",
+            "pt": "cabeça",
+            "lessons": [
+              "l19"
+            ]
+          },
+          {
+            "id": "v.hals",
+            "de": "Hals",
+            "article": "der",
+            "plural": "Hälse",
+            "pos": "noun",
+            "pronunciation": "[hals]",
+            "pt": "pescoço, garganta",
+            "lessons": [
+              "l19"
+            ]
+          },
+          {
+            "id": "v.bauch",
+            "de": "Bauch",
+            "article": "der",
+            "plural": "Bäuche",
+            "pos": "noun",
+            "pronunciation": "[baurr]",
+            "pt": "barriga",
+            "lessons": [
+              "l19"
+            ]
+          },
+          {
+            "id": "v.ruecken",
+            "de": "Rücken",
+            "article": "der",
+            "plural": "Rücken",
+            "pos": "noun",
+            "pronunciation": "[rüken]",
+            "pt": "costas",
+            "lessons": [
+              "l19"
+            ]
+          },
+          {
+            "id": "v.arm",
+            "de": "Arm",
+            "article": "der",
+            "plural": "Arme",
+            "pos": "noun",
+            "pronunciation": "[arm]",
+            "pt": "braço",
+            "lessons": [
+              "l19"
+            ]
+          },
+          {
+            "id": "v.bein",
+            "de": "Bein",
+            "article": "das",
+            "plural": "Beine",
+            "pos": "noun",
+            "pronunciation": "[bain]",
+            "pt": "perna",
+            "lessons": [
+              "l19"
+            ]
+          },
+          {
+            "id": "v.fuss",
+            "de": "Fuß",
+            "article": "der",
+            "plural": "Füße",
+            "pos": "noun",
+            "pronunciation": "[fus]",
+            "pt": "pé",
+            "lessons": [
+              "l19"
+            ]
+          },
+          {
+            "id": "v.auge",
+            "de": "Auge",
+            "article": "das",
+            "plural": "Augen",
+            "pos": "noun",
+            "pronunciation": "[áugue]",
+            "pt": "olho",
+            "lessons": [
+              "l19"
+            ]
+          },
+          {
+            "id": "v.zahn",
+            "de": "Zahn",
+            "article": "der",
+            "plural": "Zähne",
+            "pos": "noun",
+            "pronunciation": "[tsán]",
+            "pt": "dente",
+            "lessons": [
+              "l19"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "beim-arzt",
+        "kind": "entries",
+        "title": "Beim Arzt",
+        "entries": [
+          {
+            "id": "v.fieber",
+            "de": "Fieber",
+            "article": "das",
+            "plural": null,
+            "pos": "noun",
+            "pronunciation": "[fíba]",
+            "pt": "febre",
+            "lessons": [
+              "l19"
+            ]
+          },
+          {
+            "id": "v.husten",
+            "de": "Husten",
+            "article": "der",
+            "plural": null,
+            "pos": "noun",
+            "pronunciation": "[hústen]",
+            "pt": "tosse",
+            "lessons": [
+              "l19"
+            ]
+          },
+          {
+            "id": "v.erkaeltung",
+            "de": "Erkältung",
+            "article": "die",
+            "plural": "Erkältungen",
+            "pos": "noun",
+            "pronunciation": "[erkéltung]",
+            "pt": "resfriado",
+            "lessons": [
+              "l19"
+            ]
+          },
+          {
+            "id": "v.kopfschmerzen",
+            "de": "Kopfschmerzen",
+            "article": "die",
+            "plural": null,
+            "pluralOnly": true,
+            "pos": "noun",
+            "pronunciation": "[kópf-chmértsen]",
+            "pt": "dor de cabeça",
+            "lessons": [
+              "l19"
+            ]
+          },
+          {
+            "id": "v.tablette",
+            "de": "Tablette",
+            "article": "die",
+            "plural": "Tabletten",
+            "pos": "noun",
+            "pronunciation": "[tabléte]",
+            "pt": "comprimido",
+            "lessons": [
+              "l19"
+            ]
+          },
+          {
+            "id": "v.praxis",
+            "de": "Praxis",
+            "article": "die",
+            "plural": "Praxen",
+            "pos": "noun",
+            "pronunciation": "[práksis]",
+            "pt": "consultório",
+            "lessons": [
+              "l19"
+            ]
+          },
+          {
+            "id": "v.wehtun",
+            "de": "wehtun",
+            "pos": "verb",
+            "pronunciation": "[vê-tun]",
+            "pt": "doer",
+            "lessons": [
+              "l19"
+            ]
+          },
+          {
+            "id": "v.sollen",
+            "de": "sollen",
+            "pos": "verb",
+            "pronunciation": "[zólen]",
+            "pt": "dever (conselho ou ordem de alguém)",
+            "lessons": [
+              "l19"
+            ]
+          },
+          {
+            "id": "v.seit",
+            "de": "seit",
+            "pos": "other",
+            "pronunciation": "[zait]",
+            "pt": "desde, há (tempo)",
+            "lessons": [
+              "l19"
+            ]
+          },
+          {
+            "id": "v.was-ist-los",
+            "de": "Was ist los?",
+            "pos": "phrase",
+            "pronunciation": "[vas ist lôs]",
+            "pt": "O que houve?",
+            "lessons": [
+              "l19"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "grammar": {
+    "intro": "Dizer o que dói, contar desde quando e repetir o conselho do médico.",
+    "sections": [
+      {
+        "id": "wehtun",
+        "title": "Mir tut ... weh: o que dói",
+        "blocks": [
+          {
+            "type": "text",
+            "rich": "Quem sente a dor fica em **mir** (dir, Ihnen). O que dói é o sujeito: um só, **tut**; vários, **tun**. O **weh** vai para o fim."
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Alemão",
+              "Português"
+            ],
+            "rows": [
+              [
+                "Mir **tut** der Kopf **weh**.",
+                "Estou com dor de cabeça."
+              ],
+              [
+                "Mir **tut** der Bauch **weh**.",
+                "Estou com dor de barriga."
+              ],
+              [
+                "Mir **tun** die Füße **weh**.",
+                "Meus pés doem."
+              ],
+              [
+                "**Tut** dir der Rücken **weh**?",
+                "Suas costas doem?"
+              ]
+            ],
+            "germanColumns": [
+              0
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "tip",
+            "paragraphs": [
+              "Com **-schmerzen** se usa **haben**: Ich habe Kopfschmerzen, Ich habe Halsschmerzen."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "sollen",
+        "title": "sollen: o que outra pessoa manda",
+        "blocks": [
+          {
+            "type": "text",
+            "rich": "**sollen** repete o que outra pessoa diz que você deve fazer: o médico, a professora, a mãe. O segundo verbo vai para o **fim**, como em müssen."
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Alemão",
+              "Português"
+            ],
+            "rows": [
+              [
+                "Ich **soll** im Bett bleiben.",
+                "Devo ficar na cama."
+              ],
+              [
+                "Du **sollst** viel Wasser trinken.",
+                "Você deve beber muita água."
+              ],
+              [
+                "Sie **sollen** die Tabletten nehmen.",
+                "O senhor deve tomar os comprimidos."
+              ]
+            ],
+            "germanColumns": [
+              0
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "important",
+            "paragraphs": [
+              "**ich soll** e **er soll** não têm -t, como ich muss e ich kann."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "seit",
+        "title": "seit: desde quando",
+        "blocks": [
+          {
+            "type": "table",
+            "columns": [
+              "Pergunta",
+              "Resposta"
+            ],
+            "rows": [
+              [
+                "**Seit wann** bist du krank?",
+                "**Seit** gestern."
+              ],
+              [
+                "**Seit wann** haben Sie Fieber?",
+                "**Seit** Montag."
+              ],
+              [
+                "**Seit wann** lernst du Deutsch?",
+                "**Seit** zwei Monaten."
+              ]
+            ],
+            "germanColumns": [
+              0,
+              1
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "tip",
+            "paragraphs": [
+              "O português diz \"há dois dias\", o alemão diz **seit** com o verbo no presente: Ich habe seit zwei Tagen Fieber = Estou com febre há dois dias."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "verbs": {
+    "tables": [
+      {
+        "id": "l19.k.sollen",
+        "infinitive": "sollen",
+        "pt": "dever (conselho ou ordem de alguém)",
+        "kind": "modal",
+        "participle": "gesollt",
+        "auxiliary": "haben",
+        "tenses": [
+          {
+            "id": "praesens",
+            "label": "Präsens",
+            "forms": [
+              "[[soll]]",
+              "[[sollst]]",
+              "[[soll]]",
+              "sollen",
+              "sollt",
+              "sollen"
+            ]
+          }
+        ],
+        "examples": [
+          {
+            "de": "Du sollst nicht so viel arbeiten.",
+            "pt": "Você não deve trabalhar tanto."
+          }
+        ],
+        "tags": [
+          "sollen-verb"
+        ]
+      },
+      {
+        "id": "l19.k.wehtun",
+        "infinitive": "wehtun",
+        "pt": "doer",
+        "kind": "separable",
+        "participle": "wehgetan",
+        "auxiliary": "haben",
+        "note": "Quase sempre na terceira pessoa: es tut weh, sie tun weh. O **weh** vai para o fim.",
+        "tenses": [
+          {
+            "id": "praesens",
+            "label": "Präsens",
+            "forms": [
+              "tue [[weh]]",
+              "tust [[weh]]",
+              "tut [[weh]]",
+              "tun [[weh]]",
+              "tut [[weh]]",
+              "tun [[weh]]"
+            ]
+          }
+        ],
+        "examples": [
+          {
+            "de": "Mir tut der Arm weh.",
+            "pt": "Meu braço dói."
+          }
+        ],
+        "tags": [
+          "wehtun-verb"
+        ]
+      }
+    ]
+  },
+  "practice": {
+    "sentences": [
+      {
+        "id": "l19.p01",
+        "de": "Mir tut der Bauch weh.",
+        "pt": "Estou com dor de barriga.",
+        "altPt": [
+          "Minha barriga dói."
+        ],
+        "gaps": [
+          "tut",
+          "Bauch"
+        ],
+        "tags": [
+          "wehtun",
+          "koerper"
+        ]
+      },
+      {
+        "id": "l19.p02",
+        "de": "Mir tun die Füße weh.",
+        "pt": "Meus pés doem.",
+        "altPt": [
+          "Estou com dor nos pés."
+        ],
+        "gaps": [
+          "tun",
+          "Füße"
+        ],
+        "tags": [
+          "wehtun",
+          "koerper"
+        ]
+      },
+      {
+        "id": "l19.p03",
+        "de": "Ich habe Kopfschmerzen.",
+        "pt": "Estou com dor de cabeça.",
+        "gaps": [
+          "Kopfschmerzen"
+        ],
+        "tags": [
+          "gesundheit"
+        ]
+      },
+      {
+        "id": "l19.p04",
+        "de": "Du sollst viel Wasser trinken.",
+        "pt": "Você deve beber muita água.",
+        "gaps": [
+          "sollst",
+          "trinken"
+        ],
+        "tags": [
+          "sollen"
+        ]
+      },
+      {
+        "id": "l19.p05",
+        "de": "Er soll im Bett bleiben.",
+        "pt": "Ele deve ficar na cama.",
+        "gaps": [
+          "soll",
+          "bleiben"
+        ],
+        "tags": [
+          "sollen"
+        ]
+      },
+      {
+        "id": "l19.p06",
+        "de": "Seit wann bist du krank?",
+        "pt": "Desde quando você está doente?",
+        "gaps": [
+          "Seit",
+          "krank"
+        ],
+        "tags": [
+          "seit"
+        ]
+      },
+      {
+        "id": "l19.p07",
+        "de": "Ich habe seit gestern Fieber.",
+        "pt": "Estou com febre desde ontem.",
+        "gaps": [
+          "seit",
+          "Fieber"
+        ],
+        "tags": [
+          "seit"
+        ]
+      },
+      {
+        "id": "l19.p08",
+        "de": "Tut dir der Rücken weh?",
+        "pt": "Suas costas doem?",
+        "altPt": [
+          "Você está com dor nas costas?"
+        ],
+        "gaps": [
+          "Tut",
+          "Rücken"
+        ],
+        "tags": [
+          "wehtun",
+          "koerper"
+        ]
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "l19.A",
+      "letter": "A",
+      "title": "tut oder tun?",
+      "instruction": "Escolha",
+      "kind": "choice",
+      "tags": [
+        "wehtun"
+      ],
+      "items": [
+        {
+          "id": "l19.A.1",
+          "prompt": "Mir ___ der Kopf weh.",
+          "answers": [
+            [
+              "tut"
+            ]
+          ],
+          "options": [
+            "tut",
+            "tun"
+          ]
+        },
+        {
+          "id": "l19.A.2",
+          "prompt": "Mir ___ die Augen weh.",
+          "answers": [
+            [
+              "tun"
+            ]
+          ],
+          "options": [
+            "tut",
+            "tun"
+          ]
+        },
+        {
+          "id": "l19.A.3",
+          "prompt": "___ dir der Hals weh?",
+          "answers": [
+            [
+              "Tut"
+            ]
+          ],
+          "options": [
+            "Tut",
+            "Tun"
+          ]
+        },
+        {
+          "id": "l19.A.4",
+          "prompt": "Ihm ___ die Beine weh.",
+          "answers": [
+            [
+              "tun"
+            ]
+          ],
+          "options": [
+            "tut",
+            "tun"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l19.B",
+      "letter": "B",
+      "title": "sollen",
+      "instruction": "Conjugue",
+      "kind": "fill",
+      "tags": [
+        "sollen-verb"
+      ],
+      "items": [
+        {
+          "id": "l19.B.1",
+          "prompt": "Ich ___ viel schlafen. (sollen)",
+          "answers": [
+            [
+              "soll"
+            ]
+          ]
+        },
+        {
+          "id": "l19.B.2",
+          "prompt": "Du ___ Tee trinken. (sollen)",
+          "answers": [
+            [
+              "sollst"
+            ]
+          ]
+        },
+        {
+          "id": "l19.B.3",
+          "prompt": "Wir ___ um acht kommen. (sollen)",
+          "answers": [
+            [
+              "sollen"
+            ]
+          ]
+        },
+        {
+          "id": "l19.B.4",
+          "prompt": "Ihr ___ hier nicht rauchen. (sollen)",
+          "answers": [
+            [
+              "sollt"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l19.C",
+      "letter": "C",
+      "title": "Der, die oder das?",
+      "instruction": "Escolha o artigo",
+      "kind": "choice",
+      "tags": [
+        "koerper"
+      ],
+      "items": [
+        {
+          "id": "l19.C.1",
+          "prompt": "___ Kopf",
+          "answers": [
+            [
+              "der"
+            ]
+          ],
+          "options": [
+            "der",
+            "die",
+            "das"
+          ]
+        },
+        {
+          "id": "l19.C.2",
+          "prompt": "___ Bein",
+          "answers": [
+            [
+              "das"
+            ]
+          ],
+          "options": [
+            "der",
+            "die",
+            "das"
+          ]
+        },
+        {
+          "id": "l19.C.3",
+          "prompt": "___ Erkältung",
+          "answers": [
+            [
+              "die"
+            ]
+          ],
+          "options": [
+            "der",
+            "die",
+            "das"
+          ]
+        },
+        {
+          "id": "l19.C.4",
+          "prompt": "___ Auge",
+          "answers": [
+            [
+              "das"
+            ]
+          ],
+          "options": [
+            "der",
+            "die",
+            "das"
+          ]
+        },
+        {
+          "id": "l19.C.5",
+          "prompt": "___ Fuß",
+          "answers": [
+            [
+              "der"
+            ]
+          ],
+          "options": [
+            "der",
+            "die",
+            "das"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l19.D",
+      "letter": "D",
+      "title": "Richtig / falsch",
+      "instruction": "Sobre o texto",
+      "kind": "truefalse",
+      "tags": [],
+      "items": [
+        {
+          "id": "l19.D.1",
+          "prompt": "Paul hat Fieber.",
+          "answers": [
+            [
+              "R"
+            ]
+          ],
+          "ref": "l19.s04"
+        },
+        {
+          "id": "l19.D.2",
+          "prompt": "Paul hat Halsschmerzen.",
+          "answers": [
+            [
+              "R"
+            ]
+          ],
+          "ref": "l19.s07"
+        },
+        {
+          "id": "l19.D.3",
+          "prompt": "Paul ist seit einer Woche krank.",
+          "answers": [
+            [
+              "F"
+            ]
+          ],
+          "ref": "l19.s09"
+        },
+        {
+          "id": "l19.D.4",
+          "prompt": "Paul soll viel Kaffee trinken.",
+          "answers": [
+            [
+              "F"
+            ]
+          ],
+          "ref": "l19.s14"
+        }
+      ]
+    },
+    {
+      "id": "l19.E",
+      "letter": "E",
+      "title": "Übersetzen",
+      "instruction": "Escreva em alemão",
+      "kind": "translate",
+      "tags": [
+        "gesundheit"
+      ],
+      "items": [
+        {
+          "id": "l19.E.1",
+          "prompt": "Estou com dor de cabeça.",
+          "answers": [
+            [
+              "Mir tut der Kopf weh.",
+              "Ich habe Kopfschmerzen."
+            ]
+          ]
+        },
+        {
+          "id": "l19.E.2",
+          "prompt": "Desde quando você está com febre?",
+          "answers": [
+            [
+              "Seit wann hast du Fieber?"
+            ]
+          ]
+        },
+        {
+          "id": "l19.E.3",
+          "prompt": "Você deve ficar na cama.",
+          "answers": [
+            [
+              "Du sollst im Bett bleiben."
+            ]
+          ]
+        },
+        {
+          "id": "l19.E.4",
+          "prompt": "Melhoras!",
+          "answers": [
+            [
+              "Gute Besserung!"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l19.F",
+      "letter": "F",
+      "title": "Und du?",
+      "instruction": "Responda em alemão",
+      "kind": "open",
+      "tags": [],
+      "items": [
+        {
+          "id": "l19.F.1",
+          "prompt": "Was tut dir manchmal weh?",
+          "answers": []
+        },
+        {
+          "id": "l19.F.2",
+          "prompt": "Was machst du, wenn du eine Erkältung hast?",
+          "answers": []
+        },
+        {
+          "id": "l19.F.3",
+          "prompt": "Was sagt der Arzt? (Ich soll ...)",
+          "answers": []
+        }
+      ]
+    }
+  ]
+}

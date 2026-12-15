@@ -1,0 +1,1159 @@
+{
+  "id": "l22",
+  "number": 22,
+  "title": "Freizeit",
+  "subtitle": "Hobbies e o que você fez (Perfekt)",
+  "navLabel": "Lazer e passado",
+  "goal": "Ao final desta lição você vai falar dos seus hobbies e contar o que fez no fim de semana com o Perfekt (haben ou sein + particípio).",
+  "lesetext": {
+    "intro": "Segunda-feira: Jonas e Lena contam o que fizeram no fim de semana. Repare em habe ... gespielt e bin ... gegangen.",
+    "blocks": [
+      {
+        "id": "l22.b1",
+        "heading": "Wie war dein Wochenende?",
+        "sentences": [
+          {
+            "id": "l22.s01",
+            "speaker": "Jonas",
+            "de": "Wie war dein Wochenende?",
+            "pt": "Como foi seu fim de semana?",
+            "notes": [
+              {
+                "anchor": "war",
+                "term": "war",
+                "text": "foi, estava (passado de sein)"
+              }
+            ],
+            "tags": [
+              "perfekt-haben"
+            ]
+          },
+          {
+            "id": "l22.s02",
+            "speaker": "Lena",
+            "de": "Super! Am Samstag habe ich Fußball gespielt.",
+            "pt": "Ótimo! No sábado eu joguei futebol.",
+            "practice": false,
+            "notes": [
+              {
+                "anchor": "gespielt",
+                "term": "spielen → gespielt",
+                "text": "Perfekt: haben + particípio no fim"
+              }
+            ],
+            "tags": [
+              "perfekt-haben",
+              "spielen"
+            ]
+          },
+          {
+            "id": "l22.s03",
+            "speaker": "Lena",
+            "de": "Danach haben wir Pizza gegessen.",
+            "pt": "Depois comemos pizza.",
+            "altPt": [
+              "Depois nós comemos pizza."
+            ],
+            "notes": [
+              {
+                "anchor": "gegessen",
+                "term": "essen → gegessen",
+                "text": "particípio irregular: ge- ... -en"
+              }
+            ],
+            "tags": [
+              "partizip"
+            ]
+          },
+          {
+            "id": "l22.s04",
+            "speaker": "Jonas",
+            "de": "Und am Sonntag?",
+            "pt": "E no domingo?",
+            "practice": false,
+            "notes": [],
+            "tags": [
+              "perfekt-haben"
+            ]
+          },
+          {
+            "id": "l22.s05",
+            "speaker": "Lena",
+            "de": "Am Sonntag bin ich ins Kino gegangen.",
+            "pt": "No domingo eu fui ao cinema.",
+            "altPt": [
+              "No domingo fui ao cinema."
+            ],
+            "notes": [
+              {
+                "anchor": "bin",
+                "term": "sein",
+                "text": "movimento: Perfekt com sein"
+              },
+              {
+                "anchor": "gegangen",
+                "term": "gehen → gegangen",
+                "text": "ido"
+              }
+            ],
+            "tags": [
+              "perfekt-sein",
+              "gehen"
+            ]
+          },
+          {
+            "id": "l22.s06",
+            "speaker": "Lena",
+            "de": "Ich habe einen Film gesehen.",
+            "pt": "Eu vi um filme.",
+            "altPt": [
+              "Vi um filme.",
+              "Eu assisti a um filme."
+            ],
+            "notes": [
+              {
+                "anchor": "gesehen",
+                "term": "sehen → gesehen",
+                "text": "visto"
+              }
+            ],
+            "tags": [
+              "sehen"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "l22.b2",
+        "heading": "Und du?",
+        "sentences": [
+          {
+            "id": "l22.s07",
+            "speaker": "Lena",
+            "de": "Was hast du gemacht?",
+            "pt": "O que você fez?",
+            "notes": [
+              {
+                "anchor": "gemacht",
+                "term": "machen → gemacht",
+                "text": "feito"
+              }
+            ],
+            "tags": [
+              "perfekt-haben"
+            ]
+          },
+          {
+            "id": "l22.s08",
+            "speaker": "Jonas",
+            "de": "Ich bin nach Hamburg gefahren.",
+            "pt": "Fui para Hamburgo.",
+            "altPt": [
+              "Eu fui para Hamburgo."
+            ],
+            "notes": [
+              {
+                "anchor": "gefahren",
+                "term": "fahren → gefahren",
+                "text": "com sein: há movimento"
+              }
+            ],
+            "tags": [
+              "perfekt-sein"
+            ]
+          },
+          {
+            "id": "l22.s09",
+            "speaker": "Jonas",
+            "de": "Ich habe meine Großeltern besucht.",
+            "pt": "Visitei meus avós.",
+            "altPt": [
+              "Eu visitei meus avós."
+            ],
+            "notes": [
+              {
+                "anchor": "besucht",
+                "term": "besuchen → besucht",
+                "text": "sem ge-: verbos com be- não ganham ge-"
+              }
+            ],
+            "tags": [
+              "partizip"
+            ]
+          },
+          {
+            "id": "l22.s10",
+            "speaker": "Jonas",
+            "de": "Am Abend haben wir Karten gespielt.",
+            "pt": "À noite jogamos cartas.",
+            "altPt": [
+              "À noite nós jogamos cartas."
+            ],
+            "notes": [
+              {
+                "anchor": "Karten",
+                "term": "Karten spielen",
+                "text": "jogar cartas"
+              }
+            ],
+            "tags": [
+              "perfekt-haben",
+              "spielen"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "l22.b3",
+        "heading": "Hobbys",
+        "sentences": [
+          {
+            "id": "l22.s11",
+            "speaker": "Lena",
+            "de": "Was machst du gern in deiner Freizeit?",
+            "pt": "O que você gosta de fazer no seu tempo livre?",
+            "notes": [
+              {
+                "anchor": "Freizeit",
+                "term": "die Freizeit",
+                "text": "tempo livre"
+              }
+            ],
+            "tags": [
+              "hobby"
+            ]
+          },
+          {
+            "id": "l22.s12",
+            "speaker": "Jonas",
+            "de": "Ich lese gern und ich schwimme gern.",
+            "pt": "Gosto de ler e de nadar.",
+            "practice": false,
+            "notes": [
+              {
+                "anchor": "lese",
+                "term": "lesen",
+                "text": "ler (du liest)"
+              },
+              {
+                "anchor": "schwimme",
+                "term": "schwimmen",
+                "text": "nadar"
+              }
+            ],
+            "tags": [
+              "hobby"
+            ]
+          },
+          {
+            "id": "l22.s13",
+            "speaker": "Lena",
+            "de": "Ich tanze gern.",
+            "pt": "Gosto de dançar.",
+            "altPt": [
+              "Eu gosto de dançar."
+            ],
+            "notes": [
+              {
+                "anchor": "tanze",
+                "term": "tanzen",
+                "text": "dançar"
+              }
+            ],
+            "tags": [
+              "hobby"
+            ]
+          },
+          {
+            "id": "l22.s14",
+            "speaker": "Lena",
+            "de": "Gestern habe ich drei Stunden getanzt!",
+            "pt": "Ontem eu dancei três horas!",
+            "altPt": [
+              "Ontem dancei três horas!"
+            ],
+            "notes": [
+              {
+                "anchor": "getanzt",
+                "term": "tanzen → getanzt",
+                "text": "particípio regular: ge- ... -t"
+              }
+            ],
+            "tags": [
+              "partizip"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "vocabulary": {
+    "intro": "Hobbies e as palavras para falar do passado.",
+    "groups": [
+      {
+        "id": "hobbys",
+        "kind": "entries",
+        "title": "Hobbys",
+        "entries": [
+          {
+            "id": "v.freizeit",
+            "de": "Freizeit",
+            "article": "die",
+            "plural": null,
+            "pos": "noun",
+            "pronunciation": "[fráitsait]",
+            "pt": "tempo livre",
+            "lessons": [
+              "l22"
+            ]
+          },
+          {
+            "id": "v.hobby",
+            "de": "Hobby",
+            "article": "das",
+            "plural": "Hobbys",
+            "pos": "noun",
+            "pronunciation": "[hóbi]",
+            "pt": "hobby, passatempo",
+            "lessons": [
+              "l22"
+            ]
+          },
+          {
+            "id": "v.fussball",
+            "de": "Fußball",
+            "article": "der",
+            "plural": null,
+            "pos": "noun",
+            "pronunciation": "[fús-bal]",
+            "pt": "futebol",
+            "lessons": [
+              "l22"
+            ]
+          },
+          {
+            "id": "v.musik",
+            "de": "Musik",
+            "article": "die",
+            "plural": null,
+            "pos": "noun",
+            "pronunciation": "[muzík]",
+            "pt": "música",
+            "lessons": [
+              "l22"
+            ]
+          },
+          {
+            "id": "v.spielen",
+            "de": "spielen",
+            "pos": "verb",
+            "pronunciation": "[chpílen]",
+            "pt": "jogar, brincar, tocar",
+            "lessons": [
+              "l22"
+            ]
+          },
+          {
+            "id": "v.lesen",
+            "de": "lesen",
+            "pos": "verb",
+            "pronunciation": "[lêzen]",
+            "pt": "ler",
+            "lessons": [
+              "l22"
+            ]
+          },
+          {
+            "id": "v.schwimmen",
+            "de": "schwimmen",
+            "pos": "verb",
+            "pronunciation": "[chvímen]",
+            "pt": "nadar",
+            "lessons": [
+              "l22"
+            ]
+          },
+          {
+            "id": "v.tanzen",
+            "de": "tanzen",
+            "pos": "verb",
+            "pronunciation": "[tántsen]",
+            "pt": "dançar",
+            "lessons": [
+              "l22"
+            ]
+          },
+          {
+            "id": "v.wandern",
+            "de": "wandern",
+            "pos": "verb",
+            "pronunciation": "[vándern]",
+            "pt": "fazer trilha, caminhar",
+            "lessons": [
+              "l22"
+            ]
+          },
+          {
+            "id": "v.hoeren",
+            "de": "hören",
+            "pos": "verb",
+            "pronunciation": "[hören]",
+            "pt": "ouvir",
+            "lessons": [
+              "l22"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "vergangenheit",
+        "kind": "entries",
+        "title": "Wann war das?",
+        "entries": [
+          {
+            "id": "v.war",
+            "de": "war",
+            "pos": "verb",
+            "pronunciation": "[var]",
+            "pt": "foi, estava (passado de sein)",
+            "lessons": [
+              "l22"
+            ]
+          },
+          {
+            "id": "v.vorgestern",
+            "de": "vorgestern",
+            "pos": "adv",
+            "pronunciation": "[fôr-guéstern]",
+            "pt": "anteontem",
+            "lessons": [
+              "l22"
+            ]
+          },
+          {
+            "id": "v.letzte-woche",
+            "de": "letzte Woche",
+            "pos": "phrase",
+            "pronunciation": "[létste vórre]",
+            "pt": "semana passada",
+            "lessons": [
+              "l22"
+            ]
+          },
+          {
+            "id": "v.letztes-wochenende",
+            "de": "letztes Wochenende",
+            "pos": "phrase",
+            "pronunciation": "[létstes vórren-ende]",
+            "pt": "fim de semana passado",
+            "lessons": [
+              "l22"
+            ]
+          },
+          {
+            "id": "v.am-abend",
+            "de": "am Abend",
+            "pos": "phrase",
+            "pronunciation": "[am ábent]",
+            "pt": "à noite",
+            "lessons": [
+              "l22"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "grammar": {
+    "intro": "O Perfekt é o passado do alemão falado: haben ou sein e o particípio no fim.",
+    "sections": [
+      {
+        "id": "perfekt-haben",
+        "title": "Perfekt: haben + particípio",
+        "blocks": [
+          {
+            "type": "text",
+            "rich": "Para contar o que aconteceu, o alemão falado usa o **Perfekt**: **haben** em 2º lugar e o particípio no **fim** da frase."
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Alemão",
+              "Português"
+            ],
+            "rows": [
+              [
+                "Ich **habe** Fußball **gespielt**.",
+                "Joguei futebol."
+              ],
+              [
+                "Wir **haben** Pizza **gegessen**.",
+                "Comemos pizza."
+              ],
+              [
+                "**Hast** du den Film **gesehen**?",
+                "Você viu o filme?"
+              ]
+            ],
+            "germanColumns": [
+              0
+            ]
+          }
+        ]
+      },
+      {
+        "id": "partizip",
+        "title": "O particípio: ge- ... -t ou ge- ... -en",
+        "blocks": [
+          {
+            "type": "table",
+            "columns": [
+              "Infinitivo",
+              "Particípio",
+              "Tipo"
+            ],
+            "rows": [
+              [
+                "spielen",
+                "**ge**spiel**t**",
+                "regular"
+              ],
+              [
+                "machen",
+                "**ge**mach**t**",
+                "regular"
+              ],
+              [
+                "tanzen",
+                "**ge**tanz**t**",
+                "regular"
+              ],
+              [
+                "essen",
+                "**ge**gess**en**",
+                "irregular"
+              ],
+              [
+                "sehen",
+                "**ge**seh**en**",
+                "irregular"
+              ],
+              [
+                "lesen",
+                "**ge**les**en**",
+                "irregular"
+              ],
+              [
+                "besuchen",
+                "besuch**t**",
+                "sem ge-"
+              ]
+            ],
+            "germanColumns": [
+              0,
+              1
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "tip",
+            "paragraphs": [
+              "Os regulares fazem **ge- ... -t**. Os irregulares fazem **ge- ... -en** e precisam ser decorados, como na tabela de Konjugation."
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "important",
+            "paragraphs": [
+              "Verbos com **be-** e verbos em **-ieren** não ganham ge-: besucht, studiert."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "perfekt-sein",
+        "title": "Perfekt com sein: movimento",
+        "blocks": [
+          {
+            "type": "text",
+            "rich": "Verbos que contam um movimento de um lugar para outro usam **sein**: gehen, fahren, fliegen, kommen."
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Alemão",
+              "Português"
+            ],
+            "rows": [
+              [
+                "Ich **bin** ins Kino **gegangen**.",
+                "Fui ao cinema."
+              ],
+              [
+                "Er **ist** nach Hamburg **gefahren**.",
+                "Ele foi para Hamburgo."
+              ],
+              [
+                "Wir **sind** nach Berlin **geflogen**.",
+                "Fomos de avião para Berlim."
+              ]
+            ],
+            "germanColumns": [
+              0
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "important",
+            "paragraphs": [
+              "Em português é tudo \"fui\". Em alemão pergunte: houve movimento? Sim: **sein**. Não: **haben**."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "verbs": {
+    "tables": [
+      {
+        "id": "l22.k.spielen",
+        "infinitive": "spielen",
+        "pt": "jogar, brincar, tocar",
+        "kind": "regular",
+        "participle": "gespielt",
+        "auxiliary": "haben",
+        "tenses": [
+          {
+            "id": "praesens",
+            "label": "Präsens",
+            "forms": [
+              "spiele",
+              "spielst",
+              "spielt",
+              "spielen",
+              "spielt",
+              "spielen"
+            ]
+          },
+          {
+            "id": "perfekt",
+            "label": "Perfekt",
+            "forms": [
+              "habe gespielt",
+              "hast gespielt",
+              "hat gespielt",
+              "haben gespielt",
+              "habt gespielt",
+              "haben gespielt"
+            ]
+          }
+        ],
+        "examples": [
+          {
+            "de": "Wir haben Karten gespielt.",
+            "pt": "Jogamos cartas."
+          }
+        ],
+        "tags": [
+          "spielen"
+        ]
+      },
+      {
+        "id": "l22.k.gehen",
+        "infinitive": "gehen",
+        "pt": "ir (a pé)",
+        "kind": "irregular",
+        "participle": "gegangen",
+        "auxiliary": "sein",
+        "note": "Movimento: o Perfekt é com **sein**.",
+        "tenses": [
+          {
+            "id": "praesens",
+            "label": "Präsens",
+            "forms": [
+              "gehe",
+              "gehst",
+              "geht",
+              "gehen",
+              "geht",
+              "gehen"
+            ]
+          },
+          {
+            "id": "perfekt",
+            "label": "Perfekt",
+            "forms": [
+              "[[bin]] gegangen",
+              "[[bist]] gegangen",
+              "[[ist]] gegangen",
+              "[[sind]] gegangen",
+              "[[seid]] gegangen",
+              "[[sind]] gegangen"
+            ]
+          }
+        ],
+        "examples": [
+          {
+            "de": "Sie ist ins Kino gegangen.",
+            "pt": "Ela foi ao cinema."
+          }
+        ],
+        "tags": [
+          "gehen"
+        ]
+      },
+      {
+        "id": "l22.k.sehen",
+        "infinitive": "sehen",
+        "pt": "ver",
+        "kind": "irregular",
+        "participle": "gesehen",
+        "auxiliary": "haben",
+        "note": "Com du e er/sie/es o **e** vira **ie**.",
+        "tenses": [
+          {
+            "id": "praesens",
+            "label": "Präsens",
+            "forms": [
+              "sehe",
+              "[[siehst]]",
+              "[[sieht]]",
+              "sehen",
+              "seht",
+              "sehen"
+            ]
+          },
+          {
+            "id": "perfekt",
+            "label": "Perfekt",
+            "forms": [
+              "habe gesehen",
+              "hast gesehen",
+              "hat gesehen",
+              "haben gesehen",
+              "habt gesehen",
+              "haben gesehen"
+            ]
+          }
+        ],
+        "examples": [
+          {
+            "de": "Hast du den Film gesehen?",
+            "pt": "Você viu o filme?"
+          }
+        ],
+        "tags": [
+          "sehen"
+        ]
+      }
+    ]
+  },
+  "practice": {
+    "sentences": [
+      {
+        "id": "l22.p01",
+        "de": "Wir haben gestern Karten gespielt.",
+        "pt": "Ontem jogamos cartas.",
+        "altPt": [
+          "Ontem nós jogamos cartas."
+        ],
+        "gaps": [
+          "haben",
+          "gespielt"
+        ],
+        "tags": [
+          "perfekt-haben",
+          "spielen"
+        ]
+      },
+      {
+        "id": "l22.p02",
+        "de": "Was hast du am Wochenende gemacht?",
+        "pt": "O que você fez no fim de semana?",
+        "gaps": [
+          "hast",
+          "gemacht"
+        ],
+        "tags": [
+          "perfekt-haben"
+        ]
+      },
+      {
+        "id": "l22.p03",
+        "de": "Ich habe ein Buch gelesen.",
+        "pt": "Li um livro.",
+        "altPt": [
+          "Eu li um livro."
+        ],
+        "gaps": [
+          "gelesen"
+        ],
+        "tags": [
+          "partizip"
+        ]
+      },
+      {
+        "id": "l22.p04",
+        "de": "Sie ist nach Berlin gefahren.",
+        "pt": "Ela foi para Berlim.",
+        "gaps": [
+          "ist",
+          "gefahren"
+        ],
+        "tags": [
+          "perfekt-sein"
+        ]
+      },
+      {
+        "id": "l22.p05",
+        "de": "Wir sind ins Kino gegangen.",
+        "pt": "Fomos ao cinema.",
+        "altPt": [
+          "Nós fomos ao cinema."
+        ],
+        "gaps": [
+          "sind",
+          "gegangen"
+        ],
+        "tags": [
+          "perfekt-sein",
+          "gehen"
+        ]
+      },
+      {
+        "id": "l22.p06",
+        "de": "Hast du den Film gesehen?",
+        "pt": "Você viu o filme?",
+        "gaps": [
+          "Hast",
+          "gesehen"
+        ],
+        "tags": [
+          "sehen"
+        ]
+      },
+      {
+        "id": "l22.p07",
+        "de": "Er schwimmt gern.",
+        "pt": "Ele gosta de nadar.",
+        "gaps": [
+          "schwimmt",
+          "gern"
+        ],
+        "tags": [
+          "hobby"
+        ]
+      },
+      {
+        "id": "l22.p08",
+        "de": "Letztes Wochenende habe ich meine Oma besucht.",
+        "pt": "No fim de semana passado visitei minha avó.",
+        "altPt": [
+          "No fim de semana passado eu visitei minha avó."
+        ],
+        "gaps": [
+          "habe",
+          "besucht"
+        ],
+        "tags": [
+          "partizip"
+        ]
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "l22.A",
+      "letter": "A",
+      "title": "haben oder sein?",
+      "instruction": "Escolha",
+      "kind": "choice",
+      "tags": [
+        "perfekt-sein"
+      ],
+      "items": [
+        {
+          "id": "l22.A.1",
+          "prompt": "Ich ___ Fußball gespielt.",
+          "answers": [
+            [
+              "habe"
+            ]
+          ],
+          "options": [
+            "habe",
+            "bin"
+          ]
+        },
+        {
+          "id": "l22.A.2",
+          "prompt": "Wir ___ nach Hamburg gefahren.",
+          "answers": [
+            [
+              "sind"
+            ]
+          ],
+          "options": [
+            "haben",
+            "sind"
+          ]
+        },
+        {
+          "id": "l22.A.3",
+          "prompt": "Er ___ ins Kino gegangen.",
+          "answers": [
+            [
+              "ist"
+            ]
+          ],
+          "options": [
+            "hat",
+            "ist"
+          ]
+        },
+        {
+          "id": "l22.A.4",
+          "prompt": "___ du den Film gesehen?",
+          "answers": [
+            [
+              "Hast"
+            ]
+          ],
+          "options": [
+            "Hast",
+            "Bist"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l22.B",
+      "letter": "B",
+      "title": "Das Partizip",
+      "instruction": "Escreva o particípio",
+      "kind": "fill",
+      "tags": [
+        "partizip"
+      ],
+      "items": [
+        {
+          "id": "l22.B.1",
+          "prompt": "Ich habe Pizza ___ . (essen)",
+          "answers": [
+            [
+              "gegessen"
+            ]
+          ]
+        },
+        {
+          "id": "l22.B.2",
+          "prompt": "Wir haben Musik ___ . (hören)",
+          "answers": [
+            [
+              "gehört"
+            ]
+          ]
+        },
+        {
+          "id": "l22.B.3",
+          "prompt": "Hast du das Buch ___ ? (lesen)",
+          "answers": [
+            [
+              "gelesen"
+            ]
+          ]
+        },
+        {
+          "id": "l22.B.4",
+          "prompt": "Sie hat Deutsch ___ . (lernen)",
+          "answers": [
+            [
+              "gelernt"
+            ]
+          ]
+        },
+        {
+          "id": "l22.B.5",
+          "prompt": "Ich habe meine Eltern ___ . (besuchen)",
+          "answers": [
+            [
+              "besucht"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l22.C",
+      "letter": "C",
+      "title": "Perfekt",
+      "instruction": "Complete com haben ou sein e o particípio",
+      "kind": "fill",
+      "tags": [
+        "perfekt-haben",
+        "perfekt-sein"
+      ],
+      "items": [
+        {
+          "id": "l22.C.1",
+          "prompt": "Ich ___ ins Kino ___ . (gehen)",
+          "answers": [
+            [
+              "bin"
+            ],
+            [
+              "gegangen"
+            ]
+          ]
+        },
+        {
+          "id": "l22.C.2",
+          "prompt": "Er ___ einen Film ___ . (sehen)",
+          "answers": [
+            [
+              "hat"
+            ],
+            [
+              "gesehen"
+            ]
+          ]
+        },
+        {
+          "id": "l22.C.3",
+          "prompt": "Wir ___ Karten ___ . (spielen)",
+          "answers": [
+            [
+              "haben"
+            ],
+            [
+              "gespielt"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l22.D",
+      "letter": "D",
+      "title": "Richtig / falsch",
+      "instruction": "Sobre o texto",
+      "kind": "truefalse",
+      "tags": [],
+      "items": [
+        {
+          "id": "l22.D.1",
+          "prompt": "Lena hat am Samstag Fußball gespielt.",
+          "answers": [
+            [
+              "R"
+            ]
+          ],
+          "ref": "l22.s02"
+        },
+        {
+          "id": "l22.D.2",
+          "prompt": "Am Sonntag ist Lena ins Museum gegangen.",
+          "answers": [
+            [
+              "F"
+            ]
+          ],
+          "ref": "l22.s05"
+        },
+        {
+          "id": "l22.D.3",
+          "prompt": "Jonas ist nach Hamburg gefahren.",
+          "answers": [
+            [
+              "R"
+            ]
+          ],
+          "ref": "l22.s08"
+        },
+        {
+          "id": "l22.D.4",
+          "prompt": "Jonas tanzt gern.",
+          "answers": [
+            [
+              "F"
+            ]
+          ],
+          "ref": "l22.s12"
+        }
+      ]
+    },
+    {
+      "id": "l22.E",
+      "letter": "E",
+      "title": "Übersetzen",
+      "instruction": "Escreva em alemão",
+      "kind": "translate",
+      "tags": [
+        "perfekt-haben"
+      ],
+      "items": [
+        {
+          "id": "l22.E.1",
+          "prompt": "Como foi seu fim de semana?",
+          "answers": [
+            [
+              "Wie war dein Wochenende?"
+            ]
+          ]
+        },
+        {
+          "id": "l22.E.2",
+          "prompt": "O que você fez?",
+          "answers": [
+            [
+              "Was hast du gemacht?"
+            ]
+          ]
+        },
+        {
+          "id": "l22.E.3",
+          "prompt": "Fui ao cinema.",
+          "answers": [
+            [
+              "Ich bin ins Kino gegangen."
+            ]
+          ]
+        },
+        {
+          "id": "l22.E.4",
+          "prompt": "Gosto de ler.",
+          "answers": [
+            [
+              "Ich lese gern."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l22.F",
+      "letter": "F",
+      "title": "Und du?",
+      "instruction": "Responda em alemão",
+      "kind": "open",
+      "tags": [],
+      "items": [
+        {
+          "id": "l22.F.1",
+          "prompt": "Was hast du am Wochenende gemacht?",
+          "answers": []
+        },
+        {
+          "id": "l22.F.2",
+          "prompt": "Was machst du gern in deiner Freizeit?",
+          "answers": []
+        },
+        {
+          "id": "l22.F.3",
+          "prompt": "Wohin bist du letzte Woche gegangen?",
+          "answers": []
+        }
+      ]
+    }
+  ]
+}
