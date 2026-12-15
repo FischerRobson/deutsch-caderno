@@ -232,6 +232,12 @@ When the PDF changes:
 
 ## Patch notes
 
+### 0.7.0
+
+- Dark theme in the colours of the German flag: warm black pages, brass frames and gold for what is selected. It
+  follows the device setting; the menu has Sistema / Claro / Escuro, remembered in the browser. The light theme did not
+  change.
+
 ### 0.6.0
 
 - Lessons 13 (Termine), 14 (Unterwegs), 15 (Auf Reisen), 16 (Im Hotel), 17 (Einkaufen) and 18 (Arbeit und Studium), with text, vocabulary, grammar, verb tables, Treino

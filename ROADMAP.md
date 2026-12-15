@@ -66,7 +66,7 @@
 
 ### Phase 6: habit and new exercise types
 
-- **Dark theme**: follow the system setting, with a manual light / dark choice in the app.
+- ~~**Dark theme**~~ (v0.7.0).
 - **Streak** (like Duolingo): count the days in a row with study activity, show it in the app and say when today still
   does not count. To decide: what counts as a day (an exercise, a Treino round, a flashcard review), the time zone and
   whether there is a streak freeze.

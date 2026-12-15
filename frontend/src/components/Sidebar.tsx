@@ -3,6 +3,7 @@ import { LockIcon } from './LockIcon'
 import { logout, type AuthState } from '../auth'
 import { lessonParts, lessons } from '../content'
 import { useProgression } from './ProgressionContext'
+import { ThemeSettings } from './ThemeSettings'
 import { VoiceSettings } from './VoiceSettings'
 
 const TOOLS = [
@@ -93,6 +94,8 @@ export function Sidebar({ onNavigate, auth, admin }: { onNavigate: () => void; a
       </ul>
 
       <VoiceSettings />
+
+      <ThemeSettings />
 
       {auth.enabled && (
         <div className="account">
