@@ -1,6 +1,7 @@
 :root {
   --black: #0b0b0b;
   --red: #d40000;
+  --red-text: #d40000;
   --red-soft: #fde9e9;
   --gold: #ffce00;
   --gold-mark: #ffe27a;
@@ -11,6 +12,10 @@
   --paper: #ffffff;
   --paper-2: #f5f3ee;
   --line: #dedbd3;
+  --frame: var(--black);
+  --strong: var(--black);
+  --strong-hover: #2a2a2e;
+  --on-strong: #ffffff;
   --good: #1f7a3a;
   --good-soft: #e6f4ea;
   --warn: #9a6a00;
@@ -23,6 +28,38 @@
   --font-ui: 'Barlow', system-ui, sans-serif;
   --font-text: 'Source Serif 4', Georgia, serif;
   color-scheme: light;
+}
+
+/* Dark theme in the colours of the German flag: warm black paper, brass frames, gold for what is selected. */
+:root[data-theme='dark'] {
+  --red: #c4141b;
+  --red-text: #ff7068;
+  --red-soft: #391a16;
+  --gold-mark: #675100;
+  --gold-soft: #2d260f;
+  --ink: #f3eee0;
+  --ink-2: #cbc4b2;
+  --ink-3: #968f7e;
+  --paper: #161411;
+  --paper-2: #23201a;
+  --line: #3b362b;
+  --frame: #75642f;
+  --strong: var(--gold);
+  --strong-hover: #ffdb45;
+  --on-strong: var(--black);
+  --good: #6fd08c;
+  --good-soft: #15301f;
+  --warn: #f2c14e;
+  --warn-soft: #33280c;
+  --bad: #ff8d83;
+  --bad-soft: #3b1b18;
+  color-scheme: dark;
+}
+
+/* The black "der" badges need an edge to stand out on the dark paper. */
+:root[data-theme='dark'] .article-der,
+:root[data-theme='dark'] .gloss-lesson {
+  box-shadow: inset 0 0 0 1px var(--frame);
 }
 
 * {
@@ -224,7 +261,7 @@ a {
   gap: 24px;
   align-items: flex-start;
   padding-bottom: 24px;
-  border-bottom: 3px solid var(--black);
+  border-bottom: 3px solid var(--frame);
 }
 
 .lesson-big-number {
@@ -232,7 +269,7 @@ a {
   font-weight: 800;
   font-size: 120px;
   line-height: 0.8;
-  color: var(--red);
+  color: var(--red-text);
   border-bottom: 10px solid var(--gold);
   padding-bottom: 4px;
 }
@@ -270,9 +307,9 @@ a {
 }
 
 .part-tab.active {
-  background: var(--black);
-  border-color: var(--black);
-  color: #fff;
+  background: var(--strong);
+  border-color: var(--frame);
+  color: var(--on-strong);
 }
 
 .part {
@@ -314,7 +351,7 @@ a {
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  border: 1.5px solid var(--black);
+  border: 1.5px solid var(--frame);
   background: var(--paper);
   border-radius: 8px;
   padding: 9px 16px;
@@ -328,12 +365,12 @@ a {
 }
 
 .button.primary {
-  background: var(--black);
-  color: #fff;
+  background: var(--strong);
+  color: var(--on-strong);
 }
 
 .button.primary:hover:not(:disabled) {
-  background: #2a2a2e;
+  background: var(--strong-hover);
 }
 
 .button.ghost {
@@ -353,7 +390,7 @@ a {
 
 .text-link {
   font-weight: 600;
-  color: var(--red);
+  color: var(--red-text);
 }
 
 .speak {
@@ -371,7 +408,7 @@ a {
 }
 
 .speak:hover {
-  color: var(--red);
+  color: var(--red-text);
   border-color: var(--red);
 }
 
@@ -427,7 +464,7 @@ a {
   font-size: 0.75em;
   text-transform: uppercase;
   letter-spacing: 0.04em;
-  color: var(--red);
+  color: var(--red-text);
   margin-right: 8px;
 }
 
@@ -447,7 +484,7 @@ a {
   border: none;
   cursor: help;
   background: linear-gradient(transparent 62%, var(--gold-mark) 62%);
-  border-bottom: 1.5px solid var(--black);
+  border-bottom: 1.5px solid var(--frame);
   border-radius: 0;
   line-height: inherit;
 }
@@ -561,7 +598,7 @@ a {
   font-family: var(--font-display);
   font-weight: 800;
   font-size: 28px;
-  color: var(--red);
+  color: var(--red-text);
   min-width: 34px;
 }
 
@@ -587,7 +624,7 @@ a {
   list-style: none;
   margin: 0;
   padding: 0;
-  border: 2px solid var(--black);
+  border: 2px solid var(--frame);
   border-radius: var(--radius);
   overflow: hidden;
   display: grid;
@@ -687,7 +724,7 @@ a {
 .sound dt {
   font-family: var(--font-text);
   font-weight: 600;
-  color: var(--red);
+  color: var(--red-text);
 }
 
 .sound dd {
@@ -719,7 +756,7 @@ a {
 .table-wrap {
   overflow-x: auto;
   margin: 14px 0;
-  border: 2px solid var(--black);
+  border: 2px solid var(--frame);
   border-radius: var(--radius);
 }
 
@@ -758,7 +795,7 @@ a {
 }
 
 .rich-red {
-  color: var(--red);
+  color: var(--red-text);
   font-weight: 700;
 }
 
@@ -794,7 +831,7 @@ a {
 }
 
 .exercise {
-  border: 2px solid var(--black);
+  border: 2px solid var(--frame);
   border-radius: var(--radius);
   margin: 18px 0;
   overflow: visible;
@@ -865,7 +902,7 @@ a {
   font-family: var(--font-display);
   font-weight: 800;
   font-size: 24px;
-  color: var(--red);
+  color: var(--red-text);
   min-width: 44px;
 }
 
@@ -919,23 +956,25 @@ a {
 }
 
 .option:hover:not(:disabled) {
-  border-color: var(--black);
+  border-color: var(--frame);
 }
 
 .option.chosen {
-  background: var(--black);
-  color: #fff;
-  border-color: var(--black);
+  background: var(--strong);
+  color: var(--on-strong);
+  border-color: var(--frame);
 }
 
 .item-correct .option.chosen {
   background: var(--good);
   border-color: var(--good);
+  color: var(--paper);
 }
 
 .item-wrong .option.chosen {
   background: var(--bad);
   border-color: var(--bad);
+  color: var(--paper);
 }
 
 .feedback {
@@ -1016,7 +1055,7 @@ a {
   border: 1px solid var(--line);
   text-decoration: none;
   font-weight: 600;
-  color: var(--red);
+  color: var(--red-text);
 }
 
 .tag-link:hover {
@@ -1065,7 +1104,7 @@ a {
 }
 
 .match-cell.selected {
-  border-color: var(--black);
+  border-color: var(--frame);
   box-shadow: 0 0 0 3px var(--gold);
 }
 
@@ -1125,7 +1164,7 @@ a {
   margin-top: 24px;
   padding: 12px 14px;
   background: var(--paper);
-  border: 2px solid var(--black);
+  border: 2px solid var(--frame);
   border-radius: var(--radius);
   box-shadow: 0 6px 20px rgb(0 0 0 / 0.1);
   font-size: 14px;
@@ -1137,7 +1176,7 @@ a {
 }
 
 .result-card {
-  border: 2px solid var(--black);
+  border: 2px solid var(--frame);
   border-radius: var(--radius);
   padding: 16px;
   margin: 12px 0;
@@ -1155,7 +1194,7 @@ a {
   font-weight: 800;
   font-size: 56px;
   line-height: 1;
-  color: var(--red);
+  color: var(--red-text);
 }
 
 .result-delta {
@@ -1203,7 +1242,7 @@ a {
   display: flex;
   gap: 16px;
   padding: 18px;
-  border: 2px solid var(--black);
+  border: 2px solid var(--frame);
   border-radius: var(--radius);
   text-decoration: none;
   transition: transform 0.15s;
@@ -1219,7 +1258,7 @@ a {
   font-weight: 800;
   font-size: 56px;
   line-height: 0.9;
-  color: var(--red);
+  color: var(--red-text);
 }
 
 .lesson-card-body {
@@ -1269,13 +1308,13 @@ a {
 }
 
 .chip.active {
-  background: var(--black);
-  border-color: var(--black);
-  color: #fff;
+  background: var(--strong);
+  border-color: var(--frame);
+  color: var(--on-strong);
 }
 
 .drill {
-  border: 2px solid var(--black);
+  border: 2px solid var(--frame);
   border-radius: var(--radius);
   padding: 28px 20px;
   margin-top: 18px;
@@ -1287,7 +1326,7 @@ a {
   font-weight: 800;
   font-size: clamp(40px, 9vw, 72px);
   line-height: 1.1;
-  color: var(--red);
+  color: var(--red-text);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -1353,13 +1392,13 @@ a {
 
 .chart-line {
   fill: none;
-  stroke: var(--red);
+  stroke: var(--red-text);
   stroke-width: 2;
   stroke-linejoin: round;
 }
 
 .chart-dot {
-  fill: var(--red);
+  fill: var(--red-text);
   stroke: var(--paper);
   stroke-width: 2;
 }
@@ -1488,7 +1527,7 @@ a {
   gap: 8px;
   align-items: flex-start;
   background: var(--paper);
-  border: 2px solid var(--black);
+  border: 2px solid var(--frame);
   border-left: 6px solid var(--red);
   border-radius: var(--radius);
   padding: 14px 16px;
@@ -1954,7 +1993,7 @@ a {
 }
 
 .verb-card {
-  border-top: 2px solid var(--black);
+  border-top: 2px solid var(--frame);
   padding-top: 14px;
   margin-top: 26px;
 }
@@ -1994,7 +2033,7 @@ a {
 .verb-kind-irregular,
 .verb-kind-auxiliary {
   background: var(--red-soft);
-  color: var(--red);
+  color: var(--red-text);
 }
 
 .verb-kind-modal,
@@ -2074,7 +2113,7 @@ a {
 }
 
 .level-option.active {
-  border-color: var(--black);
+  border-color: var(--frame);
   box-shadow: inset 0 -4px 0 var(--gold);
 }
 
@@ -2110,7 +2149,7 @@ a {
   grid-row: span 2;
   width: 20px;
   height: 20px;
-  accent-color: var(--black);
+  accent-color: var(--strong);
 }
 
 .kind-label {
@@ -2169,7 +2208,7 @@ a {
 .session-progress span {
   display: block;
   height: 100%;
-  background: linear-gradient(90deg, var(--black), var(--red), var(--gold));
+  background: linear-gradient(90deg, var(--frame), var(--red), var(--gold));
   border-radius: 999px;
   transition: width 0.3s ease;
 }
@@ -2310,7 +2349,7 @@ a {
 }
 
 .practice-option.active {
-  border-color: var(--black);
+  border-color: var(--frame);
   background: var(--gold-soft);
 }
 
@@ -2340,7 +2379,7 @@ a {
 
 .type-answer:focus {
   outline: none;
-  border-color: var(--black);
+  border-color: var(--frame);
 }
 
 .session-bar {
@@ -2413,7 +2452,7 @@ a {
   font-weight: 800;
   font-size: 84px;
   line-height: 1;
-  color: var(--red);
+  color: var(--red-text);
   margin: 20px 0 6px;
 }
 
@@ -2529,8 +2568,8 @@ a {
 
 .gloss-letter-title {
   font-family: var(--font-display);
-  color: var(--red);
-  border-bottom: 2px solid var(--black);
+  color: var(--red-text);
+  border-bottom: 2px solid var(--frame);
   padding-bottom: 4px;
   margin: 0 0 6px;
 }
@@ -2671,7 +2710,7 @@ a {
   flex-direction: column;
   gap: 2px;
   padding: 14px 16px;
-  border: 2px solid var(--black);
+  border: 2px solid var(--frame);
   border-radius: var(--radius);
   background: var(--gold-soft);
   text-decoration: none;
@@ -2688,7 +2727,7 @@ a {
   font-weight: 800;
   font-size: 40px;
   line-height: 1;
-  color: var(--red);
+  color: var(--red-text);
   font-variant-numeric: tabular-nums;
 }
 
@@ -2780,7 +2819,7 @@ a {
 .flash-card {
   min-height: 300px;
   padding: 28px 20px;
-  border: 2px solid var(--black);
+  border: 2px solid var(--frame);
   border-radius: var(--radius);
   box-shadow: 0 6px 0 var(--gold);
   text-align: center;
@@ -2816,7 +2855,7 @@ a {
   margin: 0 0 8px;
   font-size: 26px;
   font-weight: 600;
-  color: var(--red);
+  color: var(--red-text);
 }
 
 .flash-detail {
@@ -2905,7 +2944,7 @@ a {
 }
 
 .grade-4 {
-  border-color: var(--black);
+  border-color: var(--frame);
 }
 
 .grade-button:hover:not(:disabled) {
@@ -3218,7 +3257,7 @@ button.part-tab {
 .admin-invite {
   padding: 16px;
   margin-bottom: 20px;
-  border: 2px solid var(--black);
+  border: 2px solid var(--frame);
   border-radius: var(--radius);
 }
 
@@ -3307,9 +3346,9 @@ button.part-tab {
 }
 
 .admin-badge-admin {
-  background: var(--black);
-  border-color: var(--black);
-  color: #fff;
+  background: var(--strong);
+  border-color: var(--frame);
+  color: var(--on-strong);
 }
 
 .admin-badge-good {
@@ -3510,7 +3549,7 @@ button.part-tab {
 .admin-check input {
   width: 18px;
   height: 18px;
-  accent-color: var(--black);
+  accent-color: var(--strong);
   flex: none;
 }
 
@@ -3521,4 +3560,39 @@ button.part-tab {
 .admin-check-disabled {
   color: var(--ink-3);
   cursor: default;
+}
+
+.theme-settings {
+  margin-top: 12px;
+  padding: 12px 12px 0;
+  border-top: 1px solid #2b2b2e;
+}
+
+.theme-options {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 4px;
+  margin-top: 6px;
+}
+
+.theme-option {
+  min-height: 34px;
+  background: #1d1d20;
+  color: #fff;
+  border: 1px solid #3a3a3e;
+  border-radius: 6px;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.theme-option.active {
+  background: var(--gold);
+  border-color: var(--gold);
+  color: var(--black);
+  font-weight: 600;
+}
+
+/* Keeps the black third of the flag visible on the dark page. */
+:root[data-theme='dark'] .flag-strip {
+  box-shadow: 0 1px 0 var(--frame);
 }
